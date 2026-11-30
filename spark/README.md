@@ -104,21 +104,21 @@ WARNING:
 
 -	[`4.0.5-scala2.13-java17-python3-r-ubuntu`](https://github.com/apache/spark-docker/blob/4c104111192b8410433ae2b8f601d417c56d628d/4.0.5/scala2.13-java17-python3-r-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java17-python3-ubuntu`, `3.5.9-java17-python3`, `3.5.9-java17`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java17-python3-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java17-python3-ubuntu`, `3.5.10-java17-python3`, `3.5.10-java17`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java17-python3-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java17-r-ubuntu`, `3.5.9-java17-r`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java17-r-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java17-r-ubuntu`, `3.5.10-java17-r`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java17-r-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java17-ubuntu`, `3.5.9-java17-scala`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java17-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java17-ubuntu`, `3.5.10-java17-scala`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java17-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java17-python3-r-ubuntu`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java17-python3-r-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java17-python3-r-ubuntu`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java17-python3-r-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java11-python3-ubuntu`, `3.5.9-python3`, `3.5.9`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java11-python3-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java11-python3-ubuntu`, `3.5.10-python3`, `3.5.10`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java11-python3-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java11-r-ubuntu`, `3.5.9-r`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java11-r-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java11-r-ubuntu`, `3.5.10-r`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java11-r-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java11-ubuntu`, `3.5.9-scala`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java11-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java11-ubuntu`, `3.5.10-scala`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java11-ubuntu/Dockerfile)
 
--	[`3.5.9-scala2.12-java11-python3-r-ubuntu`](https://github.com/apache/spark-docker/blob/994aa3719a9d6f759d50d7d9d4ba5ad23f30cb7f/3.5.9/scala2.12-java11-python3-r-ubuntu/Dockerfile)
+-	[`3.5.10-scala2.12-java11-python3-r-ubuntu`](https://github.com/apache/spark-docker/blob/f5aa23cb05f31de57cef04b5db2416ce13a1b3eb/3.5.10/scala2.12-java11-python3-r-ubuntu/Dockerfile)
 
 # Quick reference (cont.)
 

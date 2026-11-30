@@ -76,7 +76,7 @@ From Bonita 2022.1 onwards, the Bonita docker image does not include configurati
 Therefore, the PostgreSQL container needs to be configured to work with Bonita before starting the Bonita container. The configuration of a PostgreSQL database to work with Bonita is described in details in the [database configuration page](https://documentation.ofelia.com/bonita/latest/runtime/database-configuration#postgres_setup). + Alternatively, Bonita provides a preconfigured [PostgreSQL image](https://hub.docker.com/r/bonitasoft/bonita-postgres) on docker-hub. + You can run the image with the following command:
 
 ```bash
-docker run --name mydbpostgres -h <hostname> -d bonitasoft/bonita-postgres:16.4
+docker run --name mydbpostgres -h <hostname> -d bonitasoft/bonita-postgres:16.16
 ```
 
 This image is built from the following [GitHub repository](https://github.com/Bonitasoft-Community/bonita-database-docker/tree/main/postgres/16), which can be further adapted/customized to suit your needs.
@@ -88,14 +88,14 @@ Example `compose.yaml` for `bonita`:
 ```yaml
 services:
   db:
-    image: bonitasoft/bonita-postgres:16.4
-    ports:
-      - 5432:5432
+    image: bonitasoft/bonita-postgres:16.16
     environment:
-      POSTGRES_PASSWORD: example
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      BONITA_DB_PASSWORD: ${BONITA_DB_PASSWORD:?set BONITA_DB_PASSWORD}
+      BUSINESS_DATA_DB_PASSWORD: ${BUSINESS_DATA_DB_PASSWORD:?set BUSINESS_DATA_DB_PASSWORD}
     restart: always
   bonita:
-    image: bonita:2024.3
+    image: bonita:2026.2
     hostname: custom-hostname.example.com
     ports:
       - 8080:8080
@@ -105,21 +105,23 @@ services:
       - DB_PORT=5432
       - DB_NAME=bonita
       - DB_USER=bonita
-      - DB_PASS=bpm
+      - DB_PASS=${BONITA_DB_PASSWORD:?set BONITA_DB_PASSWORD}
       - BIZ_DB_NAME=business_data
       - BIZ_DB_USER=business_data
-      - BIZ_DB_PASS=bpm
+      - BIZ_DB_PASS=${BUSINESS_DATA_DB_PASSWORD:?set BUSINESS_DATA_DB_PASSWORD}
       - BONITA_RUNTIME_ADMIN_USERNAME=tech_user
-      - BONITA_RUNTIME_ADMIN_PASSWORD=secret
+      - BONITA_RUNTIME_ADMIN_PASSWORD=${BONITA_RUNTIME_ADMIN_PASSWORD:?set BONITA_RUNTIME_ADMIN_PASSWORD}
       - PLATFORM_LOGIN=pfadmin
-      - PLATFORM_PASSWORD=pfsecret
+      - PLATFORM_PASSWORD=${PLATFORM_PASSWORD:?set PLATFORM_PASSWORD}
     restart: on-failure:2
     depends_on:
       db:
         condition: service_healthy
 ```
 
-Run `docker compose up`, wait for it to initialize completely, and visit `http://localhost:8080` or `http://host-ip:8080` (as appropriate).
+Set `POSTGRES_PASSWORD`, `BONITA_DB_PASSWORD`, `BUSINESS_DATA_DB_PASSWORD`, `BONITA_RUNTIME_ADMIN_PASSWORD` and `PLATFORM_PASSWORD` (for example in a `.env` file next to `compose.yaml`; Compose refuses to start without them). Run `docker compose up`, wait for it to initialize completely, and visit `http://localhost:8080/bonita` or `http://host-ip:8080/bonita` (as appropriate); log in as `tech_user` with the `BONITA_RUNTIME_ADMIN_PASSWORD` you chose.
+
+`BONITA_DB_PASSWORD` and `BUSINESS_DATA_DB_PASSWORD` are the passwords of the `bonita` and `business_data` database roles: the `bonitasoft/bonita-postgres` image creates the roles with them, and the `bonita` container connects with them. The database port is deliberately not published: only the `bonita` container needs to reach the database.
 
 -	Replace `<hostname>` with the one used in the licence generation command
 -	leave double `$$` untouched
