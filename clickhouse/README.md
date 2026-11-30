@@ -24,13 +24,15 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`latest`, `jammy`, `26.10`, `26.10-jammy`, `26.10.11`, `26.10.11-jammy`, `26.10.11.12`, `26.10.11.12-jammy`](https://github.com/ClickHouse/docker-library/blob/e71823d3454575435461c717aaf7902dbcfc3b4c/server/26.10.11.12/Dockerfile.ubuntu)
+-	[`latest`, `jammy`, `26.11`, `26.11-jammy`, `26.11.3`, `26.11.3-jammy`, `26.11.3.10`, `26.11.3.10-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.11.3.10/Dockerfile.ubuntu)
 
--	[`26.9`, `26.9-jammy`, `26.9.36`, `26.9.36-jammy`, `26.9.36.3`, `26.9.36.3-jammy`](https://github.com/ClickHouse/docker-library/blob/e71823d3454575435461c717aaf7902dbcfc3b4c/server/26.9.36.3/Dockerfile.ubuntu)
+-	[`26.10`, `26.10-jammy`, `26.10.14`, `26.10.14-jammy`, `26.10.14.14`, `26.10.14.14-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.10.14.14/Dockerfile.ubuntu)
 
--	[`lts`, `lts-jammy`, `26.8`, `26.8-jammy`, `26.8.44`, `26.8.44-jammy`, `26.8.44.3`, `26.8.44.3-jammy`](https://github.com/ClickHouse/docker-library/blob/e71823d3454575435461c717aaf7902dbcfc3b4c/server/26.8.44.3/Dockerfile.ubuntu)
+-	[`26.9`, `26.9-jammy`, `26.9.40`, `26.9.40-jammy`, `26.9.40.9`, `26.9.40.9-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.9.40.9/Dockerfile.ubuntu)
 
--	[`26.3`, `26.3-jammy`, `26.3.69`, `26.3.69-jammy`, `26.3.69.4`, `26.3.69.4-jammy`](https://github.com/ClickHouse/docker-library/blob/e71823d3454575435461c717aaf7902dbcfc3b4c/server/26.3.69.4/Dockerfile.ubuntu)
+-	[`lts`, `lts-jammy`, `26.8`, `26.8-jammy`, `26.8.48`, `26.8.48-jammy`, `26.8.48.11`, `26.8.48.11-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.8.48.11/Dockerfile.ubuntu)
+
+-	[`26.3`, `26.3-jammy`, `26.3.72`, `26.3.72-jammy`, `26.3.72.6`, `26.3.72.6-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.3.72.6/Dockerfile.ubuntu)
 
 # Quick reference (cont.)
 
@@ -199,7 +201,9 @@ docker run --rm -e CLICKHOUSE_RUN_AS_ROOT=1 --name clickhouse-server-userns -v "
 
 ### How to create default database and user on starting
 
-Sometimes you may want to create a user (user named `default` is used by default) and database on a container start. You can do it using environment variables `CLICKHOUSE_DB`, `CLICKHOUSE_USER`, `CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT` and `CLICKHOUSE_PASSWORD`:
+Set `CLICKHOUSE_DB` to create a database when the container first initializes the data directory. Set `CLICKHOUSE_USER` and `CLICKHOUSE_PASSWORD` to configure a user. If you omit `CLICKHOUSE_USER`, the image uses the `default` user.
+
+`CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT=1` lets the configured user create users and grant privileges. In the example below, this is `username`. When you set a non-default username or a password, SQL access management is disabled if you omit this variable or set it to `0`.
 
 ```bash
 docker run --rm -e CLICKHOUSE_DB=my_database -e CLICKHOUSE_USER=username -e CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT=1 -e CLICKHOUSE_PASSWORD=password -p 9000:9000/tcp clickhouse
@@ -207,9 +211,9 @@ docker run --rm -e CLICKHOUSE_DB=my_database -e CLICKHOUSE_USER=username -e CLIC
 
 #### Managing `default` user
 
-The user `default` has disabled network access by default in the case none of `CLICKHOUSE_USER`, `CLICKHOUSE_PASSWORD`, or `CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT` are set.
+With the stock configuration, if you use the `default` user without a password and leave `CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT` unset or set it to `0`, the user retains SQL access management and can connect only from localhost.
 
-There's a way to make `default` user insecurely available by setting environment variable `CLICKHOUSE_SKIP_USER_SETUP` to 1:
+`CLICKHOUSE_SKIP_USER_SETUP=1` skips user configuration even if you set a username, password, or access-management flag. With the stock configuration, this allows network connections as the `default` user without a password.
 
 ```bash
 docker run --rm -e CLICKHOUSE_SKIP_USER_SETUP=1 -p 9000:9000/tcp clickhouse

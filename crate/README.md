@@ -24,9 +24,13 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.5.1`, `6.5`, `latest`](https://github.com/crate/docker-crate/blob/a291a2ccbc42c3bd8e3a9e53bf79ae6e7626659d/Dockerfile)
+-	[`6.5.2`, `6.5`, `latest`](https://github.com/crate/docker-crate/blob/ad986e5902d482b77a9ed6832c6e7b58cc12d680/Dockerfile)
 
--	[`6.4.7`, `6.4`](https://github.com/crate/docker-crate/blob/d200bab74b28d2369157019b8b2730e19be0da01/Dockerfile)
+-	[`6.4.8`, `6.4`](https://github.com/crate/docker-crate/blob/3fc7f579635de721ed4c93e53a9cd0acf2b800ca/Dockerfile)
+
+-	[`6.3.8`, `6.3`](https://github.com/crate/docker-crate/blob/dc1e557ff3785e67532f7b0a802c0fa1187e22e4/Dockerfile)
+
+-	[`6.2.12`, `6.2`](https://github.com/crate/docker-crate/blob/90c073b8371bdc5ce75b768fc36d374e4b2d43ba/Dockerfile)
 
 # Quick reference (cont.)
 

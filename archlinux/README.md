@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`latest`, `base`, `base-20261122.0.629543`](https://gitlab.archlinux.org/archlinux/archlinux-docker/-/blob/ed29024dd5d43fc451bb3c1f06d0f5641c59fb46/Dockerfile.base)
+-	[`latest`, `base`, `base-20261129.0.632636`](https://gitlab.archlinux.org/archlinux/archlinux-docker/-/blob/b07eb0e261bdf720dac4eead179188919a13db82/Dockerfile.base)
 
--	[`base-devel`, `base-devel-20261122.0.629543`](https://gitlab.archlinux.org/archlinux/archlinux-docker/-/blob/ed29024dd5d43fc451bb3c1f06d0f5641c59fb46/Dockerfile.base-devel)
+-	[`base-devel`, `base-devel-20261129.0.632636`](https://gitlab.archlinux.org/archlinux/archlinux-docker/-/blob/b07eb0e261bdf720dac4eead179188919a13db82/Dockerfile.base-devel)
 
--	[`multilib-devel`, `multilib-devel-20261122.0.629543`](https://gitlab.archlinux.org/archlinux/archlinux-docker/-/blob/ed29024dd5d43fc451bb3c1f06d0f5641c59fb46/Dockerfile.multilib-devel)
+-	[`multilib-devel`, `multilib-devel-20261129.0.632636`](https://gitlab.archlinux.org/archlinux/archlinux-docker/-/blob/b07eb0e261bdf720dac4eead179188919a13db82/Dockerfile.multilib-devel)
 
 # Quick reference (cont.)
 
