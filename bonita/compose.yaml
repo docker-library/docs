@@ -1,13 +1,13 @@
 services:
   db:
-    image: bonitasoft/bonita-postgres:16.4
-    ports:
-      - 5432:5432
+    image: bonitasoft/bonita-postgres:16.16
     environment:
-      POSTGRES_PASSWORD: example
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      BONITA_DB_PASSWORD: ${BONITA_DB_PASSWORD:?set BONITA_DB_PASSWORD}
+      BUSINESS_DATA_DB_PASSWORD: ${BUSINESS_DATA_DB_PASSWORD:?set BUSINESS_DATA_DB_PASSWORD}
     restart: always
   bonita:
-    image: bonita:2024.3
+    image: bonita:2026.2
     hostname: custom-hostname.example.com
     ports:
       - 8080:8080
@@ -17,14 +17,14 @@ services:
       - DB_PORT=5432
       - DB_NAME=bonita
       - DB_USER=bonita
-      - DB_PASS=bpm
+      - DB_PASS=${BONITA_DB_PASSWORD:?set BONITA_DB_PASSWORD}
       - BIZ_DB_NAME=business_data
       - BIZ_DB_USER=business_data
-      - BIZ_DB_PASS=bpm
+      - BIZ_DB_PASS=${BUSINESS_DATA_DB_PASSWORD:?set BUSINESS_DATA_DB_PASSWORD}
       - BONITA_RUNTIME_ADMIN_USERNAME=tech_user
-      - BONITA_RUNTIME_ADMIN_PASSWORD=secret
+      - BONITA_RUNTIME_ADMIN_PASSWORD=${BONITA_RUNTIME_ADMIN_PASSWORD:?set BONITA_RUNTIME_ADMIN_PASSWORD}
       - PLATFORM_LOGIN=pfadmin
-      - PLATFORM_PASSWORD=pfsecret
+      - PLATFORM_PASSWORD=${PLATFORM_PASSWORD:?set PLATFORM_PASSWORD}
     restart: on-failure:2
     depends_on:
       db:
