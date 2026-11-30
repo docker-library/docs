@@ -24,23 +24,23 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.46.3`, `1.46`, `latest`, `stable`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.46/apache/Dockerfile)
+-	[`1.46.4`, `1.46`, `latest`, `stable`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.46/apache/Dockerfile)
 
--	[`1.46.3-fpm`, `1.46-fpm`, `stable-fpm`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.46/fpm/Dockerfile)
+-	[`1.46.4-fpm`, `1.46-fpm`, `stable-fpm`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.46/fpm/Dockerfile)
 
--	[`1.46.3-fpm-alpine`, `1.46-fpm-alpine`, `stable-fpm-alpine`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.46/fpm-alpine/Dockerfile)
+-	[`1.46.4-fpm-alpine`, `1.46-fpm-alpine`, `stable-fpm-alpine`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.46/fpm-alpine/Dockerfile)
 
--	[`1.45.7`, `1.45`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.45/apache/Dockerfile)
+-	[`1.45.8`, `1.45`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.45/apache/Dockerfile)
 
--	[`1.45.7-fpm`, `1.45-fpm`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.45/fpm/Dockerfile)
+-	[`1.45.8-fpm`, `1.45-fpm`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.45/fpm/Dockerfile)
 
--	[`1.45.7-fpm-alpine`, `1.45-fpm-alpine`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.45/fpm-alpine/Dockerfile)
+-	[`1.45.8-fpm-alpine`, `1.45-fpm-alpine`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.45/fpm-alpine/Dockerfile)
 
--	[`1.43.12`, `1.43`, `lts`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.43/apache/Dockerfile)
+-	[`1.43.13`, `1.43`, `lts`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.43/apache/Dockerfile)
 
--	[`1.43.12-fpm`, `1.43-fpm`, `lts-fpm`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.43/fpm/Dockerfile)
+-	[`1.43.13-fpm`, `1.43-fpm`, `lts-fpm`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.43/fpm/Dockerfile)
 
--	[`1.43.12-fpm-alpine`, `1.43-fpm-alpine`, `lts-fpm-alpine`](https://github.com/wikimedia/mediawiki-docker/blob/918392aae821cd0bab6df1f1b52671552c0864c8/1.43/fpm-alpine/Dockerfile)
+-	[`1.43.13-fpm-alpine`, `1.43-fpm-alpine`, `lts-fpm-alpine`](https://github.com/wikimedia/mediawiki-docker/blob/2acb9f3d4a7f06ed6cffbc3452dbb4d3c54a249b/1.43/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
