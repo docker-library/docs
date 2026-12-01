@@ -26,7 +26,9 @@ WARNING:
 
 -	[`3.8.8`, `3.8`, `3.8.8-jre-17`, `3.8-jre-17`](https://github.com/31z4/zookeeper-docker/blob/8b5c6485a961db956c6da7840028fc5faa355a41/3.8.8/Dockerfile)
 
--	[`3.9.7`, `3.9`, `3.9.7-jre-17`, `3.9-jre-17`, `latest`](https://github.com/31z4/zookeeper-docker/blob/8b5c6485a961db956c6da7840028fc5faa355a41/3.9.7/Dockerfile)
+-	[`3.9.7`, `3.9`, `3.9.7-jre-17`, `3.9-jre-17`](https://github.com/31z4/zookeeper-docker/blob/8b5c6485a961db956c6da7840028fc5faa355a41/3.9.7/Dockerfile)
+
+-	[`3.10.0`, `3.10`, `3.10.0-jre-17`, `3.10-jre-17`, `latest`](https://github.com/31z4/zookeeper-docker/blob/e97d499bf8bedb76456613275033bc7439873308/3.10.0/Dockerfile)
 
 # Quick reference (cont.)
 
