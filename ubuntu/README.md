@@ -26,11 +26,13 @@ WARNING:
 
 -	[`22.04`, `jammy-20261114.1`, `jammy`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/oci/index.json?h=refs/tags/dist-jammy-amd64-20261114.1-426445ec&id=426445ec112630b45a6e2e5a0c09ada1a1a8407a)
 
--	[`24.04`, `noble-20261110.1`, `noble`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/oci/index.json?h=refs/tags/dist-noble-amd64-20261110.1-3160ed72&id=3160ed726dafb8da2af14f4a2b3420c9e9886fb6)
+-	[`24.04`, `noble-20261120.1`, `noble`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/oci/index.json?h=refs/tags/dist-noble-amd64-20261120.1-0816ddea&id=0816ddea57d8625393c41dbcb72a88bd8531c752)
 
--	[`26.04`, `resolute-20261105.1`, `resolute`, `latest`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/oci/index.json?h=refs/tags/dist-resolute-amd64-20261105.1-953a9720&id=953a97207f60cb0bca021a65d0417b7256f243af)
+-	[`26.04`, `resolute-20261123`, `resolute`, `latest`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/oci/index.json?h=refs/tags/dist-resolute-amd64-20261123-bab010ee&id=bab010eecf6392c905f5336285a328432c7f051d)
 
 -	[`26.10`, `stonking-20261117.1`, `stonking`, `rolling`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/oci/index.json?h=refs/tags/dist-stonking-amd64-20261117.1-bd7451d4&id=bd7451d411fcdc8f935559033216b92d7757aa97)
+
+-	[`27.04`, `tenacious-20261129.1`, `tenacious`, `devel`](https://git.launchpad.net/cloud-images/+oci/ubuntu-base/tree/oci/index.json?h=refs/tags/dist-tenacious-amd64-20261129.1-6685d19a&id=6685d19a0606f4cf14b7728cc446f29130df518b)
 
 # Quick reference (cont.)
 
