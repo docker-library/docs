@@ -77,7 +77,7 @@ MariaDB Server is one of the most popular database servers in the world. It's ma
 
 The intent is also to maintain high compatibility with MySQL, ensuring a library binary equivalency and exact matching with MySQL APIs and commands. MariaDB developers continue to develop new features and improve performance to better serve its users.
 
-![logo](https://raw.githubusercontent.com/docker-library/docs/554e4b9aaac2e266b9ab31e9a312cb6f96d69286/mariadb/logo.png)
+![logo](https://raw.githubusercontent.com/docker-library/docs/9e912c22763d8a9e31a369ecb2e21b21264494e1/mariadb/logo.svg?sanitize=true)
 
 # How to use this image
 
