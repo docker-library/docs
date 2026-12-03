@@ -24,13 +24,17 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.5-dev14`, `3.5-dev`, `3.5-dev14-trixie`, `3.5-dev-trixie`](https://github.com/docker-library/haproxy/blob/9693a29f86842bc5ef356dcce4ff1f5d395b9da6/3.5/Dockerfile)
+-	[`3.6-dev0`, `3.6-dev`, `3.6-dev0-trixie`, `3.6-dev-trixie`](https://github.com/docker-library/haproxy/blob/f39e9c9fc4e48faed7115703980261521fb17f73/3.6/Dockerfile)
 
--	[`3.5-dev14-alpine`, `3.5-dev-alpine`, `3.5-dev14-alpine3.24`, `3.5-dev-alpine3.24`](https://github.com/docker-library/haproxy/blob/9693a29f86842bc5ef356dcce4ff1f5d395b9da6/3.5/alpine/Dockerfile)
+-	[`3.6-dev0-alpine`, `3.6-dev-alpine`, `3.6-dev0-alpine3.24`, `3.6-dev-alpine3.24`](https://github.com/docker-library/haproxy/blob/f39e9c9fc4e48faed7115703980261521fb17f73/3.6/alpine/Dockerfile)
 
--	[`3.4.9`, `3.4`, `latest`, `lts`, `3.4.9-trixie`, `3.4-trixie`, `trixie`, `lts-trixie`](https://github.com/docker-library/haproxy/blob/6c71f78b9f09e6ad10edcd56f1c272a7913f16b3/3.4/Dockerfile)
+-	[`3.5.0`, `3.5`, `latest`, `3.5.0-trixie`, `3.5-trixie`, `trixie`](https://github.com/docker-library/haproxy/blob/eebc49d8eae18f4a24fab2ef1fd3a0ba13316966/3.5/Dockerfile)
 
--	[`3.4.9-alpine`, `3.4-alpine`, `alpine`, `lts-alpine`, `3.4.9-alpine3.24`, `3.4-alpine3.24`, `alpine3.24`, `lts-alpine3.24`](https://github.com/docker-library/haproxy/blob/6c71f78b9f09e6ad10edcd56f1c272a7913f16b3/3.4/alpine/Dockerfile)
+-	[`3.5.0-alpine`, `3.5-alpine`, `alpine`, `3.5.0-alpine3.24`, `3.5-alpine3.24`, `alpine3.24`](https://github.com/docker-library/haproxy/blob/eebc49d8eae18f4a24fab2ef1fd3a0ba13316966/3.5/alpine/Dockerfile)
+
+-	[`3.4.9`, `3.4`, `lts`, `3.4.9-trixie`, `3.4-trixie`, `lts-trixie`](https://github.com/docker-library/haproxy/blob/6c71f78b9f09e6ad10edcd56f1c272a7913f16b3/3.4/Dockerfile)
+
+-	[`3.4.9-alpine`, `3.4-alpine`, `lts-alpine`, `3.4.9-alpine3.24`, `3.4-alpine3.24`, `lts-alpine3.24`](https://github.com/docker-library/haproxy/blob/6c71f78b9f09e6ad10edcd56f1c272a7913f16b3/3.4/alpine/Dockerfile)
 
 -	[`3.3.19`, `3.3`, `3.3.19-trixie`, `3.3-trixie`](https://github.com/docker-library/haproxy/blob/478ce34532ed380ea57dd70c49991dc82ed02470/3.3/Dockerfile)
 
