@@ -30,11 +30,11 @@ WARNING:
 
 -	[`18-mariadb-tomcat`, `18.10-mariadb-tomcat`, `18.10.0-mariadb-tomcat`, `mariadb-tomcat`, `stable-mariadb-tomcat`, `stable-mariadb`](https://github.com/xwiki/xwiki-docker/blob/6bbc8de7dc4e3effc2dffcaa6a8eb8faf7189bcc/18/mariadb-tomcat/Dockerfile)
 
--	[`18.4`, `18.4.8`, `18.4-mysql-tomcat`, `18.4.8-mysql-tomcat`](https://github.com/xwiki/xwiki-docker/blob/e84432fc826a3b3482139e3b4522797fa803aad2/18.4/mysql-tomcat/Dockerfile)
+-	[`18.4`, `18.4.9`, `18.4-mysql-tomcat`, `18.4.9-mysql-tomcat`](https://github.com/xwiki/xwiki-docker/blob/bc6db0558117886ec4c1364273598d08a1009437/18.4/mysql-tomcat/Dockerfile)
 
--	[`18.4-postgres-tomcat`, `18.4.8-postgres-tomcat`](https://github.com/xwiki/xwiki-docker/blob/e84432fc826a3b3482139e3b4522797fa803aad2/18.4/postgres-tomcat/Dockerfile)
+-	[`18.4-postgres-tomcat`, `18.4.9-postgres-tomcat`](https://github.com/xwiki/xwiki-docker/blob/bc6db0558117886ec4c1364273598d08a1009437/18.4/postgres-tomcat/Dockerfile)
 
--	[`18.4-mariadb-tomcat`, `18.4.8-mariadb-tomcat`](https://github.com/xwiki/xwiki-docker/blob/e84432fc826a3b3482139e3b4522797fa803aad2/18.4/mariadb-tomcat/Dockerfile)
+-	[`18.4-mariadb-tomcat`, `18.4.9-mariadb-tomcat`](https://github.com/xwiki/xwiki-docker/blob/bc6db0558117886ec4c1364273598d08a1009437/18.4/mariadb-tomcat/Dockerfile)
 
 -	[`17`, `17.10`, `17.10.15`, `17-mysql-tomcat`, `17.10-mysql-tomcat`, `17.10.15-mysql-tomcat`, `lts-mysql-tomcat`, `lts-mysql`, `lts`](https://github.com/xwiki/xwiki-docker/blob/e84432fc826a3b3482139e3b4522797fa803aad2/17/mysql-tomcat/Dockerfile)
 

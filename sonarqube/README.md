@@ -48,7 +48,7 @@ WARNING:
 
 -	[`2025.4.12-datacenter-search`, `2025.4-datacenter-search`, `2025.4-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/fd7aadca9a77867ff9a4e2195ff67d3b9f2a946b/commercial-editions/datacenter/search/Dockerfile)
 
--	[`26.11.0.134175-community`, `community`, `latest`](https://github.com/SonarSource/docker-sonarqube/blob/fa565e45fe6569f4a0326d2d6731e847ceae15c4/community-build/Dockerfile)
+-	[`26.12.0.136340-community`, `community`, `latest`](https://github.com/SonarSource/docker-sonarqube/blob/fd297dceaabbb8b3fc0981a9cf41d49ecdd27681/community-build/Dockerfile)
 
 # Quick reference (cont.)
 

@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`20.0-20261123`, `20.0`, `20`, `latest`](https://github.com/odoo/docker/blob/ec04c28854cf137fbc4eddea70dd90ace92b5fb1/20.0/Dockerfile)
+-	[`20.0-20261203`, `20.0`, `20`, `latest`](https://github.com/odoo/docker/blob/5e49be1d5df773e6d07df0b51eee54fde8091c56/20.0/Dockerfile)
 
--	[`19.0-20261123`, `19.0`, `19`](https://github.com/odoo/docker/blob/ec04c28854cf137fbc4eddea70dd90ace92b5fb1/19.0/Dockerfile)
+-	[`19.0-20261203`, `19.0`, `19`](https://github.com/odoo/docker/blob/5e49be1d5df773e6d07df0b51eee54fde8091c56/19.0/Dockerfile)
 
--	[`18.0-20261124`, `18.0`, `18`](https://github.com/odoo/docker/blob/ec04c28854cf137fbc4eddea70dd90ace92b5fb1/18.0/Dockerfile)
+-	[`18.0-20261203`, `18.0`, `18`](https://github.com/odoo/docker/blob/5e49be1d5df773e6d07df0b51eee54fde8091c56/18.0/Dockerfile)
 
 # Quick reference (cont.)
 
