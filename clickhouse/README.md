@@ -24,15 +24,15 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`latest`, `jammy`, `26.11`, `26.11-jammy`, `26.11.3`, `26.11.3-jammy`, `26.11.3.10`, `26.11.3.10-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.11.3.10/Dockerfile.ubuntu)
+-	[`latest`, `jammy`, `26.11`, `26.11-jammy`, `26.11.9`, `26.11.9-jammy`, `26.11.9.22`, `26.11.9.22-jammy`](https://github.com/ClickHouse/docker-library/blob/615555bf6e385ba76a038ebca516506aad5a7e69/server/26.11.9.22/Dockerfile.ubuntu)
 
--	[`26.10`, `26.10-jammy`, `26.10.14`, `26.10.14-jammy`, `26.10.14.14`, `26.10.14.14-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.10.14.14/Dockerfile.ubuntu)
+-	[`26.10`, `26.10-jammy`, `26.10.20`, `26.10.20-jammy`, `26.10.20.19`, `26.10.20.19-jammy`](https://github.com/ClickHouse/docker-library/blob/615555bf6e385ba76a038ebca516506aad5a7e69/server/26.10.20.19/Dockerfile.ubuntu)
 
--	[`26.9`, `26.9-jammy`, `26.9.40`, `26.9.40-jammy`, `26.9.40.9`, `26.9.40.9-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.9.40.9/Dockerfile.ubuntu)
+-	[`26.9`, `26.9-jammy`, `26.9.45`, `26.9.45-jammy`, `26.9.45.22`, `26.9.45.22-jammy`](https://github.com/ClickHouse/docker-library/blob/615555bf6e385ba76a038ebca516506aad5a7e69/server/26.9.45.22/Dockerfile.ubuntu)
 
--	[`lts`, `lts-jammy`, `26.8`, `26.8-jammy`, `26.8.48`, `26.8.48-jammy`, `26.8.48.11`, `26.8.48.11-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.8.48.11/Dockerfile.ubuntu)
+-	[`lts`, `lts-jammy`, `26.8`, `26.8-jammy`, `26.8.54`, `26.8.54-jammy`, `26.8.54.12`, `26.8.54.12-jammy`](https://github.com/ClickHouse/docker-library/blob/615555bf6e385ba76a038ebca516506aad5a7e69/server/26.8.54.12/Dockerfile.ubuntu)
 
--	[`26.3`, `26.3-jammy`, `26.3.72`, `26.3.72-jammy`, `26.3.72.6`, `26.3.72.6-jammy`](https://github.com/ClickHouse/docker-library/blob/90a0659ea8790900082c41438e6e2ac22a2069fc/server/26.3.72.6/Dockerfile.ubuntu)
+-	[`26.3`, `26.3-jammy`, `26.3.77`, `26.3.77-jammy`, `26.3.77.6`, `26.3.77.6-jammy`](https://github.com/ClickHouse/docker-library/blob/615555bf6e385ba76a038ebca516506aad5a7e69/server/26.3.77.6/Dockerfile.ubuntu)
 
 # Quick reference (cont.)
 
