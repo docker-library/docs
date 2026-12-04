@@ -36,13 +36,13 @@ WARNING:
 
 -	[`4.3.7-windowsservercore-ltsc2022`, `4.3-windowsservercore-ltsc2022`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2636eee6b67d0c99730e4ab1d0d752d66809e3fa/4.3/windowsservercore-ltsc2022/Dockerfile)
 
--	[`4.3.7-alpine3.24`, `4.3-alpine3.24`, `4.3.7-alpine`, `4.3-alpine`](https://github.com/HaxeFoundation/docker-library-haxe/blob/a6da5fc1fdee9a0fe1a35ab0a85f370071849112/4.3/alpine3.24/Dockerfile)
+-	[`4.3.7-alpine3.25`, `4.3-alpine3.25`, `4.3.7-alpine`, `4.3-alpine`](https://github.com/HaxeFoundation/docker-library-haxe/blob/6f33f2575f34499f02d72bcb15b17542d1c190e3/4.3/alpine3.25/Dockerfile)
+
+-	[`4.3.7-alpine3.24`, `4.3-alpine3.24`](https://github.com/HaxeFoundation/docker-library-haxe/blob/a6da5fc1fdee9a0fe1a35ab0a85f370071849112/4.3/alpine3.24/Dockerfile)
 
 -	[`4.3.7-alpine3.23`, `4.3-alpine3.23`](https://github.com/HaxeFoundation/docker-library-haxe/blob/b235f810bf048b25bc8fc70ef20915452a5a76f9/4.3/alpine3.23/Dockerfile)
 
 -	[`4.3.7-alpine3.22`, `4.3-alpine3.22`](https://github.com/HaxeFoundation/docker-library-haxe/blob/29c1c10f60a3d5d96c92c23ed8d07f5393c962b5/4.3/alpine3.22/Dockerfile)
-
--	[`4.3.7-alpine3.21`, `4.3-alpine3.21`](https://github.com/HaxeFoundation/docker-library-haxe/blob/29c1c10f60a3d5d96c92c23ed8d07f5393c962b5/4.3/alpine3.21/Dockerfile)
 
 -	[`5.0.0-preview.1-trixie`, `5.0.0-trixie`, `5.0-trixie`](https://github.com/HaxeFoundation/docker-library-haxe/blob/aca4363c144c332aa3ab1905330d395d7f43a298/5.0/trixie/Dockerfile)
 
@@ -52,13 +52,13 @@ WARNING:
 
 -	[`5.0.0-preview.1-windowsservercore-ltsc2022`, `5.0.0-windowsservercore-ltsc2022`, `5.0-windowsservercore-ltsc2022`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2636eee6b67d0c99730e4ab1d0d752d66809e3fa/5.0/windowsservercore-ltsc2022/Dockerfile)
 
--	[`5.0.0-preview.1-alpine3.24`, `5.0.0-preview.1-alpine`, `5.0.0-alpine3.24`, `5.0-alpine3.24`, `5.0.0-alpine`, `5.0-alpine`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2204a501180eac277a5c25375fdf2f8ee107ed3a/5.0/alpine3.24/Dockerfile)
+-	[`5.0.0-preview.1-alpine3.25`, `5.0.0-preview.1-alpine`, `5.0.0-alpine3.25`, `5.0-alpine3.25`, `5.0.0-alpine`, `5.0-alpine`](https://github.com/HaxeFoundation/docker-library-haxe/blob/6f33f2575f34499f02d72bcb15b17542d1c190e3/5.0/alpine3.25/Dockerfile)
+
+-	[`5.0.0-preview.1-alpine3.24`, `5.0.0-alpine3.24`, `5.0-alpine3.24`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2204a501180eac277a5c25375fdf2f8ee107ed3a/5.0/alpine3.24/Dockerfile)
 
 -	[`5.0.0-preview.1-alpine3.23`, `5.0.0-alpine3.23`, `5.0-alpine3.23`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2204a501180eac277a5c25375fdf2f8ee107ed3a/5.0/alpine3.23/Dockerfile)
 
 -	[`5.0.0-preview.1-alpine3.22`, `5.0.0-alpine3.22`, `5.0-alpine3.22`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2204a501180eac277a5c25375fdf2f8ee107ed3a/5.0/alpine3.22/Dockerfile)
-
--	[`5.0.0-preview.1-alpine3.21`, `5.0.0-alpine3.21`, `5.0-alpine3.21`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2204a501180eac277a5c25375fdf2f8ee107ed3a/5.0/alpine3.21/Dockerfile)
 
 -	[`4.2.5-bookworm`, `4.2-bookworm`](https://github.com/HaxeFoundation/docker-library-haxe/blob/2636eee6b67d0c99730e4ab1d0d752d66809e3fa/4.2/bookworm/Dockerfile)
 
