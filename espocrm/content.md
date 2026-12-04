@@ -161,6 +161,95 @@ docker compose pull && docker compose up -d
 
 Within a few minutes the container will be upgraded to the latest version.
 
+## Maintenance
+
+After deploying EspoCRM, regular maintenance is essential for optimal performance and troubleshooting. Choose the commands appropriate for your deployment method.
+
+### Docker Run
+
+When using Docker Run, you can manage your containers individually using Docker commands.
+
+#### Status
+
+```bash
+# Running containers
+docker ps -a
+
+# Resource usage
+docker stats espocrm espocrm-db espocrm-daemon
+```
+
+#### View logs
+
+```bash
+# For a specific container
+docker logs espocrm
+
+# Follow logs in real-time
+docker logs -f espocrm
+```
+
+#### Reset and cleanup
+
+```bash
+# Restart all containers
+docker restart espocrm espocrm-db espocrm-daemon
+
+# Stop all containers
+docker stop espocrm espocrm-db espocrm-daemon
+
+# Remove all containers
+docker rm espocrm espocrm-db espocrm-daemon
+
+# Remove network
+docker network rm espocrm-network
+
+# Remove volumes (all data will be lost)
+docker volume rm espocrm-db espocrm-data espocrm-custom espocrm-custom-client
+```
+
+### Docker Compose
+
+Docker Compose provides streamlined commands to manage all services together.
+
+Navigate to your EspoCRM container directory (where your `docker-compose.yml` file is located) before running any of the commands below.
+
+#### Status
+
+```bash
+# Running containers
+docker compose ps
+
+# Resource usage
+docker compose stats
+```
+
+#### View logs
+
+```bash
+# For all services
+docker compose logs
+
+# For a specific service
+docker compose logs espocrm
+
+# Follow logs in real-time
+docker compose logs -f espocrm
+```
+
+#### Reset and cleanup
+
+```bash
+# Restart all containers
+docker compose restart
+
+# Stop and remove all containers (preserves volumes and data)
+docker compose down
+
+# Stop and remove all containers, networks, and volumes (all data will be lost)
+docker compose down --volumes
+```
+
 ## Docker Secrets
 
 To securely pass sensitive information, append `_FILE` to any [supported environment variable](#environment-variables). When this suffix is used, the variable's value is read from a file inside the container instead of being specified directly. This can be used with Docker secrets stored in `/run/secrets/<secret_name>` files. For example:
