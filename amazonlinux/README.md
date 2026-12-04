@@ -28,11 +28,11 @@ The `1`, `2018.03`, and `2018.03.0.20231218.0` tags of this image are EOL ([Dece
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2023`, `latest`, `2023.12.20261120.0`](https://github.com/amazonlinux/container-images/blob/ef85335fe8c02971fb9d0831a67d4f436a4d0c22/Dockerfile)
+-	[`2023`, `latest`, `2023.12.20261127.0`](https://github.com/amazonlinux/container-images/blob/7746b72e66ce406e840560177766df45dbef00f8/Dockerfile)
 
--	[`2`, `2.0.20261120.0`](https://github.com/amazonlinux/container-images/blob/3aa47a08d3a265a0483a4f52db78406faa7d415b/Dockerfile)
+-	[`2`, `2.0.20261127.0`](https://github.com/amazonlinux/container-images/blob/c8fb891579580d5e5b8b477fb79edf0ea9d57e04/Dockerfile)
 
--	[`2027`, `2027.0.20261120.0`](https://github.com/amazonlinux/container-images/blob/3bb43021d8b58c30f39c259a2ce62f489fbcd65c/Dockerfile)
+-	[`2027`, `2027.0.20261127.0`](https://github.com/amazonlinux/container-images/blob/f815b7646c3cda44610ac1c9094f69311fe228a4/Dockerfile)
 
 # Quick reference (cont.)
 

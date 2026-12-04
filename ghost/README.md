@@ -24,13 +24,13 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.80.0-bookworm`, `6.80.0`, `6.80-bookworm`, `6.80`, `6-bookworm`, `6`, `bookworm`, `latest`](https://github.com/TryGhost/docker-library-ghost/blob/731f82cd42341391314cdd3c85db30caa33947f4/6/bookworm/Dockerfile)
+-	[`6.81.0-bookworm`, `6.81.0`, `6.81-bookworm`, `6.81`, `6-bookworm`, `6`, `bookworm`, `latest`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6/bookworm/Dockerfile)
 
--	[`6.80.0-alpine3.23`, `6.80.0-alpine`, `6.80-alpine3.23`, `6.80-alpine`, `6-alpine3.23`, `6-alpine`, `alpine3.23`, `alpine`](https://github.com/TryGhost/docker-library-ghost/blob/731f82cd42341391314cdd3c85db30caa33947f4/6/alpine3.23/Dockerfile)
+-	[`6.81.0-alpine3.24`, `6.81.0-alpine`, `6.81-alpine3.24`, `6.81-alpine`, `6-alpine3.24`, `6-alpine`, `alpine3.24`, `alpine`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6/alpine3.24/Dockerfile)
 
--	[`6.80.0-next-bookworm`, `6.80.0-next`, `6.80-next-bookworm`, `6.80-next`, `6-next-bookworm`, `6-next`, `next-bookworm`, `next`](https://github.com/TryGhost/docker-library-ghost/blob/731f82cd42341391314cdd3c85db30caa33947f4/6-next/bookworm/Dockerfile)
+-	[`6.81.0-next-trixie`, `6.81.0-next`, `6.81-next-trixie`, `6.81-next`, `6-next-trixie`, `6-next`, `next-trixie`, `next`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6-next/trixie/Dockerfile)
 
--	[`6.80.0-next-alpine3.23`, `6.80.0-next-alpine`, `6.80-next-alpine3.23`, `6.80-next-alpine`, `6-next-alpine3.23`, `6-next-alpine`, `next-alpine3.23`, `next-alpine`](https://github.com/TryGhost/docker-library-ghost/blob/731f82cd42341391314cdd3c85db30caa33947f4/6-next/alpine3.23/Dockerfile)
+-	[`6.81.0-next-alpine3.24`, `6.81.0-next-alpine`, `6.81-next-alpine3.24`, `6.81-next-alpine`, `6-next-alpine3.24`, `6-next-alpine`, `next-alpine3.24`, `next-alpine`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6-next/alpine3.24/Dockerfile)
 
 # Quick reference (cont.)
 
@@ -246,7 +246,7 @@ The `ghost` images come in many flavors, each designed for a specific use case.
 
 This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
 
-Some of these tags may have names like bookworm in them. These are the suite code names for releases of [Debian](https://wiki.debian.org/DebianReleases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Debian.
+Some of these tags may have names like bookworm or trixie in them. These are the suite code names for releases of [Debian](https://wiki.debian.org/DebianReleases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Debian.
 
 ## `ghost:<version>-alpine`
 
