@@ -90,11 +90,11 @@ You can read the instructions for installing EspoCRM in conjunction with Caddy i
 
 The commands and configuration files contain placeholder passwords. Before running anything, replace each placeholder with your own strong, unique password. Never deploy EspoCRM with the placeholder values.
 
-| Placeholder | Variables | What it is |
-|---|---|---|
-| `your_admin_password` | `ESPOCRM_ADMIN_PASSWORD` | Password of the EspoCRM administrator account (username `admin`) that you use to log in to the web interface. |
-| `your_database_password` | `MARIADB_PASSWORD`, `ESPOCRM_DATABASE_PASSWORD` | Password of the `espocrm` database user, which EspoCRM uses to connect to MariaDB. Both variables must have the same value. |
-| `your_database_root_password` | `MARIADB_ROOT_PASSWORD` | Password of the MariaDB `root` user. EspoCRM does not use it, but you will need it for database administration, such as backups or manual SQL queries. |
+| Placeholder                   | Variables                                       | What it is                                                                                                                                             |
+|-------------------------------|-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `your_admin_password`         | `ESPOCRM_ADMIN_PASSWORD`                        | Password of the EspoCRM administrator account (username `admin`) that you use to log in to the web interface.                                          |
+| `your_database_password`      | `MARIADB_PASSWORD`, `ESPOCRM_DATABASE_PASSWORD` | Password of the `espocrm` database user, which EspoCRM uses to connect to MariaDB. Both variables must have the same value.                            |
+| `your_database_root_password` | `MARIADB_ROOT_PASSWORD`                         | Password of the MariaDB `root` user. EspoCRM does not use it, but you will need it for database administration, such as backups or manual SQL queries. |
 
 ### Choosing a password
 
