@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.6.45`, `1.6`, `1`, `latest`, `1.6.45-trixie`, `1.6-trixie`, `1-trixie`, `trixie`](https://github.com/docker-library/memcached/blob/53ac0ecb0bf88b471a0110f8996ce791baf1a667/1/debian/Dockerfile)
+-	[`1.6.46`, `1.6`, `1`, `latest`, `1.6.46-trixie`, `1.6-trixie`, `1-trixie`, `trixie`](https://github.com/docker-library/memcached/blob/f6c584ce6744cc0635f023db75c92cfc780b9fb5/1/debian/Dockerfile)
 
--	[`1.6.45-alpine`, `1.6-alpine`, `1-alpine`, `alpine`, `1.6.45-alpine3.24`, `1.6-alpine3.24`, `1-alpine3.24`, `alpine3.24`](https://github.com/docker-library/memcached/blob/53ac0ecb0bf88b471a0110f8996ce791baf1a667/1/alpine/Dockerfile)
+-	[`1.6.46-alpine`, `1.6-alpine`, `1-alpine`, `alpine`, `1.6.46-alpine3.25`, `1.6-alpine3.25`, `1-alpine3.25`, `alpine3.25`](https://github.com/docker-library/memcached/blob/84294c706e389b0d75b486f051e68046b844adbb/1/alpine/Dockerfile)
 
 # Quick reference (cont.)
 

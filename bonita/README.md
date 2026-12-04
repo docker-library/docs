@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2026.2-u0`, `2026.2`, `11.1.0`, `11.1`, `latest`](https://github.com/bonitasoft/bonita-distrib/blob/d6131040bd5418b929e95c9c8225eb71a62d4e2c/docker/Dockerfile)
+-	[`2026.2-u5`, `2026.2`, `11.1.5`, `11.1`, `latest`](https://github.com/bonitasoft/bonita-distrib/blob/4993b46b5b699ab82b34f49c9cec6374b6126e99/docker/Dockerfile)
 
 # Quick reference (cont.)
 
@@ -279,7 +279,7 @@ This optional environment variable is used to enable/disable the [Java Security 
 
 The logger can be configured by mounting a volume on folder `/opt/bonita/conf/logs` containing the configuration files.
 
-the volume must contain the 2 files [log4j2-loggers.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/10.4.5/tomcat-resources/tomcat-distrib-for-bonita/src/main/resources/tomcat/server/conf/log4j2-loggers.xml) and [log4j2-appenders.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/10.4.5/docker/files/log4j2/log4j2-appenders.xml)
+the volume must contain the 2 files [log4j2-loggers.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.5/tomcat-resources/tomcat-distrib-for-bonita/src/main/resources/tomcat/server/conf/log4j2-loggers.xml) and [log4j2-appenders.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.5/docker/files/log4j2/log4j2-appenders.xml)
 
 Any change made to one of this 2 files is automatically hot-reloaded and taken into account immediately.
 
@@ -338,13 +338,13 @@ For updating from a version before 7.10.0, please refer to the [documentation](h
 -	Retrieve the last update tool archive from https://www.ofelia.com/downloads
 
 	```console
-	unzip bonita-update-tool-3.10.0.zip
+	unzip bonita-update-tool-3.10.1.zip
 	```
 
 -	Configure the update tool
 
 	```console
-	$ cd bonita-update-tool-3.10.0
+	$ cd bonita-update-tool-3.10.1
 	```
 
 	edit the update tool configuration file `Config.properties` to point towards the database.
@@ -373,7 +373,7 @@ For updating from a version before 7.10.0, please refer to the [documentation](h
 -	Launch the new container pointing towards the copy of the database.
 
 	```console
-	$ docker run --name=bonita --link mydbpostgres:postgres -e "DB_NAME=newbonitadb" -e "DB_USER=newbonitauser" -e "DB_PASS=newbonitapass" -d -p 8081:8080 bonita:2026.2-u0
+	$ docker run --name=bonita --link mydbpostgres:postgres -e "DB_NAME=newbonitadb" -e "DB_USER=newbonitauser" -e "DB_PASS=newbonitapass" -d -p 8081:8080 bonita:2026.2-u5
 	```
 
 For more details regarding Bonita update and for version before 7.10.0, see the [documentation](https://documentation.ofelia.com/bonita/latest/version-update/update-overview).

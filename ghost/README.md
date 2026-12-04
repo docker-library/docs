@@ -24,13 +24,13 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.81.0-bookworm`, `6.81.0`, `6.81-bookworm`, `6.81`, `6-bookworm`, `6`, `bookworm`, `latest`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6/bookworm/Dockerfile)
+-	[`6.81.1-bookworm`, `6.81.1`, `6.81-bookworm`, `6.81`, `6-bookworm`, `6`, `bookworm`, `latest`](https://github.com/TryGhost/docker-library-ghost/blob/ad5a4aef49102876ca298c5f0b809dd68bb0e60f/6/bookworm/Dockerfile)
 
--	[`6.81.0-alpine3.24`, `6.81.0-alpine`, `6.81-alpine3.24`, `6.81-alpine`, `6-alpine3.24`, `6-alpine`, `alpine3.24`, `alpine`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6/alpine3.24/Dockerfile)
+-	[`6.81.1-alpine3.24`, `6.81.1-alpine`, `6.81-alpine3.24`, `6.81-alpine`, `6-alpine3.24`, `6-alpine`, `alpine3.24`, `alpine`](https://github.com/TryGhost/docker-library-ghost/blob/ad5a4aef49102876ca298c5f0b809dd68bb0e60f/6/alpine3.24/Dockerfile)
 
--	[`6.81.0-next-trixie`, `6.81.0-next`, `6.81-next-trixie`, `6.81-next`, `6-next-trixie`, `6-next`, `next-trixie`, `next`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6-next/trixie/Dockerfile)
+-	[`6.81.1-next-trixie`, `6.81.1-next`, `6.81-next-trixie`, `6.81-next`, `6-next-trixie`, `6-next`, `next-trixie`, `next`](https://github.com/TryGhost/docker-library-ghost/blob/ad5a4aef49102876ca298c5f0b809dd68bb0e60f/6-next/trixie/Dockerfile)
 
--	[`6.81.0-next-alpine3.24`, `6.81.0-next-alpine`, `6.81-next-alpine3.24`, `6.81-next-alpine`, `6-next-alpine3.24`, `6-next-alpine`, `next-alpine3.24`, `next-alpine`](https://github.com/TryGhost/docker-library-ghost/blob/5d7a24bc6aad523f3d0be451610f8c46c6db3c02/6-next/alpine3.24/Dockerfile)
+-	[`6.81.1-next-alpine3.24`, `6.81.1-next-alpine`, `6.81-next-alpine3.24`, `6.81-next-alpine`, `6-next-alpine3.24`, `6-next-alpine`, `next-alpine3.24`, `next-alpine`](https://github.com/TryGhost/docker-library-ghost/blob/ad5a4aef49102876ca298c5f0b809dd68bb0e60f/6-next/alpine3.24/Dockerfile)
 
 # Quick reference (cont.)
 

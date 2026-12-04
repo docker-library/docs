@@ -36,29 +36,29 @@ WARNING:
 
 -	[`12.0.0-rc1-php8.5-fpm-alpine3.23`, `12.0-rc-php8.5-fpm-alpine3.23`, `12.0.0-rc1-fpm-alpine3.23`, `12.0-rc-fpm-alpine3.23`](https://github.com/docker-library/drupal/blob/b478ef529d2189497b2d2e2f9c87a060121c689c/12.0-rc/php8.5/fpm-alpine3.23/Dockerfile)
 
--	[`11.5.0-beta1-php8.5-apache-trixie`, `11.5-rc-php8.5-apache-trixie`, `11.5.0-beta1-php8.5-apache`, `11.5-rc-php8.5-apache`, `11.5.0-beta1-php8.5`, `11.5-rc-php8.5`, `11.5.0-beta1-apache-trixie`, `11.5-rc-apache-trixie`, `11.5.0-beta1-apache`, `11.5-rc-apache`, `11.5.0-beta1`, `11.5-rc`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.5/apache-trixie/Dockerfile)
+-	[`11.5.0-rc1-php8.5-apache-trixie`, `11.5-rc-php8.5-apache-trixie`, `11.5.0-rc1-php8.5-apache`, `11.5-rc-php8.5-apache`, `11.5.0-rc1-php8.5`, `11.5-rc-php8.5`, `11.5.0-rc1-apache-trixie`, `11.5-rc-apache-trixie`, `11.5.0-rc1-apache`, `11.5-rc-apache`, `11.5.0-rc1`, `11.5-rc`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.5/apache-trixie/Dockerfile)
 
--	[`11.5.0-beta1-php8.5-fpm-trixie`, `11.5-rc-php8.5-fpm-trixie`, `11.5.0-beta1-php8.5-fpm`, `11.5-rc-php8.5-fpm`, `11.5.0-beta1-fpm-trixie`, `11.5-rc-fpm-trixie`, `11.5.0-beta1-fpm`, `11.5-rc-fpm`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.5/fpm-trixie/Dockerfile)
+-	[`11.5.0-rc1-php8.5-fpm-trixie`, `11.5-rc-php8.5-fpm-trixie`, `11.5.0-rc1-php8.5-fpm`, `11.5-rc-php8.5-fpm`, `11.5.0-rc1-fpm-trixie`, `11.5-rc-fpm-trixie`, `11.5.0-rc1-fpm`, `11.5-rc-fpm`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.5/fpm-trixie/Dockerfile)
 
--	[`11.5.0-beta1-php8.5-apache-bookworm`, `11.5-rc-php8.5-apache-bookworm`, `11.5.0-beta1-apache-bookworm`, `11.5-rc-apache-bookworm`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.5/apache-bookworm/Dockerfile)
+-	[`11.5.0-rc1-php8.5-apache-bookworm`, `11.5-rc-php8.5-apache-bookworm`, `11.5.0-rc1-apache-bookworm`, `11.5-rc-apache-bookworm`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.5/apache-bookworm/Dockerfile)
 
--	[`11.5.0-beta1-php8.5-fpm-bookworm`, `11.5-rc-php8.5-fpm-bookworm`, `11.5.0-beta1-fpm-bookworm`, `11.5-rc-fpm-bookworm`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.5/fpm-bookworm/Dockerfile)
+-	[`11.5.0-rc1-php8.5-fpm-bookworm`, `11.5-rc-php8.5-fpm-bookworm`, `11.5.0-rc1-fpm-bookworm`, `11.5-rc-fpm-bookworm`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.5/fpm-bookworm/Dockerfile)
 
--	[`11.5.0-beta1-php8.5-fpm-alpine3.24`, `11.5-rc-php8.5-fpm-alpine3.24`, `11.5.0-beta1-php8.5-fpm-alpine`, `11.5-rc-php8.5-fpm-alpine`, `11.5.0-beta1-fpm-alpine3.24`, `11.5-rc-fpm-alpine3.24`, `11.5.0-beta1-fpm-alpine`, `11.5-rc-fpm-alpine`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.5/fpm-alpine3.24/Dockerfile)
+-	[`11.5.0-rc1-php8.5-fpm-alpine3.24`, `11.5-rc-php8.5-fpm-alpine3.24`, `11.5.0-rc1-php8.5-fpm-alpine`, `11.5-rc-php8.5-fpm-alpine`, `11.5.0-rc1-fpm-alpine3.24`, `11.5-rc-fpm-alpine3.24`, `11.5.0-rc1-fpm-alpine`, `11.5-rc-fpm-alpine`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.5/fpm-alpine3.24/Dockerfile)
 
--	[`11.5.0-beta1-php8.5-fpm-alpine3.23`, `11.5-rc-php8.5-fpm-alpine3.23`, `11.5.0-beta1-fpm-alpine3.23`, `11.5-rc-fpm-alpine3.23`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.5/fpm-alpine3.23/Dockerfile)
+-	[`11.5.0-rc1-php8.5-fpm-alpine3.23`, `11.5-rc-php8.5-fpm-alpine3.23`, `11.5.0-rc1-fpm-alpine3.23`, `11.5-rc-fpm-alpine3.23`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.5/fpm-alpine3.23/Dockerfile)
 
--	[`11.5.0-beta1-php8.4-apache-trixie`, `11.5-rc-php8.4-apache-trixie`, `11.5.0-beta1-php8.4-apache`, `11.5-rc-php8.4-apache`, `11.5.0-beta1-php8.4`, `11.5-rc-php8.4`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.4/apache-trixie/Dockerfile)
+-	[`11.5.0-rc1-php8.4-apache-trixie`, `11.5-rc-php8.4-apache-trixie`, `11.5.0-rc1-php8.4-apache`, `11.5-rc-php8.4-apache`, `11.5.0-rc1-php8.4`, `11.5-rc-php8.4`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.4/apache-trixie/Dockerfile)
 
--	[`11.5.0-beta1-php8.4-fpm-trixie`, `11.5-rc-php8.4-fpm-trixie`, `11.5.0-beta1-php8.4-fpm`, `11.5-rc-php8.4-fpm`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.4/fpm-trixie/Dockerfile)
+-	[`11.5.0-rc1-php8.4-fpm-trixie`, `11.5-rc-php8.4-fpm-trixie`, `11.5.0-rc1-php8.4-fpm`, `11.5-rc-php8.4-fpm`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.4/fpm-trixie/Dockerfile)
 
--	[`11.5.0-beta1-php8.4-apache-bookworm`, `11.5-rc-php8.4-apache-bookworm`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.4/apache-bookworm/Dockerfile)
+-	[`11.5.0-rc1-php8.4-apache-bookworm`, `11.5-rc-php8.4-apache-bookworm`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.4/apache-bookworm/Dockerfile)
 
--	[`11.5.0-beta1-php8.4-fpm-bookworm`, `11.5-rc-php8.4-fpm-bookworm`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.4/fpm-bookworm/Dockerfile)
+-	[`11.5.0-rc1-php8.4-fpm-bookworm`, `11.5-rc-php8.4-fpm-bookworm`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.4/fpm-bookworm/Dockerfile)
 
--	[`11.5.0-beta1-php8.4-fpm-alpine3.24`, `11.5-rc-php8.4-fpm-alpine3.24`, `11.5.0-beta1-php8.4-fpm-alpine`, `11.5-rc-php8.4-fpm-alpine`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.4/fpm-alpine3.24/Dockerfile)
+-	[`11.5.0-rc1-php8.4-fpm-alpine3.24`, `11.5-rc-php8.4-fpm-alpine3.24`, `11.5.0-rc1-php8.4-fpm-alpine`, `11.5-rc-php8.4-fpm-alpine`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.4/fpm-alpine3.24/Dockerfile)
 
--	[`11.5.0-beta1-php8.4-fpm-alpine3.23`, `11.5-rc-php8.4-fpm-alpine3.23`](https://github.com/docker-library/drupal/blob/3a791e7d599df49f25adc9d38892e2b94a7ef56e/11.5-rc/php8.4/fpm-alpine3.23/Dockerfile)
+-	[`11.5.0-rc1-php8.4-fpm-alpine3.23`, `11.5-rc-php8.4-fpm-alpine3.23`](https://github.com/docker-library/drupal/blob/f5893bfbb79fbd46798de5f5facb10ef9d682828/11.5-rc/php8.4/fpm-alpine3.23/Dockerfile)
 
 -	[`11.4.14-php8.5-apache-trixie`, `11.4-php8.5-apache-trixie`, `11-php8.5-apache-trixie`, `php8.5-apache-trixie`, `11.4.14-php8.5-apache`, `11.4-php8.5-apache`, `11-php8.5-apache`, `php8.5-apache`, `11.4.14-php8.5`, `11.4-php8.5`, `11-php8.5`, `php8.5`, `11.4.14-apache-trixie`, `11.4-apache-trixie`, `11-apache-trixie`, `apache-trixie`, `11.4.14-apache`, `11.4-apache`, `11-apache`, `apache`, `11.4.14`, `11.4`, `11`, `latest`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.5/apache-trixie/Dockerfile)
 

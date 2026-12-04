@@ -28,49 +28,55 @@ WARNING:
 
 -	[`bookworm-scm`, `oldstable-scm`](https://github.com/docker-library/buildpack-deps/blob/d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae/debian/bookworm/scm/Dockerfile)
 
--	[`bookworm`, `oldstable`](https://github.com/docker-library/buildpack-deps/blob/d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae/debian/bookworm/Dockerfile)
+-	[`bookworm`, `oldstable`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/debian/bookworm/Dockerfile)
 
 -	[`forky-curl`, `testing-curl`](https://github.com/docker-library/buildpack-deps/blob/6fbd1fd6aa17031b10f11a97c31b9da1ac09db76/debian/forky/curl/Dockerfile)
 
 -	[`forky-scm`, `testing-scm`](https://github.com/docker-library/buildpack-deps/blob/6fbd1fd6aa17031b10f11a97c31b9da1ac09db76/debian/forky/scm/Dockerfile)
 
--	[`forky`, `testing`](https://github.com/docker-library/buildpack-deps/blob/6fbd1fd6aa17031b10f11a97c31b9da1ac09db76/debian/forky/Dockerfile)
+-	[`forky`, `testing`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/debian/forky/Dockerfile)
 
 -	[`sid-curl`, `unstable-curl`](https://github.com/docker-library/buildpack-deps/blob/2b3a8b7d1f8875865034be3bab98ddd737e37d5e/debian/sid/curl/Dockerfile)
 
 -	[`sid-scm`, `unstable-scm`](https://github.com/docker-library/buildpack-deps/blob/2b3a8b7d1f8875865034be3bab98ddd737e37d5e/debian/sid/scm/Dockerfile)
 
--	[`sid`, `unstable`](https://github.com/docker-library/buildpack-deps/blob/2b3a8b7d1f8875865034be3bab98ddd737e37d5e/debian/sid/Dockerfile)
+-	[`sid`, `unstable`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/debian/sid/Dockerfile)
 
 -	[`trixie-curl`, `stable-curl`, `curl`](https://github.com/docker-library/buildpack-deps/blob/1f4fe499c668d9a2e1578aa8db4f0b2d14482cf5/debian/trixie/curl/Dockerfile)
 
 -	[`trixie-scm`, `stable-scm`, `scm`](https://github.com/docker-library/buildpack-deps/blob/1f4fe499c668d9a2e1578aa8db4f0b2d14482cf5/debian/trixie/scm/Dockerfile)
 
--	[`trixie`, `stable`, `latest`](https://github.com/docker-library/buildpack-deps/blob/1f4fe499c668d9a2e1578aa8db4f0b2d14482cf5/debian/trixie/Dockerfile)
+-	[`trixie`, `stable`, `latest`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/debian/trixie/Dockerfile)
 
 -	[`jammy-curl`, `22.04-curl`](https://github.com/docker-library/buildpack-deps/blob/93d6db0797f91ab674535553b7e0e762941a02d0/ubuntu/jammy/curl/Dockerfile)
 
 -	[`jammy-scm`, `22.04-scm`](https://github.com/docker-library/buildpack-deps/blob/d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae/ubuntu/jammy/scm/Dockerfile)
 
--	[`jammy`, `22.04`](https://github.com/docker-library/buildpack-deps/blob/d0ecd4b7313e9bc6b00d9a4fe62ad5787bc197ae/ubuntu/jammy/Dockerfile)
+-	[`jammy`, `22.04`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/ubuntu/jammy/Dockerfile)
 
 -	[`noble-curl`, `24.04-curl`](https://github.com/docker-library/buildpack-deps/blob/60dc5f9555c521de086b2f5770514faf69ee2cc4/ubuntu/noble/curl/Dockerfile)
 
 -	[`noble-scm`, `24.04-scm`](https://github.com/docker-library/buildpack-deps/blob/60dc5f9555c521de086b2f5770514faf69ee2cc4/ubuntu/noble/scm/Dockerfile)
 
--	[`noble`, `24.04`](https://github.com/docker-library/buildpack-deps/blob/60dc5f9555c521de086b2f5770514faf69ee2cc4/ubuntu/noble/Dockerfile)
+-	[`noble`, `24.04`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/ubuntu/noble/Dockerfile)
 
 -	[`resolute-curl`, `26.04-curl`](https://github.com/docker-library/buildpack-deps/blob/8330ca1d2319b779c8b7a8aa64bb40dbe568e1e2/ubuntu/resolute/curl/Dockerfile)
 
 -	[`resolute-scm`, `26.04-scm`](https://github.com/docker-library/buildpack-deps/blob/8330ca1d2319b779c8b7a8aa64bb40dbe568e1e2/ubuntu/resolute/scm/Dockerfile)
 
--	[`resolute`, `26.04`](https://github.com/docker-library/buildpack-deps/blob/8330ca1d2319b779c8b7a8aa64bb40dbe568e1e2/ubuntu/resolute/Dockerfile)
+-	[`resolute`, `26.04`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/ubuntu/resolute/Dockerfile)
 
 -	[`stonking-curl`, `26.10-curl`](https://github.com/docker-library/buildpack-deps/blob/5ae2506d6a74c9814762adc724c8a84564a0b2ca/ubuntu/stonking/curl/Dockerfile)
 
 -	[`stonking-scm`, `26.10-scm`](https://github.com/docker-library/buildpack-deps/blob/5ae2506d6a74c9814762adc724c8a84564a0b2ca/ubuntu/stonking/scm/Dockerfile)
 
--	[`stonking`, `26.10`](https://github.com/docker-library/buildpack-deps/blob/5ae2506d6a74c9814762adc724c8a84564a0b2ca/ubuntu/stonking/Dockerfile)
+-	[`stonking`, `26.10`](https://github.com/docker-library/buildpack-deps/blob/5b1345eb26cb329b18b37ccd860f567f6eb9fa54/ubuntu/stonking/Dockerfile)
+
+-	[`tenacious-curl`, `27.04-curl`](https://github.com/docker-library/buildpack-deps/blob/db70a774dee07fa549731e3ebc5037af7c94e1dd/ubuntu/tenacious/curl/Dockerfile)
+
+-	[`tenacious-scm`, `27.04-scm`](https://github.com/docker-library/buildpack-deps/blob/db70a774dee07fa549731e3ebc5037af7c94e1dd/ubuntu/tenacious/scm/Dockerfile)
+
+-	[`tenacious`, `27.04`](https://github.com/docker-library/buildpack-deps/blob/db70a774dee07fa549731e3ebc5037af7c94e1dd/ubuntu/tenacious/Dockerfile)
 
 # Quick reference (cont.)
 
