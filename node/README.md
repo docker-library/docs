@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`27.0.0-alpha.0.2.0-alpine3.23`](https://github.com/nodejs/docker-node/blob/3250455e58a5941a0aa9ce54153564570625d5cd/27/alpine3.23/Dockerfile)
-
 -	[`27.0.0-alpha.0.2.0-alpine3.24`](https://github.com/nodejs/docker-node/blob/3250455e58a5941a0aa9ce54153564570625d5cd/27/alpine3.24/Dockerfile)
+
+-	[`27.0.0-alpha.0.2.0-alpine3.25`](https://github.com/nodejs/docker-node/blob/805b69a35b265509ab9ce22d404282825c0d1a50/27/alpine3.25/Dockerfile)
 
 -	[`27.0.0-alpha.0.2.0-bookworm`](https://github.com/nodejs/docker-node/blob/3250455e58a5941a0aa9ce54153564570625d5cd/27/bookworm/Dockerfile)
 
@@ -36,9 +36,9 @@ WARNING:
 
 -	[`27.0.0-alpha.0.2.0-trixie-slim`](https://github.com/nodejs/docker-node/blob/3250455e58a5941a0aa9ce54153564570625d5cd/27/trixie-slim/Dockerfile)
 
--	[`26-alpine3.23`, `26.14-alpine3.23`, `26.14.0-alpine3.23`, `alpine3.23`, `current-alpine3.23`, `lithium-alpine3.23`, `lts-alpine3.23`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/alpine3.23/Dockerfile)
+-	[`26-alpine3.24`, `26.14-alpine3.24`, `26.14.0-alpine3.24`, `alpine3.24`, `current-alpine3.24`, `lithium-alpine3.24`, `lts-alpine3.24`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/alpine3.24/Dockerfile)
 
--	[`26-alpine`, `26-alpine3.24`, `26.14-alpine`, `26.14-alpine3.24`, `26.14.0-alpine`, `26.14.0-alpine3.24`, `alpine`, `alpine3.24`, `current-alpine`, `current-alpine3.24`, `lithium-alpine`, `lithium-alpine3.24`, `lts-alpine`, `lts-alpine3.24`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/alpine3.24/Dockerfile)
+-	[`26-alpine`, `26-alpine3.25`, `26.14-alpine`, `26.14-alpine3.25`, `26.14.0-alpine`, `26.14.0-alpine3.25`, `alpine`, `alpine3.25`, `current-alpine`, `current-alpine3.25`, `lithium-alpine`, `lithium-alpine3.25`, `lts-alpine`, `lts-alpine3.25`](https://github.com/nodejs/docker-node/blob/805b69a35b265509ab9ce22d404282825c0d1a50/26/alpine3.25/Dockerfile)
 
 -	[`26-bookworm`, `26.14-bookworm`, `26.14.0-bookworm`, `bookworm`, `current-bookworm`, `lithium-bookworm`, `lts-bookworm`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/bookworm/Dockerfile)
 
@@ -48,9 +48,9 @@ WARNING:
 
 -	[`26-slim`, `26-trixie-slim`, `26.14-slim`, `26.14-trixie-slim`, `26.14.0-slim`, `26.14.0-trixie-slim`, `current-slim`, `current-trixie-slim`, `lithium-slim`, `lithium-trixie-slim`, `lts-slim`, `lts-trixie-slim`, `slim`, `trixie-slim`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/trixie-slim/Dockerfile)
 
--	[`24-alpine3.23`, `24.23-alpine3.23`, `24.23.0-alpine3.23`, `krypton-alpine3.23`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/alpine3.23/Dockerfile)
+-	[`24-alpine3.24`, `24.23-alpine3.24`, `24.23.0-alpine3.24`, `krypton-alpine3.24`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/alpine3.24/Dockerfile)
 
--	[`24-alpine`, `24-alpine3.24`, `24.23-alpine`, `24.23-alpine3.24`, `24.23.0-alpine`, `24.23.0-alpine3.24`, `krypton-alpine`, `krypton-alpine3.24`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/alpine3.24/Dockerfile)
+-	[`24-alpine`, `24-alpine3.25`, `24.23-alpine`, `24.23-alpine3.25`, `24.23.0-alpine`, `24.23.0-alpine3.25`, `krypton-alpine`, `krypton-alpine3.25`](https://github.com/nodejs/docker-node/blob/805b69a35b265509ab9ce22d404282825c0d1a50/24/alpine3.25/Dockerfile)
 
 -	[`24`, `24-bookworm`, `24.23`, `24.23-bookworm`, `24.23.0`, `24.23.0-bookworm`, `krypton`, `krypton-bookworm`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/bookworm/Dockerfile)
 
@@ -60,9 +60,9 @@ WARNING:
 
 -	[`24-trixie-slim`, `24.23-trixie-slim`, `24.23.0-trixie-slim`, `krypton-trixie-slim`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/trixie-slim/Dockerfile)
 
--	[`22-alpine3.23`, `22.23-alpine3.23`, `22.23.5-alpine3.23`, `jod-alpine3.23`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/alpine3.23/Dockerfile)
+-	[`22-alpine3.24`, `22.23-alpine3.24`, `22.23.5-alpine3.24`, `jod-alpine3.24`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/alpine3.24/Dockerfile)
 
--	[`22-alpine`, `22-alpine3.24`, `22.23-alpine`, `22.23-alpine3.24`, `22.23.5-alpine`, `22.23.5-alpine3.24`, `jod-alpine`, `jod-alpine3.24`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/alpine3.24/Dockerfile)
+-	[`22-alpine`, `22-alpine3.25`, `22.23-alpine`, `22.23-alpine3.25`, `22.23.5-alpine`, `22.23.5-alpine3.25`, `jod-alpine`, `jod-alpine3.25`](https://github.com/nodejs/docker-node/blob/805b69a35b265509ab9ce22d404282825c0d1a50/22/alpine3.25/Dockerfile)
 
 -	[`22`, `22-bookworm`, `22.23`, `22.23-bookworm`, `22.23.5`, `22.23.5-bookworm`, `jod`, `jod-bookworm`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/bookworm/Dockerfile)
 
