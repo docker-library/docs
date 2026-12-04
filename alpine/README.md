@@ -26,13 +26,13 @@ WARNING:
 
 -	[`20261128`, `edge`](https://github.com/alpinelinux/docker-alpine/blob/e3235d97e31a55c7d7f83536f2522f4badbce1a7/x86_64/Dockerfile)
 
--	[`3.24.4`, `3.24`, `3`, `latest`](https://github.com/alpinelinux/docker-alpine/blob/0c9af76133a2dd9a31dedf3600e423087b29a879/x86_64/Dockerfile)
+-	[`3.25.0`, `3.25`, `3`, `latest`](https://github.com/alpinelinux/docker-alpine/blob/a44d922fb68c01218a7bf6367a8b32b7099acfa9/x86_64/Dockerfile)
+
+-	[`3.24.4`, `3.24`](https://github.com/alpinelinux/docker-alpine/blob/0c9af76133a2dd9a31dedf3600e423087b29a879/x86_64/Dockerfile)
 
 -	[`3.23.8`, `3.23`](https://github.com/alpinelinux/docker-alpine/blob/25ff554b9ad20357b815a70e212f43b5d366e8db/x86_64/Dockerfile)
 
 -	[`3.22.8`, `3.22`](https://github.com/alpinelinux/docker-alpine/blob/4e376baa03cfee6fbebd5ca593e980899807e975/x86_64/Dockerfile)
-
--	[`3.21.10`, `3.21`](https://github.com/alpinelinux/docker-alpine/blob/db8785d223475e7f494be032c44f2342e21496d3/x86_64/Dockerfile)
 
 # Quick reference (cont.)
 
