@@ -14,6 +14,8 @@ $ docker run --name some-%%REPO%% -d %%IMAGE%%
 
 ## Quick start
 
+**WARNING:** The commands below contain placeholder passwords. Replace them with your own before running anything. See [setting passwords](#setting-passwords).
+
 ```bash
 docker network create espocrm-network && \
 docker volume create espocrm-db && \
@@ -27,7 +29,7 @@ docker run \
   -e MARIADB_DATABASE=espocrm \
   -e MARIADB_USER=espocrm \
   -e MARIADB_PASSWORD=your_database_password \
-  -e MARIADB_ROOT_PASSWORD=your_root_password \
+  -e MARIADB_ROOT_PASSWORD=your_database_root_password \
   -v espocrm-db:/var/lib/mysql \
   -d mariadb && \
 docker run \
@@ -84,6 +86,38 @@ You can read the instructions for installing EspoCRM in conjunction with Traefik
 
 You can read the instructions for installing EspoCRM in conjunction with Caddy in the Docker Compose environment [here](https://docs.espocrm.com/administration/docker/caddy/).
 
+## Setting passwords
+
+The commands and configuration files contain placeholder passwords. Before running anything, replace each placeholder with your own strong, unique password. Never deploy EspoCRM with the placeholder values.
+
+| Placeholder                   | Variables                                       | What it is                                                                                                                                             |
+|-------------------------------|-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `your_admin_password`         | `ESPOCRM_ADMIN_PASSWORD`                        | Password of the EspoCRM administrator account (username `admin`) that you use to log in to the web interface.                                          |
+| `your_database_password`      | `MARIADB_PASSWORD`, `ESPOCRM_DATABASE_PASSWORD` | Password of the `espocrm` database user, which EspoCRM uses to connect to MariaDB. Both variables must have the same value.                            |
+| `your_database_root_password` | `MARIADB_ROOT_PASSWORD`                         | Password of the MariaDB `root` user. EspoCRM does not use it, but you will need it for database administration, such as backups or manual SQL queries. |
+
+### Choosing a password
+
+The easiest way to get a strong password is to generate one:
+
+```bash
+openssl rand -hex 16
+```
+
+The output contains only digits and the letters `a` to `f`, so it can be pasted into both shell commands and `docker-compose.yml` without escaping.
+
+### Production recommendation
+
+Passwords passed as environment variables are visible in your shell history, in `docker-compose.yml`, and in the output of `docker inspect`. For production, consider passing them via [Docker Secrets](#docker-secrets) instead.
+
+### Changing the administrator password
+
+After you log in to EspoCRM for the first time, change the administrator password in your user profile. The password you set in `ESPOCRM_ADMIN_PASSWORD` stays in your shell history, in `docker-compose.yml`, and in the container configuration. Once you change it in EspoCRM, the stored value no longer grants access. The variable is used only during installation, so the new password is not overwritten when the container restarts.
+
+### Passwords are set only once
+
+These values are applied only on the first start, while the volumes are empty: MariaDB creates its users from them, and EspoCRM creates the administrator account. Changing them later in the command or in `docker-compose.yml` has no effect on an existing installation.
+
 ## Upgrading
 
 Keeping your EspoCRM installation updated ensures you have the latest features, security patches, and bug fixes. The upgrade process differs depending on whether you're using Docker Run or Docker Compose.
@@ -126,6 +160,95 @@ docker compose pull && docker compose up -d
 ```
 
 Within a few minutes the container will be upgraded to the latest version.
+
+## Maintenance
+
+After deploying EspoCRM, regular maintenance is essential for optimal performance and troubleshooting. Choose the commands appropriate for your deployment method.
+
+### Docker Run
+
+When using Docker Run, you can manage your containers individually using Docker commands.
+
+#### Status
+
+```bash
+# Running containers
+docker ps -a
+
+# Resource usage
+docker stats espocrm espocrm-db espocrm-daemon
+```
+
+#### View logs
+
+```bash
+# For a specific container
+docker logs espocrm
+
+# Follow logs in real-time
+docker logs -f espocrm
+```
+
+#### Reset and cleanup
+
+```bash
+# Restart all containers
+docker restart espocrm espocrm-db espocrm-daemon
+
+# Stop all containers
+docker stop espocrm espocrm-db espocrm-daemon
+
+# Remove all containers
+docker rm espocrm espocrm-db espocrm-daemon
+
+# Remove network
+docker network rm espocrm-network
+
+# Remove volumes (all data will be lost)
+docker volume rm espocrm-db espocrm-data espocrm-custom espocrm-custom-client
+```
+
+### Docker Compose
+
+Docker Compose provides streamlined commands to manage all services together.
+
+Navigate to your EspoCRM container directory (where your `docker-compose.yml` file is located) before running any of the commands below.
+
+#### Status
+
+```bash
+# Running containers
+docker compose ps
+
+# Resource usage
+docker compose stats
+```
+
+#### View logs
+
+```bash
+# For all services
+docker compose logs
+
+# For a specific service
+docker compose logs espocrm
+
+# Follow logs in real-time
+docker compose logs -f espocrm
+```
+
+#### Reset and cleanup
+
+```bash
+# Restart all containers
+docker compose restart
+
+# Stop and remove all containers (preserves volumes and data)
+docker compose down
+
+# Stop and remove all containers, networks, and volumes (all data will be lost)
+docker compose down --volumes
+```
 
 ## Docker Secrets
 

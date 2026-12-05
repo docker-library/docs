@@ -4,7 +4,7 @@ services:
     image: mariadb:latest
     container_name: espocrm-db
     environment:
-      MARIADB_ROOT_PASSWORD: your_root_password
+      MARIADB_ROOT_PASSWORD: your_database_root_password
       MARIADB_DATABASE: espocrm
       MARIADB_USER: espocrm
       MARIADB_PASSWORD: your_database_password
