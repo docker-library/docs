@@ -14,6 +14,8 @@ WARNING:
 
 -->
 
+**Note:** this is the "per-architecture" repository for the `riscv64` builds of [the `crate` official image](https://hub.docker.com/_/crate) -- for more information, see ["Architectures other than amd64?" in the official images documentation](https://github.com/docker-library/official-images#architectures-other-than-amd64) and ["An image's source changed in Git, now what?" in the official images FAQ](https://github.com/docker-library/faq#an-images-source-changed-in-git-now-what).
+
 # Quick reference
 
 -	**Maintained by**:  
@@ -24,13 +26,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.5.2`, `6.5`, `latest`](https://github.com/crate/docker-crate/blob/ad986e5902d482b77a9ed6832c6e7b58cc12d680/Dockerfile)
-
--	[`6.4.8`, `6.4`](https://github.com/crate/docker-crate/blob/3fc7f579635de721ed4c93e53a9cd0acf2b800ca/Dockerfile)
-
--	[`6.3.8`, `6.3`](https://github.com/crate/docker-crate/blob/dc1e557ff3785e67532f7b0a802c0fa1187e22e4/Dockerfile)
-
--	[`6.2.12`, `6.2`](https://github.com/crate/docker-crate/blob/90c073b8371bdc5ce75b768fc36d374e4b2d43ba/Dockerfile)
+**WARNING:** THIS IMAGE *IS NOT SUPPORTED* ON THE `riscv64` ARCHITECTURE
 
 # Quick reference (cont.)
 
@@ -81,7 +77,7 @@ CrateDB provides an [Admin UI](https://crate.io/docs/crate/admin-ui/):
 Spin up this Docker image like so:
 
 ```console
-$ docker run --publish 4200:4200 --publish 5432:5432 crate -Cdiscovery.type=single-node
+$ docker run --publish 4200:4200 --publish 5432:5432 riscv64/crate -Cdiscovery.type=single-node
 ```
 
 Visit the [getting started](https://crate.io/docs/crate/tutorials/en/latest/install-run/) page to see all the available download and install options.
