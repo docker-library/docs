@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2.3.0-scala_2.12-java21`, `2.3-scala_2.12-java21`, `scala_2.12-java21`, `2.3.0-java21`, `2.3-java21`, `java21`](https://github.com/apache/flink-docker/blob/22f0d026de5e76b8cf9ad5334813d6f6c0b5d4cc/2.3/scala_2.12-java21-ubuntu/Dockerfile)
+-	[`2.3.1-scala_2.12-java21`, `2.3-scala_2.12-java21`, `scala_2.12-java21`, `2.3.1-java21`, `2.3-java21`, `java21`](https://github.com/apache/flink-docker/blob/f7b2ef9408d07cdaaaf29e4a35f44e25e13de9f9/2.3/scala_2.12-java21-ubuntu/Dockerfile)
 
--	[`2.3.0-scala_2.12-java17`, `2.3-scala_2.12-java17`, `scala_2.12-java17`, `2.3.0-scala_2.12`, `2.3-scala_2.12`, `scala_2.12`, `2.3.0-java17`, `2.3-java17`, `java17`, `2.3.0`, `2.3`, `latest`](https://github.com/apache/flink-docker/blob/22f0d026de5e76b8cf9ad5334813d6f6c0b5d4cc/2.3/scala_2.12-java17-ubuntu/Dockerfile)
+-	[`2.3.1-scala_2.12-java17`, `2.3-scala_2.12-java17`, `scala_2.12-java17`, `2.3.1-scala_2.12`, `2.3-scala_2.12`, `scala_2.12`, `2.3.1-java17`, `2.3-java17`, `java17`, `2.3.1`, `2.3`, `latest`](https://github.com/apache/flink-docker/blob/f7b2ef9408d07cdaaaf29e4a35f44e25e13de9f9/2.3/scala_2.12-java17-ubuntu/Dockerfile)
 
--	[`2.3.0-scala_2.12-java11`, `2.3-scala_2.12-java11`, `scala_2.12-java11`, `2.3.0-java11`, `2.3-java11`, `java11`](https://github.com/apache/flink-docker/blob/22f0d026de5e76b8cf9ad5334813d6f6c0b5d4cc/2.3/scala_2.12-java11-ubuntu/Dockerfile)
+-	[`2.3.1-scala_2.12-java11`, `2.3-scala_2.12-java11`, `scala_2.12-java11`, `2.3.1-java11`, `2.3-java11`, `java11`](https://github.com/apache/flink-docker/blob/f7b2ef9408d07cdaaaf29e4a35f44e25e13de9f9/2.3/scala_2.12-java11-ubuntu/Dockerfile)
 
 -	[`2.2.1-scala_2.12-java21`, `2.2-scala_2.12-java21`, `2.2.1-java21`, `2.2-java21`](https://github.com/apache/flink-docker/blob/983be3455636eb12cd1d3dee1efc8e32c4b875db/2.2/scala_2.12-java21-ubuntu/Dockerfile)
 
@@ -42,11 +42,11 @@ WARNING:
 
 -	[`2.1.3-scala_2.12-java11`, `2.1-scala_2.12-java11`, `2.1.3-java11`, `2.1-java11`](https://github.com/apache/flink-docker/blob/dbd988b2995eed725b148961b237a9a2642e6cc9/2.1/scala_2.12-java11-ubuntu/Dockerfile)
 
--	[`1.20.5-scala_2.12-java8`, `1.20-scala_2.12-java8`, `1.20.5-java8`, `1.20-java8`](https://github.com/apache/flink-docker/blob/ec50021bbd6aa9e9fe0be6759e04d390ee077499/1.20/scala_2.12-java8-ubuntu/Dockerfile)
+-	[`1.20.6-scala_2.12-java8`, `1.20-scala_2.12-java8`, `1.20.6-java8`, `1.20-java8`](https://github.com/apache/flink-docker/blob/9c980c63643002a201fd3f204a3679f945690ec6/1.20/scala_2.12-java8-ubuntu/Dockerfile)
 
--	[`1.20.5-scala_2.12-java17`, `1.20-scala_2.12-java17`, `1.20.5-java17`, `1.20-java17`](https://github.com/apache/flink-docker/blob/ec50021bbd6aa9e9fe0be6759e04d390ee077499/1.20/scala_2.12-java17-ubuntu/Dockerfile)
+-	[`1.20.6-scala_2.12-java17`, `1.20-scala_2.12-java17`, `1.20.6-java17`, `1.20-java17`](https://github.com/apache/flink-docker/blob/9c980c63643002a201fd3f204a3679f945690ec6/1.20/scala_2.12-java17-ubuntu/Dockerfile)
 
--	[`1.20.5-scala_2.12-java11`, `1.20-scala_2.12-java11`, `1.20.5-scala_2.12`, `1.20-scala_2.12`, `1.20.5-java11`, `1.20-java11`, `1.20.5`, `1.20`](https://github.com/apache/flink-docker/blob/ec50021bbd6aa9e9fe0be6759e04d390ee077499/1.20/scala_2.12-java11-ubuntu/Dockerfile)
+-	[`1.20.6-scala_2.12-java11`, `1.20-scala_2.12-java11`, `1.20.6-scala_2.12`, `1.20-scala_2.12`, `1.20.6-java11`, `1.20-java11`, `1.20.6`, `1.20`](https://github.com/apache/flink-docker/blob/9c980c63643002a201fd3f204a3679f945690ec6/1.20/scala_2.12-java11-ubuntu/Dockerfile)
 
 # Quick reference (cont.)
 
