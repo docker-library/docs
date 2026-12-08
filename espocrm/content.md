@@ -14,7 +14,7 @@ $ docker run --name some-%%REPO%% -d %%IMAGE%%
 
 ## Quick start
 
-**WARNING:** The commands below contain placeholder passwords. Replace them with your own before running anything. See [setting passwords](#setting-passwords).
+**WARNING:** The commands below contain placeholder passwords. Replace them with your own before running anything. See "Setting passwords" below.
 
 ```bash
 docker network create espocrm-network && \
