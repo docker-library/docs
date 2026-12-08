@@ -28,29 +28,17 @@ WARNING:
 
 ## Simple Tags
 
--	[`3.12-8.1.1-trixie`, `3.12-8.1-trixie`, `3.12-8-trixie`, `3.12-trixie`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/trixie/Dockerfile)
+-	[`3.12-8.1.1-trixie`, `3.12-8.1-trixie`, `3.12-8-trixie`, `3.12-trixie`, `3-8.1.1-trixie`, `3-8.1-trixie`, `3-8-trixie`, `3-trixie`, `trixie`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/trixie/Dockerfile)
 
--	[`3.12-8.1.1-slim`, `3.12-8.1-slim`, `3.12-8-slim`, `3.12-slim`, `3.12-8.1.1-slim-trixie`, `3.12-8.1-slim-trixie`, `3.12-8-slim-trixie`, `3.12-slim-trixie`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/slim-trixie/Dockerfile)
+-	[`3.12-8.1.1-slim`, `3.12-8.1-slim`, `3.12-8-slim`, `3.12-slim`, `3-8.1.1-slim`, `3-8.1-slim`, `3-8-slim`, `3-slim`, `slim`, `3.12-8.1.1-slim-trixie`, `3.12-8.1-slim-trixie`, `3.12-8-slim-trixie`, `3.12-slim-trixie`, `3-8.1.1-slim-trixie`, `3-8.1-slim-trixie`, `3-8-slim-trixie`, `3-slim-trixie`, `slim-trixie`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/slim-trixie/Dockerfile)
 
--	[`3.12-8.1.1-bookworm`, `3.12-8.1-bookworm`, `3.12-8-bookworm`, `3.12-bookworm`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/bookworm/Dockerfile)
+-	[`3.12-8.1.1-bookworm`, `3.12-8.1-bookworm`, `3.12-8-bookworm`, `3.12-bookworm`, `3-8.1.1-bookworm`, `3-8.1-bookworm`, `3-8-bookworm`, `3-bookworm`, `bookworm`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/bookworm/Dockerfile)
 
--	[`3.12-8.1.1-slim-bookworm`, `3.12-8.1-slim-bookworm`, `3.12-8-slim-bookworm`, `3.12-slim-bookworm`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/slim-bookworm/Dockerfile)
+-	[`3.12-8.1.1-slim-bookworm`, `3.12-8.1-slim-bookworm`, `3.12-8-slim-bookworm`, `3.12-slim-bookworm`, `3-8.1.1-slim-bookworm`, `3-8.1-slim-bookworm`, `3-8-slim-bookworm`, `3-slim-bookworm`, `slim-bookworm`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/slim-bookworm/Dockerfile)
 
--	[`3.12-8.1.1-windowsservercore-ltsc2025`, `3.12-8.1-windowsservercore-ltsc2025`, `3.12-8-windowsservercore-ltsc2025`, `3.12-windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`3.12-8.1.1-windowsservercore-ltsc2025`, `3.12-8.1-windowsservercore-ltsc2025`, `3.12-8-windowsservercore-ltsc2025`, `3.12-windowsservercore-ltsc2025`, `3-8.1.1-windowsservercore-ltsc2025`, `3-8.1-windowsservercore-ltsc2025`, `3-8-windowsservercore-ltsc2025`, `3-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`3.12-8.1.1-windowsservercore-ltsc2022`, `3.12-8.1-windowsservercore-ltsc2022`, `3.12-8-windowsservercore-ltsc2022`, `3.12-windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/windows/windowsservercore-ltsc2022/Dockerfile)
-
--	[`3.11-8.0.1-trixie`, `3.11-8.0-trixie`, `3.11-8-trixie`, `3.11-trixie`, `3-8.0.1-trixie`, `3-8.0-trixie`, `3-8-trixie`, `3-trixie`, `trixie`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/trixie/Dockerfile)
-
--	[`3.11-8.0.1-slim`, `3.11-8.0-slim`, `3.11-8-slim`, `3.11-slim`, `3-8.0.1-slim`, `3-8.0-slim`, `3-8-slim`, `3-slim`, `slim`, `3.11-8.0.1-slim-trixie`, `3.11-8.0-slim-trixie`, `3.11-8-slim-trixie`, `3.11-slim-trixie`, `3-8.0.1-slim-trixie`, `3-8.0-slim-trixie`, `3-8-slim-trixie`, `3-slim-trixie`, `slim-trixie`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/slim-trixie/Dockerfile)
-
--	[`3.11-8.0.1-bookworm`, `3.11-8.0-bookworm`, `3.11-8-bookworm`, `3.11-bookworm`, `3-8.0.1-bookworm`, `3-8.0-bookworm`, `3-8-bookworm`, `3-bookworm`, `bookworm`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/bookworm/Dockerfile)
-
--	[`3.11-8.0.1-slim-bookworm`, `3.11-8.0-slim-bookworm`, `3.11-8-slim-bookworm`, `3.11-slim-bookworm`, `3-8.0.1-slim-bookworm`, `3-8.0-slim-bookworm`, `3-8-slim-bookworm`, `3-slim-bookworm`, `slim-bookworm`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/slim-bookworm/Dockerfile)
-
--	[`3.11-8.0.1-windowsservercore-ltsc2025`, `3.11-8.0-windowsservercore-ltsc2025`, `3.11-8-windowsservercore-ltsc2025`, `3.11-windowsservercore-ltsc2025`, `3-8.0.1-windowsservercore-ltsc2025`, `3-8.0-windowsservercore-ltsc2025`, `3-8-windowsservercore-ltsc2025`, `3-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/windows/windowsservercore-ltsc2025/Dockerfile)
-
--	[`3.11-8.0.1-windowsservercore-ltsc2022`, `3.11-8.0-windowsservercore-ltsc2022`, `3.11-8-windowsservercore-ltsc2022`, `3.11-windowsservercore-ltsc2022`, `3-8.0.1-windowsservercore-ltsc2022`, `3-8.0-windowsservercore-ltsc2022`, `3-8-windowsservercore-ltsc2022`, `3-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`3.12-8.1.1-windowsservercore-ltsc2022`, `3.12-8.1-windowsservercore-ltsc2022`, `3.12-8-windowsservercore-ltsc2022`, `3.12-windowsservercore-ltsc2022`, `3-8.1.1-windowsservercore-ltsc2022`, `3-8.1-windowsservercore-ltsc2022`, `3-8-windowsservercore-ltsc2022`, `3-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/windows/windowsservercore-ltsc2022/Dockerfile)
 
 -	[`2.7-8.1.1-trixie`, `2.7-8.1-trixie`, `2.7-8-trixie`, `2.7-trixie`, `2-8.1.1-trixie`, `2-8.1-trixie`, `2-8-trixie`, `2-trixie`](https://github.com/docker-library/pypy/blob/13f6fec561cf25dd60a40c385234a070f31949d7/2.7/trixie/Dockerfile)
 
@@ -66,27 +54,16 @@ WARNING:
 
 ## Shared Tags
 
--	`3.12-8.1.1`, `3.12-8.1`, `3.12-8`, `3.12`:
+-	`3.12-8.1.1`, `3.12-8.1`, `3.12-8`, `3.12`, `3-8.1.1`, `3-8.1`, `3-8`, `3`, `latest`:
 
-	-	[`3.12-8.1.1-trixie`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/trixie/Dockerfile)
-	-	[`3.12-8.1.1-windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`3.12-8.1.1-windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`3.12-8.1.1-trixie`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/trixie/Dockerfile)
+	-	[`3.12-8.1.1-windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`3.12-8.1.1-windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`3.12-8.1.1-windowsservercore`, `3.12-8.1-windowsservercore`, `3.12-8-windowsservercore`, `3.12-windowsservercore`:
+-	`3.12-8.1.1-windowsservercore`, `3.12-8.1-windowsservercore`, `3.12-8-windowsservercore`, `3.12-windowsservercore`, `3-8.1.1-windowsservercore`, `3-8.1-windowsservercore`, `3-8-windowsservercore`, `3-windowsservercore`, `windowsservercore`:
 
-	-	[`3.12-8.1.1-windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`3.12-8.1.1-windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/15793f8d34c711ee7173fd7a157c4ceed484cc21/3.12/windows/windowsservercore-ltsc2022/Dockerfile)
-
--	`3.11-8.0.1`, `3.11-8.0`, `3.11-8`, `3.11`, `3-8.0.1`, `3-8.0`, `3-8`, `3`, `latest`:
-
-	-	[`3.11-8.0.1-trixie`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/trixie/Dockerfile)
-	-	[`3.11-8.0.1-windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`3.11-8.0.1-windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/windows/windowsservercore-ltsc2022/Dockerfile)
-
--	`3.11-8.0.1-windowsservercore`, `3.11-8.0-windowsservercore`, `3.11-8-windowsservercore`, `3.11-windowsservercore`, `3-8.0.1-windowsservercore`, `3-8.0-windowsservercore`, `3-8-windowsservercore`, `3-windowsservercore`, `windowsservercore`:
-
-	-	[`3.11-8.0.1-windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`3.11-8.0.1-windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/2c7af8afc32830c7080986c6120a58c08cfc29ba/3.11/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`3.12-8.1.1-windowsservercore-ltsc2025`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`3.12-8.1.1-windowsservercore-ltsc2022`](https://github.com/docker-library/pypy/blob/7f50f551e84015bc2c26560e651409828be43e20/3.12/windows/windowsservercore-ltsc2022/Dockerfile)
 
 -	`2.7-8.1.1`, `2.7-8.1`, `2.7-8`, `2.7`, `2-8.1.1`, `2-8.1`, `2-8`, `2`:
 
