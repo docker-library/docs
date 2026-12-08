@@ -28,22 +28,22 @@ WARNING:
 
 ## Simple Tags
 
--	[`29.10.1-cli`, `29.10-cli`, `29-cli`, `cli`, `29.10.1-cli-alpine3.24`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/cli/Dockerfile)
+-	[`29.10.1-cli`, `29.10-cli`, `29-cli`, `cli`, `29.10.1-cli-alpine3.25`](https://github.com/docker-library/docker/blob/e3c264820e061732d64e73e3836cbbaae3f0415f/29/cli/Dockerfile)
 
--	[`29.10.1-dind`, `29.10-dind`, `29-dind`, `dind`, `29.10.1-dind-alpine3.24`, `29.10.1`, `29.10`, `29`, `latest`, `29.10.1-alpine3.24`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/dind/Dockerfile)
+-	[`29.10.1-dind`, `29.10-dind`, `29-dind`, `dind`, `29.10.1-dind-alpine3.25`, `29.10.1`, `29.10`, `29`, `latest`, `29.10.1-alpine3.25`](https://github.com/docker-library/docker/blob/e3c264820e061732d64e73e3836cbbaae3f0415f/29/dind/Dockerfile)
 
 -	[`29.10.1-dind-rootless`, `29.10-dind-rootless`, `29-dind-rootless`, `dind-rootless`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/dind-rootless/Dockerfile)
 
--	[`29.10.1-windowsservercore-ltsc2025`, `29.10-windowsservercore-ltsc2025`, `29-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`29.10.1-windowsservercore-ltsc2025`, `29.10-windowsservercore-ltsc2025`, `29-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`29.10.1-windowsservercore-ltsc2022`, `29.10-windowsservercore-ltsc2022`, `29-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`29.10.1-windowsservercore-ltsc2022`, `29.10-windowsservercore-ltsc2022`, `29-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2022/Dockerfile)
 
 ## Shared Tags
 
 -	`29.10.1-windowsservercore`, `29.10-windowsservercore`, `29-windowsservercore`, `windowsservercore`:
 
-	-	[`29.10.1-windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`29.10.1-windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`29.10.1-windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`29.10.1-windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2022/Dockerfile)
 
 # Quick reference (cont.)
 

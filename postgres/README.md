@@ -28,41 +28,41 @@ WARNING:
 
 -	[`19.0-bookworm`, `19-bookworm`, `bookworm`](https://github.com/docker-library/postgres/blob/431640c75318610961eabb6417cd3ea8140c643f/19/bookworm/Dockerfile)
 
--	[`19.0-alpine3.24`, `19-alpine3.24`, `alpine3.24`, `19.0-alpine`, `19-alpine`, `alpine`](https://github.com/docker-library/postgres/blob/8672300fdf4f4ce8a8eac7511031fd08b6d2c886/19/alpine3.24/Dockerfile)
+-	[`19.0-alpine3.25`, `19-alpine3.25`, `alpine3.25`, `19.0-alpine`, `19-alpine`, `alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/19/alpine3.25/Dockerfile)
 
--	[`19.0-alpine3.23`, `19-alpine3.23`, `alpine3.23`](https://github.com/docker-library/postgres/blob/8672300fdf4f4ce8a8eac7511031fd08b6d2c886/19/alpine3.23/Dockerfile)
+-	[`19.0-alpine3.24`, `19-alpine3.24`, `alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/19/alpine3.24/Dockerfile)
 
 -	[`18.7`, `18`, `18.7-trixie`, `18-trixie`](https://github.com/docker-library/postgres/blob/31f4af9d429410ba4ad1f6e394daecd9ae7edfa7/18/trixie/Dockerfile)
 
 -	[`18.7-bookworm`, `18-bookworm`](https://github.com/docker-library/postgres/blob/31f4af9d429410ba4ad1f6e394daecd9ae7edfa7/18/bookworm/Dockerfile)
 
--	[`18.7-alpine3.24`, `18-alpine3.24`, `18.7-alpine`, `18-alpine`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/18/alpine3.24/Dockerfile)
+-	[`18.7-alpine3.25`, `18-alpine3.25`, `18.7-alpine`, `18-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/18/alpine3.25/Dockerfile)
 
--	[`18.7-alpine3.23`, `18-alpine3.23`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/18/alpine3.23/Dockerfile)
+-	[`18.7-alpine3.24`, `18-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/18/alpine3.24/Dockerfile)
 
 -	[`17.12`, `17`, `17.12-trixie`, `17-trixie`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/17/trixie/Dockerfile)
 
 -	[`17.12-bookworm`, `17-bookworm`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/17/bookworm/Dockerfile)
 
--	[`17.12-alpine3.24`, `17-alpine3.24`, `17.12-alpine`, `17-alpine`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/17/alpine3.24/Dockerfile)
+-	[`17.12-alpine3.25`, `17-alpine3.25`, `17.12-alpine`, `17-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/17/alpine3.25/Dockerfile)
 
--	[`17.12-alpine3.23`, `17-alpine3.23`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/17/alpine3.23/Dockerfile)
+-	[`17.12-alpine3.24`, `17-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/17/alpine3.24/Dockerfile)
 
 -	[`16.16`, `16`, `16.16-trixie`, `16-trixie`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/16/trixie/Dockerfile)
 
 -	[`16.16-bookworm`, `16-bookworm`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/16/bookworm/Dockerfile)
 
--	[`16.16-alpine3.24`, `16-alpine3.24`, `16.16-alpine`, `16-alpine`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/16/alpine3.24/Dockerfile)
+-	[`16.16-alpine3.25`, `16-alpine3.25`, `16.16-alpine`, `16-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/16/alpine3.25/Dockerfile)
 
--	[`16.16-alpine3.23`, `16-alpine3.23`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/16/alpine3.23/Dockerfile)
+-	[`16.16-alpine3.24`, `16-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/16/alpine3.24/Dockerfile)
 
 -	[`15.20`, `15`, `15.20-trixie`, `15-trixie`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/15/trixie/Dockerfile)
 
 -	[`15.20-bookworm`, `15-bookworm`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/15/bookworm/Dockerfile)
 
--	[`15.20-alpine3.24`, `15-alpine3.24`, `15.20-alpine`, `15-alpine`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/15/alpine3.24/Dockerfile)
+-	[`15.20-alpine3.25`, `15-alpine3.25`, `15.20-alpine`, `15-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/15/alpine3.25/Dockerfile)
 
--	[`15.20-alpine3.23`, `15-alpine3.23`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/15/alpine3.23/Dockerfile)
+-	[`15.20-alpine3.24`, `15-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/15/alpine3.24/Dockerfile)
 
 # Quick reference (cont.)
 

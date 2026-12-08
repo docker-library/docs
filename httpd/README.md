@@ -26,7 +26,7 @@ WARNING:
 
 -	[`2.4.71`, `2.4`, `2`, `latest`, `2.4.71-trixie`, `2.4-trixie`, `2-trixie`, `trixie`](https://github.com/docker-library/httpd/blob/45703a26c13a9fee3022a5e91ce0cbe8de9898e5/2.4/Dockerfile)
 
--	[`2.4.71-alpine`, `2.4-alpine`, `2-alpine`, `alpine`, `2.4.71-alpine3.24`, `2.4-alpine3.24`, `2-alpine3.24`, `alpine3.24`](https://github.com/docker-library/httpd/blob/45703a26c13a9fee3022a5e91ce0cbe8de9898e5/2.4/alpine/Dockerfile)
+-	[`2.4.71-alpine`, `2.4-alpine`, `2-alpine`, `alpine`, `2.4.71-alpine3.25`, `2.4-alpine3.25`, `2-alpine3.25`, `alpine3.25`](https://github.com/docker-library/httpd/blob/c8c8e38b8713ac17c11fc183f51f63064062a4da/2.4/alpine/Dockerfile)
 
 # Quick reference (cont.)
 
