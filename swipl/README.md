@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`latest`, `11.1.1`](https://github.com/SWI-Prolog/docker-swipl/blob/ebd7e598f0c6ee143d246a80892e91feef6a420d/11.1.1/trixie/Dockerfile)
+-	[`latest`, `11.1.1`](https://github.com/SWI-Prolog/docker-swipl/blob/78d74d18098ae8567cebd4ecc6748893ad4cc87b/11.1.1/trixie/Dockerfile)
 
--	[`stable`, `11.0.1`](https://github.com/SWI-Prolog/docker-swipl/blob/ebd7e598f0c6ee143d246a80892e91feef6a420d/11.0.1/trixie/Dockerfile)
+-	[`stable`, `11.0.2`](https://github.com/SWI-Prolog/docker-swipl/blob/78d74d18098ae8567cebd4ecc6748893ad4cc87b/11.0.2/trixie/Dockerfile)
 
 # Quick reference (cont.)
 

@@ -32,13 +32,13 @@ WARNING:
 
 -	[`2026.10.2-enterprise-ubi10`, `2026.10-enterprise-ubi10`, `2026-enterprise-ubi10`, `enterprise-ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/ee28cddedce0e46411e8eb0005f6d7f71415d2c7/2026.10.2/ubi10/enterprise/Dockerfile)
 
--	[`5.26.34-community-trixie`, `5.26-community-trixie`, `5-community-trixie`, `5.26.34-community`, `5.26-community`, `5-community`, `5.26.34-trixie`, `5.26-trixie`, `5-trixie`, `5.26.34`, `5.26`, `5`](https://github.com/neo4j/docker-neo4j-publish/blob/b3d70be7c86b31d5762483037db09f3fcff31ea9/5.26.34/trixie/community/Dockerfile)
+-	[`5.26.35-community-trixie`, `5.26-community-trixie`, `5-community-trixie`, `5.26.35-community`, `5.26-community`, `5-community`, `5.26.35-trixie`, `5.26-trixie`, `5-trixie`, `5.26.35`, `5.26`, `5`](https://github.com/neo4j/docker-neo4j-publish/blob/94a69ed109c3517dbb3a5044cd6d89d02af0b12b/5.26.35/trixie/community/Dockerfile)
 
--	[`5.26.34-enterprise-trixie`, `5.26-enterprise-trixie`, `5-enterprise-trixie`, `5.26.34-enterprise`, `5.26-enterprise`, `5-enterprise`](https://github.com/neo4j/docker-neo4j-publish/blob/b3d70be7c86b31d5762483037db09f3fcff31ea9/5.26.34/trixie/enterprise/Dockerfile)
+-	[`5.26.35-enterprise-trixie`, `5.26-enterprise-trixie`, `5-enterprise-trixie`, `5.26.35-enterprise`, `5.26-enterprise`, `5-enterprise`](https://github.com/neo4j/docker-neo4j-publish/blob/94a69ed109c3517dbb3a5044cd6d89d02af0b12b/5.26.35/trixie/enterprise/Dockerfile)
 
--	[`5.26.34-community-ubi10`, `5.26-community-ubi10`, `5-community-ubi10`, `5.26.34-ubi10`, `5.26-ubi10`, `5-ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/b3d70be7c86b31d5762483037db09f3fcff31ea9/5.26.34/ubi10/community/Dockerfile)
+-	[`5.26.35-community-ubi10`, `5.26-community-ubi10`, `5-community-ubi10`, `5.26.35-ubi10`, `5.26-ubi10`, `5-ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/94a69ed109c3517dbb3a5044cd6d89d02af0b12b/5.26.35/ubi10/community/Dockerfile)
 
--	[`5.26.34-enterprise-ubi10`, `5.26-enterprise-ubi10`, `5-enterprise-ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/b3d70be7c86b31d5762483037db09f3fcff31ea9/5.26.34/ubi10/enterprise/Dockerfile)
+-	[`5.26.35-enterprise-ubi10`, `5.26-enterprise-ubi10`, `5-enterprise-ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/94a69ed109c3517dbb3a5044cd6d89d02af0b12b/5.26.35/ubi10/enterprise/Dockerfile)
 
 -	[`4.4.48`, `4.4.48-community`, `4.4`, `4.4-community`](https://github.com/neo4j/docker-neo4j-publish/blob/ee28cddedce0e46411e8eb0005f6d7f71415d2c7/4.4.48/trixie/community/Dockerfile)
 
