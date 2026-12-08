@@ -24,29 +24,29 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.12.1`, `8.12`, `8`, `8.12.1-trixie`, `8.12-trixie`, `8-trixie`, `latest`, `trixie`](https://github.com/redis/docker-library-redis/blob/cb520ee536b62299ffc018d052be8b1a82370d58/debian/Dockerfile)
+-	[`8.12.2`, `8.12`, `8`, `8.12.2-trixie`, `8.12-trixie`, `8-trixie`, `latest`, `trixie`](https://github.com/redis/docker-library-redis/blob/ae96fe2ac06329a341cbb410ee722c05b4061566/debian/Dockerfile)
 
--	[`8.12.1-alpine`, `8.12-alpine`, `8-alpine`, `8.12.1-alpine3.23`, `8.12-alpine3.23`, `8-alpine3.23`, `alpine`, `alpine3.23`](https://github.com/redis/docker-library-redis/blob/cb520ee536b62299ffc018d052be8b1a82370d58/alpine/Dockerfile)
+-	[`8.12.2-alpine`, `8.12-alpine`, `8-alpine`, `8.12.2-alpine3.23`, `8.12-alpine3.23`, `8-alpine3.23`, `alpine`, `alpine3.23`](https://github.com/redis/docker-library-redis/blob/ae96fe2ac06329a341cbb410ee722c05b4061566/alpine/Dockerfile)
 
--	[`8.10.4`, `8.10`, `8.10.4-trixie`, `8.10-trixie`](https://github.com/redis/docker-library-redis/blob/d391b7eac6f4746a8c75ab1df3554ea48ee8783a/debian/Dockerfile)
+-	[`8.10.5`, `8.10`, `8.10.5-trixie`, `8.10-trixie`](https://github.com/redis/docker-library-redis/blob/dff98552f09f1172d401113cf0c8765b3ae83384/debian/Dockerfile)
 
--	[`8.10.4-alpine`, `8.10-alpine`, `8.10.4-alpine3.23`, `8.10-alpine3.23`](https://github.com/redis/docker-library-redis/blob/d391b7eac6f4746a8c75ab1df3554ea48ee8783a/alpine/Dockerfile)
+-	[`8.10.5-alpine`, `8.10-alpine`, `8.10.5-alpine3.23`, `8.10-alpine3.23`](https://github.com/redis/docker-library-redis/blob/dff98552f09f1172d401113cf0c8765b3ae83384/alpine/Dockerfile)
 
--	[`8.8.5`, `8.8`, `8.8.5-trixie`, `8.8-trixie`](https://github.com/redis/docker-library-redis/blob/6a5d0ab84564247a12f976dc395ebd067f26a18c/debian/Dockerfile)
+-	[`8.8.6`, `8.8`, `8.8.6-trixie`, `8.8-trixie`](https://github.com/redis/docker-library-redis/blob/67a898bddd64feb37afcb74e175b20f8262c2289/debian/Dockerfile)
 
--	[`8.8.5-alpine`, `8.8-alpine`, `8.8.5-alpine3.23`, `8.8-alpine3.23`](https://github.com/redis/docker-library-redis/blob/6a5d0ab84564247a12f976dc395ebd067f26a18c/alpine/Dockerfile)
+-	[`8.8.6-alpine`, `8.8-alpine`, `8.8.6-alpine3.23`, `8.8-alpine3.23`](https://github.com/redis/docker-library-redis/blob/67a898bddd64feb37afcb74e175b20f8262c2289/alpine/Dockerfile)
 
--	[`8.6.9`, `8.6`, `8.6.9-trixie`, `8.6-trixie`](https://github.com/redis/docker-library-redis/blob/269a02de62fd411a7ac82ee6ae4b77b855fd5a3f/debian/Dockerfile)
+-	[`8.6.10`, `8.6`, `8.6.10-trixie`, `8.6-trixie`](https://github.com/redis/docker-library-redis/blob/fa8c112e4975eca93490c628b16ee99428f8bb46/debian/Dockerfile)
 
--	[`8.6.9-alpine`, `8.6-alpine`, `8.6.9-alpine3.23`, `8.6-alpine3.23`](https://github.com/redis/docker-library-redis/blob/269a02de62fd411a7ac82ee6ae4b77b855fd5a3f/alpine/Dockerfile)
+-	[`8.6.10-alpine`, `8.6-alpine`, `8.6.10-alpine3.23`, `8.6-alpine3.23`](https://github.com/redis/docker-library-redis/blob/fa8c112e4975eca93490c628b16ee99428f8bb46/alpine/Dockerfile)
 
--	[`8.4.9`, `8.4`, `8.4.9-trixie`, `8.4-trixie`](https://github.com/redis/docker-library-redis/blob/3d71ea25f4f2e37dd670fbe16daa044c77d3e431/debian/Dockerfile)
+-	[`8.4.10`, `8.4`, `8.4.10-trixie`, `8.4-trixie`](https://github.com/redis/docker-library-redis/blob/3dbecc5265ed25485c7abdcc9dee7be5fd793127/debian/Dockerfile)
 
--	[`8.4.9-alpine`, `8.4-alpine`, `8.4.9-alpine3.22`, `8.4-alpine3.22`, `8-alpine3.22`, `alpine3.22`](https://github.com/redis/docker-library-redis/blob/3d71ea25f4f2e37dd670fbe16daa044c77d3e431/alpine/Dockerfile)
+-	[`8.4.10-alpine`, `8.4-alpine`, `8.4.10-alpine3.22`, `8.4-alpine3.22`, `8-alpine3.22`, `alpine3.22`](https://github.com/redis/docker-library-redis/blob/3dbecc5265ed25485c7abdcc9dee7be5fd793127/alpine/Dockerfile)
 
--	[`8.2.12`, `8.2`, `8.2.12-bookworm`, `8.2-bookworm`, `8-bookworm`, `bookworm`](https://github.com/redis/docker-library-redis/blob/6c215704db92ba5b6e2d79656b0e41aa9382a259/debian/Dockerfile)
+-	[`8.2.13`, `8.2`, `8.2.13-bookworm`, `8.2-bookworm`, `8-bookworm`, `bookworm`](https://github.com/redis/docker-library-redis/blob/5957de048ebc5574b2ab20b2a87f835c2bcb8fa1/debian/Dockerfile)
 
--	[`8.2.12-alpine`, `8.2-alpine`, `8.2.12-alpine3.22`, `8.2-alpine3.22`](https://github.com/redis/docker-library-redis/blob/6c215704db92ba5b6e2d79656b0e41aa9382a259/alpine/Dockerfile)
+-	[`8.2.13-alpine`, `8.2-alpine`, `8.2.13-alpine3.22`, `8.2-alpine3.22`](https://github.com/redis/docker-library-redis/blob/5957de048ebc5574b2ab20b2a87f835c2bcb8fa1/alpine/Dockerfile)
 
 -	[`7.4.12`, `7.4`, `7`, `7.4.12-bookworm`, `7.4-bookworm`, `7-bookworm`](https://github.com/redis/docker-library-redis/blob/346d38e447b5f2266de15081b60f952448c93594/debian/Dockerfile)
 
