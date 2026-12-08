@@ -24,17 +24,17 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`4.1.0-preview1-trixie`, `4.1-rc-trixie`, `4.1.0-preview1`, `4.1-rc`](https://github.com/docker-library/ruby/blob/cb7ae85544be1bfc8c349790d260cee36743320f/4.1-rc/trixie/Dockerfile)
+-	[`4.1.0-preview2-trixie`, `4.1-rc-trixie`, `4.1.0-preview2`, `4.1-rc`](https://github.com/docker-library/ruby/blob/5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf/4.1-rc/trixie/Dockerfile)
 
--	[`4.1.0-preview1-slim-trixie`, `4.1-rc-slim-trixie`, `4.1.0-preview1-slim`, `4.1-rc-slim`](https://github.com/docker-library/ruby/blob/9f818e83beee306d0f86d8aaf4fb9f16d8f8a741/4.1-rc/slim-trixie/Dockerfile)
+-	[`4.1.0-preview2-slim-trixie`, `4.1-rc-slim-trixie`, `4.1.0-preview2-slim`, `4.1-rc-slim`](https://github.com/docker-library/ruby/blob/5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf/4.1-rc/slim-trixie/Dockerfile)
 
--	[`4.1.0-preview1-bookworm`, `4.1-rc-bookworm`](https://github.com/docker-library/ruby/blob/cb7ae85544be1bfc8c349790d260cee36743320f/4.1-rc/bookworm/Dockerfile)
+-	[`4.1.0-preview2-bookworm`, `4.1-rc-bookworm`](https://github.com/docker-library/ruby/blob/5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf/4.1-rc/bookworm/Dockerfile)
 
--	[`4.1.0-preview1-slim-bookworm`, `4.1-rc-slim-bookworm`](https://github.com/docker-library/ruby/blob/9f818e83beee306d0f86d8aaf4fb9f16d8f8a741/4.1-rc/slim-bookworm/Dockerfile)
+-	[`4.1.0-preview2-slim-bookworm`, `4.1-rc-slim-bookworm`](https://github.com/docker-library/ruby/blob/5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf/4.1-rc/slim-bookworm/Dockerfile)
 
--	[`4.1.0-preview1-alpine3.25`, `4.1-rc-alpine3.25`, `4.1.0-preview1-alpine`, `4.1-rc-alpine`](https://github.com/docker-library/ruby/blob/d52af8b20285050472710cdce4b3a0bc5133dc5c/4.1-rc/alpine3.25/Dockerfile)
+-	[`4.1.0-preview2-alpine3.25`, `4.1-rc-alpine3.25`, `4.1.0-preview2-alpine`, `4.1-rc-alpine`](https://github.com/docker-library/ruby/blob/5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf/4.1-rc/alpine3.25/Dockerfile)
 
--	[`4.1.0-preview1-alpine3.24`, `4.1-rc-alpine3.24`](https://github.com/docker-library/ruby/blob/cb7ae85544be1bfc8c349790d260cee36743320f/4.1-rc/alpine3.24/Dockerfile)
+-	[`4.1.0-preview2-alpine3.24`, `4.1-rc-alpine3.24`](https://github.com/docker-library/ruby/blob/5ab23bfb4b8e4efe3e2d7b2e06d73dcac17b1dbf/4.1-rc/alpine3.24/Dockerfile)
 
 -	[`4.0.10-trixie`, `4.0-trixie`, `4-trixie`, `trixie`, `4.0.10`, `4.0`, `4`, `latest`](https://github.com/docker-library/ruby/blob/9c4fe994a013eba757c5b33eb7bf6132214ea611/4.0/trixie/Dockerfile)
 

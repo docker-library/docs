@@ -24,31 +24,31 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`devel-20261117`, `devel`, `devel-20261117-alpine3.25`, `devel-alpine3.25`](https://github.com/tianon/docker-bash/blob/bfb65ca184e16568e2a3d6758febedbf4cf5a313/devel/Dockerfile)
+-	[`devel-20261204`, `devel`, `devel-20261204-alpine3.25`, `devel-alpine3.25`](https://github.com/tianon/docker-bash/blob/f034f979dc5dc6c02b57bea48487ab403a237123/devel/Dockerfile)
 
 -	[`5.3.20`, `5.3`, `5`, `latest`, `5.3.20-alpine3.25`, `5.3-alpine3.25`, `5-alpine3.25`, `alpine3.25`](https://github.com/tianon/docker-bash/blob/75d2f311769db440fb27216d2f779825c46c4e87/5.3/Dockerfile)
 
--	[`5.2.37`, `5.2`, `5.2.37-alpine3.22`, `5.2-alpine3.22`](https://github.com/tianon/docker-bash/blob/9fc164bd1a8e4bfe16c517623ce935dc821bbb08/5.2/Dockerfile)
+-	[`5.2.37`, `5.2`, `5.2.37-alpine3.25`, `5.2-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/5.2/Dockerfile)
 
--	[`5.1.16`, `5.1`, `5.1.16-alpine3.22`, `5.1-alpine3.22`](https://github.com/tianon/docker-bash/blob/b157714d03c9509a2faaeacbb710ee824c586843/5.1/Dockerfile)
+-	[`5.1.16`, `5.1`, `5.1.16-alpine3.25`, `5.1-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/5.1/Dockerfile)
 
--	[`5.0.18`, `5.0`, `5.0.18-alpine3.22`, `5.0-alpine3.22`](https://github.com/tianon/docker-bash/blob/5f58d08f8ee4a558b8302ef22352af99d4beedfd/5.0/Dockerfile)
+-	[`5.0.18`, `5.0`, `5.0.18-alpine3.25`, `5.0-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/5.0/Dockerfile)
 
--	[`4.4.23`, `4.4`, `4`, `4.4.23-alpine3.22`, `4.4-alpine3.22`, `4-alpine3.22`](https://github.com/tianon/docker-bash/blob/099d6114cbdb9b016fb8c4beb653187df002f66f/4.4/Dockerfile)
+-	[`4.4.23`, `4.4`, `4`, `4.4.23-alpine3.25`, `4.4-alpine3.25`, `4-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/4.4/Dockerfile)
 
--	[`4.3.48`, `4.3`, `4.3.48-alpine3.22`, `4.3-alpine3.22`](https://github.com/tianon/docker-bash/blob/099d6114cbdb9b016fb8c4beb653187df002f66f/4.3/Dockerfile)
+-	[`4.3.48`, `4.3`, `4.3.48-alpine3.25`, `4.3-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/4.3/Dockerfile)
 
--	[`4.2.53`, `4.2`, `4.2.53-alpine3.22`, `4.2-alpine3.22`](https://github.com/tianon/docker-bash/blob/8556e37dc74a044cfd6e8255acfd116a5bdb8588/4.2/Dockerfile)
+-	[`4.2.53`, `4.2`, `4.2.53-alpine3.25`, `4.2-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/4.2/Dockerfile)
 
--	[`4.1.17`, `4.1`, `4.1.17-alpine3.22`, `4.1-alpine3.22`](https://github.com/tianon/docker-bash/blob/099d6114cbdb9b016fb8c4beb653187df002f66f/4.1/Dockerfile)
+-	[`4.1.17`, `4.1`, `4.1.17-alpine3.25`, `4.1-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/4.1/Dockerfile)
 
--	[`4.0.44`, `4.0`, `4.0.44-alpine3.22`, `4.0-alpine3.22`](https://github.com/tianon/docker-bash/blob/77e400b36b508fd5927dafa9d2905ddc8935bf6e/4.0/Dockerfile)
+-	[`4.0.44`, `4.0`, `4.0.44-alpine3.25`, `4.0-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/4.0/Dockerfile)
 
--	[`3.2.57`, `3.2`, `3`, `3.2.57-alpine3.22`, `3.2-alpine3.22`, `3-alpine3.22`](https://github.com/tianon/docker-bash/blob/099d6114cbdb9b016fb8c4beb653187df002f66f/3.2/Dockerfile)
+-	[`3.2.57`, `3.2`, `3`, `3.2.57-alpine3.25`, `3.2-alpine3.25`, `3-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/3.2/Dockerfile)
 
--	[`3.1.23`, `3.1`, `3.1.23-alpine3.22`, `3.1-alpine3.22`](https://github.com/tianon/docker-bash/blob/099d6114cbdb9b016fb8c4beb653187df002f66f/3.1/Dockerfile)
+-	[`3.1.23`, `3.1`, `3.1.23-alpine3.25`, `3.1-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/3.1/Dockerfile)
 
--	[`3.0.22`, `3.0`, `3.0.22-alpine3.22`, `3.0-alpine3.22`](https://github.com/tianon/docker-bash/blob/5ffa8349006e790fe3534d0a6c3100fd6d725407/3.0/Dockerfile)
+-	[`3.0.22`, `3.0`, `3.0.22-alpine3.25`, `3.0-alpine3.25`](https://github.com/tianon/docker-bash/blob/74e95c3cd85a8db1020c9633715d09d62745bd2b/3.0/Dockerfile)
 
 # Quick reference (cont.)
 

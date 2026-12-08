@@ -24,41 +24,41 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`11.0.29-jdk25-temurin-resolute`, `11.0-jdk25-temurin-resolute`, `11-jdk25-temurin-resolute`, `jdk25-temurin-resolute`, `11.0.29-jdk25-temurin`, `11.0-jdk25-temurin`, `11-jdk25-temurin`, `jdk25-temurin`, `11.0.29-jdk25`, `11.0-jdk25`, `11-jdk25`, `jdk25`, `11.0.29`, `11.0`, `11`, `latest`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk25/temurin-resolute/Dockerfile)
+-	[`11.0.30-jdk25-temurin-resolute`, `11.0-jdk25-temurin-resolute`, `11-jdk25-temurin-resolute`, `jdk25-temurin-resolute`, `11.0.30-jdk25-temurin`, `11.0-jdk25-temurin`, `11-jdk25-temurin`, `jdk25-temurin`, `11.0.30-jdk25`, `11.0-jdk25`, `11-jdk25`, `jdk25`, `11.0.30`, `11.0`, `11`, `latest`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk25/temurin-resolute/Dockerfile)
 
--	[`11.0.29-jre25-temurin-resolute`, `11.0-jre25-temurin-resolute`, `11-jre25-temurin-resolute`, `jre25-temurin-resolute`, `11.0.29-jre25-temurin`, `11.0-jre25-temurin`, `11-jre25-temurin`, `jre25-temurin`, `11.0.29-jre25`, `11.0-jre25`, `11-jre25`, `jre25`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre25/temurin-resolute/Dockerfile)
+-	[`11.0.30-jre25-temurin-resolute`, `11.0-jre25-temurin-resolute`, `11-jre25-temurin-resolute`, `jre25-temurin-resolute`, `11.0.30-jre25-temurin`, `11.0-jre25-temurin`, `11-jre25-temurin`, `jre25-temurin`, `11.0.30-jre25`, `11.0-jre25`, `11-jre25`, `jre25`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre25/temurin-resolute/Dockerfile)
 
--	[`11.0.29-jdk25-temurin-noble`, `11.0-jdk25-temurin-noble`, `11-jdk25-temurin-noble`, `jdk25-temurin-noble`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk25/temurin-noble/Dockerfile)
+-	[`11.0.30-jdk25-temurin-noble`, `11.0-jdk25-temurin-noble`, `11-jdk25-temurin-noble`, `jdk25-temurin-noble`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk25/temurin-noble/Dockerfile)
 
--	[`11.0.29-jre25-temurin-noble`, `11.0-jre25-temurin-noble`, `11-jre25-temurin-noble`, `jre25-temurin-noble`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre25/temurin-noble/Dockerfile)
+-	[`11.0.30-jre25-temurin-noble`, `11.0-jre25-temurin-noble`, `11-jre25-temurin-noble`, `jre25-temurin-noble`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre25/temurin-noble/Dockerfile)
 
--	[`11.0.29-jdk25-temurin-jammy`, `11.0-jdk25-temurin-jammy`, `11-jdk25-temurin-jammy`, `jdk25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk25/temurin-jammy/Dockerfile)
+-	[`11.0.30-jdk25-temurin-jammy`, `11.0-jdk25-temurin-jammy`, `11-jdk25-temurin-jammy`, `jdk25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk25/temurin-jammy/Dockerfile)
 
--	[`11.0.29-jre25-temurin-jammy`, `11.0-jre25-temurin-jammy`, `11-jre25-temurin-jammy`, `jre25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre25/temurin-jammy/Dockerfile)
+-	[`11.0.30-jre25-temurin-jammy`, `11.0-jre25-temurin-jammy`, `11-jre25-temurin-jammy`, `jre25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre25/temurin-jammy/Dockerfile)
 
--	[`11.0.29-jdk21-temurin-resolute`, `11.0-jdk21-temurin-resolute`, `11-jdk21-temurin-resolute`, `jdk21-temurin-resolute`, `11.0.29-jdk21-temurin`, `11.0-jdk21-temurin`, `11-jdk21-temurin`, `jdk21-temurin`, `11.0.29-jdk21`, `11.0-jdk21`, `11-jdk21`, `jdk21`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk21/temurin-resolute/Dockerfile)
+-	[`11.0.30-jdk21-temurin-resolute`, `11.0-jdk21-temurin-resolute`, `11-jdk21-temurin-resolute`, `jdk21-temurin-resolute`, `11.0.30-jdk21-temurin`, `11.0-jdk21-temurin`, `11-jdk21-temurin`, `jdk21-temurin`, `11.0.30-jdk21`, `11.0-jdk21`, `11-jdk21`, `jdk21`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk21/temurin-resolute/Dockerfile)
 
--	[`11.0.29-jre21-temurin-resolute`, `11.0-jre21-temurin-resolute`, `11-jre21-temurin-resolute`, `jre21-temurin-resolute`, `11.0.29-jre21-temurin`, `11.0-jre21-temurin`, `11-jre21-temurin`, `jre21-temurin`, `11.0.29-jre21`, `11.0-jre21`, `11-jre21`, `jre21`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre21/temurin-resolute/Dockerfile)
+-	[`11.0.30-jre21-temurin-resolute`, `11.0-jre21-temurin-resolute`, `11-jre21-temurin-resolute`, `jre21-temurin-resolute`, `11.0.30-jre21-temurin`, `11.0-jre21-temurin`, `11-jre21-temurin`, `jre21-temurin`, `11.0.30-jre21`, `11.0-jre21`, `11-jre21`, `jre21`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre21/temurin-resolute/Dockerfile)
 
--	[`11.0.29-jdk21-temurin-noble`, `11.0-jdk21-temurin-noble`, `11-jdk21-temurin-noble`, `jdk21-temurin-noble`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk21/temurin-noble/Dockerfile)
+-	[`11.0.30-jdk21-temurin-noble`, `11.0-jdk21-temurin-noble`, `11-jdk21-temurin-noble`, `jdk21-temurin-noble`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk21/temurin-noble/Dockerfile)
 
--	[`11.0.29-jre21-temurin-noble`, `11.0-jre21-temurin-noble`, `11-jre21-temurin-noble`, `jre21-temurin-noble`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre21/temurin-noble/Dockerfile)
+-	[`11.0.30-jre21-temurin-noble`, `11.0-jre21-temurin-noble`, `11-jre21-temurin-noble`, `jre21-temurin-noble`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre21/temurin-noble/Dockerfile)
 
--	[`11.0.29-jdk21-temurin-jammy`, `11.0-jdk21-temurin-jammy`, `11-jdk21-temurin-jammy`, `jdk21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk21/temurin-jammy/Dockerfile)
+-	[`11.0.30-jdk21-temurin-jammy`, `11.0-jdk21-temurin-jammy`, `11-jdk21-temurin-jammy`, `jdk21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk21/temurin-jammy/Dockerfile)
 
--	[`11.0.29-jre21-temurin-jammy`, `11.0-jre21-temurin-jammy`, `11-jre21-temurin-jammy`, `jre21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre21/temurin-jammy/Dockerfile)
+-	[`11.0.30-jre21-temurin-jammy`, `11.0-jre21-temurin-jammy`, `11-jre21-temurin-jammy`, `jre21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre21/temurin-jammy/Dockerfile)
 
--	[`11.0.29-jdk17-temurin-resolute`, `11.0-jdk17-temurin-resolute`, `11-jdk17-temurin-resolute`, `jdk17-temurin-resolute`, `11.0.29-jdk17-temurin`, `11.0-jdk17-temurin`, `11-jdk17-temurin`, `jdk17-temurin`, `11.0.29-jdk17`, `11.0-jdk17`, `11-jdk17`, `jdk17`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk17/temurin-resolute/Dockerfile)
+-	[`11.0.30-jdk17-temurin-resolute`, `11.0-jdk17-temurin-resolute`, `11-jdk17-temurin-resolute`, `jdk17-temurin-resolute`, `11.0.30-jdk17-temurin`, `11.0-jdk17-temurin`, `11-jdk17-temurin`, `jdk17-temurin`, `11.0.30-jdk17`, `11.0-jdk17`, `11-jdk17`, `jdk17`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk17/temurin-resolute/Dockerfile)
 
--	[`11.0.29-jre17-temurin-resolute`, `11.0-jre17-temurin-resolute`, `11-jre17-temurin-resolute`, `jre17-temurin-resolute`, `11.0.29-jre17-temurin`, `11.0-jre17-temurin`, `11-jre17-temurin`, `jre17-temurin`, `11.0.29-jre17`, `11.0-jre17`, `11-jre17`, `jre17`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre17/temurin-resolute/Dockerfile)
+-	[`11.0.30-jre17-temurin-resolute`, `11.0-jre17-temurin-resolute`, `11-jre17-temurin-resolute`, `jre17-temurin-resolute`, `11.0.30-jre17-temurin`, `11.0-jre17-temurin`, `11-jre17-temurin`, `jre17-temurin`, `11.0.30-jre17`, `11.0-jre17`, `11-jre17`, `jre17`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre17/temurin-resolute/Dockerfile)
 
--	[`11.0.29-jdk17-temurin-noble`, `11.0-jdk17-temurin-noble`, `11-jdk17-temurin-noble`, `jdk17-temurin-noble`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk17/temurin-noble/Dockerfile)
+-	[`11.0.30-jdk17-temurin-noble`, `11.0-jdk17-temurin-noble`, `11-jdk17-temurin-noble`, `jdk17-temurin-noble`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk17/temurin-noble/Dockerfile)
 
--	[`11.0.29-jre17-temurin-noble`, `11.0-jre17-temurin-noble`, `11-jre17-temurin-noble`, `jre17-temurin-noble`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre17/temurin-noble/Dockerfile)
+-	[`11.0.30-jre17-temurin-noble`, `11.0-jre17-temurin-noble`, `11-jre17-temurin-noble`, `jre17-temurin-noble`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre17/temurin-noble/Dockerfile)
 
--	[`11.0.29-jdk17-temurin-jammy`, `11.0-jdk17-temurin-jammy`, `11-jdk17-temurin-jammy`, `jdk17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jdk17/temurin-jammy/Dockerfile)
+-	[`11.0.30-jdk17-temurin-jammy`, `11.0-jdk17-temurin-jammy`, `11-jdk17-temurin-jammy`, `jdk17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jdk17/temurin-jammy/Dockerfile)
 
--	[`11.0.29-jre17-temurin-jammy`, `11.0-jre17-temurin-jammy`, `11-jre17-temurin-jammy`, `jre17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/b4ffd1db59a7098e7af33eb1e591b688d95b7b7e/11.0/jre17/temurin-jammy/Dockerfile)
+-	[`11.0.30-jre17-temurin-jammy`, `11.0-jre17-temurin-jammy`, `11-jre17-temurin-jammy`, `jre17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/052bebb24e84760dea0f6877280701c80e07151c/11.0/jre17/temurin-jammy/Dockerfile)
 
 -	[`10.1.62-jdk25-temurin-resolute`, `10.1-jdk25-temurin-resolute`, `10-jdk25-temurin-resolute`, `10.1.62-jdk25-temurin`, `10.1-jdk25-temurin`, `10-jdk25-temurin`, `10.1.62-jdk25`, `10.1-jdk25`, `10-jdk25`, `10.1.62`, `10.1`, `10`](https://github.com/docker-library/tomcat/blob/66f36aac84471fdf6bcbb42628b895c8d7e82704/10.1/jdk25/temurin-resolute/Dockerfile)
 
@@ -108,65 +108,65 @@ WARNING:
 
 -	[`10.1.62-jre11-temurin-jammy`, `10.1-jre11-temurin-jammy`, `10-jre11-temurin-jammy`](https://github.com/docker-library/tomcat/blob/66f36aac84471fdf6bcbb42628b895c8d7e82704/10.1/jre11/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jdk25-temurin-resolute`, `9.0-jdk25-temurin-resolute`, `9-jdk25-temurin-resolute`, `9.0.124-jdk25-temurin`, `9.0-jdk25-temurin`, `9-jdk25-temurin`, `9.0.124-jdk25`, `9.0-jdk25`, `9-jdk25`, `9.0.124`, `9.0`, `9`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk25/temurin-resolute/Dockerfile)
+-	[`9.0.125-jdk25-temurin-resolute`, `9.0-jdk25-temurin-resolute`, `9-jdk25-temurin-resolute`, `9.0.125-jdk25-temurin`, `9.0-jdk25-temurin`, `9-jdk25-temurin`, `9.0.125-jdk25`, `9.0-jdk25`, `9-jdk25`, `9.0.125`, `9.0`, `9`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk25/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jre25-temurin-resolute`, `9.0-jre25-temurin-resolute`, `9-jre25-temurin-resolute`, `9.0.124-jre25-temurin`, `9.0-jre25-temurin`, `9-jre25-temurin`, `9.0.124-jre25`, `9.0-jre25`, `9-jre25`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre25/temurin-resolute/Dockerfile)
+-	[`9.0.125-jre25-temurin-resolute`, `9.0-jre25-temurin-resolute`, `9-jre25-temurin-resolute`, `9.0.125-jre25-temurin`, `9.0-jre25-temurin`, `9-jre25-temurin`, `9.0.125-jre25`, `9.0-jre25`, `9-jre25`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre25/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jdk25-temurin-noble`, `9.0-jdk25-temurin-noble`, `9-jdk25-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk25/temurin-noble/Dockerfile)
+-	[`9.0.125-jdk25-temurin-noble`, `9.0-jdk25-temurin-noble`, `9-jdk25-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk25/temurin-noble/Dockerfile)
 
--	[`9.0.124-jre25-temurin-noble`, `9.0-jre25-temurin-noble`, `9-jre25-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre25/temurin-noble/Dockerfile)
+-	[`9.0.125-jre25-temurin-noble`, `9.0-jre25-temurin-noble`, `9-jre25-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre25/temurin-noble/Dockerfile)
 
--	[`9.0.124-jdk25-temurin-jammy`, `9.0-jdk25-temurin-jammy`, `9-jdk25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk25/temurin-jammy/Dockerfile)
+-	[`9.0.125-jdk25-temurin-jammy`, `9.0-jdk25-temurin-jammy`, `9-jdk25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk25/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jre25-temurin-jammy`, `9.0-jre25-temurin-jammy`, `9-jre25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre25/temurin-jammy/Dockerfile)
+-	[`9.0.125-jre25-temurin-jammy`, `9.0-jre25-temurin-jammy`, `9-jre25-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre25/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jdk21-temurin-resolute`, `9.0-jdk21-temurin-resolute`, `9-jdk21-temurin-resolute`, `9.0.124-jdk21-temurin`, `9.0-jdk21-temurin`, `9-jdk21-temurin`, `9.0.124-jdk21`, `9.0-jdk21`, `9-jdk21`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk21/temurin-resolute/Dockerfile)
+-	[`9.0.125-jdk21-temurin-resolute`, `9.0-jdk21-temurin-resolute`, `9-jdk21-temurin-resolute`, `9.0.125-jdk21-temurin`, `9.0-jdk21-temurin`, `9-jdk21-temurin`, `9.0.125-jdk21`, `9.0-jdk21`, `9-jdk21`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk21/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jre21-temurin-resolute`, `9.0-jre21-temurin-resolute`, `9-jre21-temurin-resolute`, `9.0.124-jre21-temurin`, `9.0-jre21-temurin`, `9-jre21-temurin`, `9.0.124-jre21`, `9.0-jre21`, `9-jre21`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre21/temurin-resolute/Dockerfile)
+-	[`9.0.125-jre21-temurin-resolute`, `9.0-jre21-temurin-resolute`, `9-jre21-temurin-resolute`, `9.0.125-jre21-temurin`, `9.0-jre21-temurin`, `9-jre21-temurin`, `9.0.125-jre21`, `9.0-jre21`, `9-jre21`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre21/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jdk21-temurin-noble`, `9.0-jdk21-temurin-noble`, `9-jdk21-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk21/temurin-noble/Dockerfile)
+-	[`9.0.125-jdk21-temurin-noble`, `9.0-jdk21-temurin-noble`, `9-jdk21-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk21/temurin-noble/Dockerfile)
 
--	[`9.0.124-jre21-temurin-noble`, `9.0-jre21-temurin-noble`, `9-jre21-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre21/temurin-noble/Dockerfile)
+-	[`9.0.125-jre21-temurin-noble`, `9.0-jre21-temurin-noble`, `9-jre21-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre21/temurin-noble/Dockerfile)
 
--	[`9.0.124-jdk21-temurin-jammy`, `9.0-jdk21-temurin-jammy`, `9-jdk21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk21/temurin-jammy/Dockerfile)
+-	[`9.0.125-jdk21-temurin-jammy`, `9.0-jdk21-temurin-jammy`, `9-jdk21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk21/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jre21-temurin-jammy`, `9.0-jre21-temurin-jammy`, `9-jre21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre21/temurin-jammy/Dockerfile)
+-	[`9.0.125-jre21-temurin-jammy`, `9.0-jre21-temurin-jammy`, `9-jre21-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre21/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jdk17-temurin-resolute`, `9.0-jdk17-temurin-resolute`, `9-jdk17-temurin-resolute`, `9.0.124-jdk17-temurin`, `9.0-jdk17-temurin`, `9-jdk17-temurin`, `9.0.124-jdk17`, `9.0-jdk17`, `9-jdk17`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk17/temurin-resolute/Dockerfile)
+-	[`9.0.125-jdk17-temurin-resolute`, `9.0-jdk17-temurin-resolute`, `9-jdk17-temurin-resolute`, `9.0.125-jdk17-temurin`, `9.0-jdk17-temurin`, `9-jdk17-temurin`, `9.0.125-jdk17`, `9.0-jdk17`, `9-jdk17`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk17/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jre17-temurin-resolute`, `9.0-jre17-temurin-resolute`, `9-jre17-temurin-resolute`, `9.0.124-jre17-temurin`, `9.0-jre17-temurin`, `9-jre17-temurin`, `9.0.124-jre17`, `9.0-jre17`, `9-jre17`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre17/temurin-resolute/Dockerfile)
+-	[`9.0.125-jre17-temurin-resolute`, `9.0-jre17-temurin-resolute`, `9-jre17-temurin-resolute`, `9.0.125-jre17-temurin`, `9.0-jre17-temurin`, `9-jre17-temurin`, `9.0.125-jre17`, `9.0-jre17`, `9-jre17`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre17/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jdk17-temurin-noble`, `9.0-jdk17-temurin-noble`, `9-jdk17-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk17/temurin-noble/Dockerfile)
+-	[`9.0.125-jdk17-temurin-noble`, `9.0-jdk17-temurin-noble`, `9-jdk17-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk17/temurin-noble/Dockerfile)
 
--	[`9.0.124-jre17-temurin-noble`, `9.0-jre17-temurin-noble`, `9-jre17-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre17/temurin-noble/Dockerfile)
+-	[`9.0.125-jre17-temurin-noble`, `9.0-jre17-temurin-noble`, `9-jre17-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre17/temurin-noble/Dockerfile)
 
--	[`9.0.124-jdk17-temurin-jammy`, `9.0-jdk17-temurin-jammy`, `9-jdk17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk17/temurin-jammy/Dockerfile)
+-	[`9.0.125-jdk17-temurin-jammy`, `9.0-jdk17-temurin-jammy`, `9-jdk17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk17/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jre17-temurin-jammy`, `9.0-jre17-temurin-jammy`, `9-jre17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre17/temurin-jammy/Dockerfile)
+-	[`9.0.125-jre17-temurin-jammy`, `9.0-jre17-temurin-jammy`, `9-jre17-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre17/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jdk11-temurin-resolute`, `9.0-jdk11-temurin-resolute`, `9-jdk11-temurin-resolute`, `9.0.124-jdk11-temurin`, `9.0-jdk11-temurin`, `9-jdk11-temurin`, `9.0.124-jdk11`, `9.0-jdk11`, `9-jdk11`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk11/temurin-resolute/Dockerfile)
+-	[`9.0.125-jdk11-temurin-resolute`, `9.0-jdk11-temurin-resolute`, `9-jdk11-temurin-resolute`, `9.0.125-jdk11-temurin`, `9.0-jdk11-temurin`, `9-jdk11-temurin`, `9.0.125-jdk11`, `9.0-jdk11`, `9-jdk11`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk11/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jre11-temurin-resolute`, `9.0-jre11-temurin-resolute`, `9-jre11-temurin-resolute`, `9.0.124-jre11-temurin`, `9.0-jre11-temurin`, `9-jre11-temurin`, `9.0.124-jre11`, `9.0-jre11`, `9-jre11`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre11/temurin-resolute/Dockerfile)
+-	[`9.0.125-jre11-temurin-resolute`, `9.0-jre11-temurin-resolute`, `9-jre11-temurin-resolute`, `9.0.125-jre11-temurin`, `9.0-jre11-temurin`, `9-jre11-temurin`, `9.0.125-jre11`, `9.0-jre11`, `9-jre11`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre11/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jdk11-temurin-noble`, `9.0-jdk11-temurin-noble`, `9-jdk11-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk11/temurin-noble/Dockerfile)
+-	[`9.0.125-jdk11-temurin-noble`, `9.0-jdk11-temurin-noble`, `9-jdk11-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk11/temurin-noble/Dockerfile)
 
--	[`9.0.124-jre11-temurin-noble`, `9.0-jre11-temurin-noble`, `9-jre11-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre11/temurin-noble/Dockerfile)
+-	[`9.0.125-jre11-temurin-noble`, `9.0-jre11-temurin-noble`, `9-jre11-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre11/temurin-noble/Dockerfile)
 
--	[`9.0.124-jdk11-temurin-jammy`, `9.0-jdk11-temurin-jammy`, `9-jdk11-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk11/temurin-jammy/Dockerfile)
+-	[`9.0.125-jdk11-temurin-jammy`, `9.0-jdk11-temurin-jammy`, `9-jdk11-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk11/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jre11-temurin-jammy`, `9.0-jre11-temurin-jammy`, `9-jre11-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre11/temurin-jammy/Dockerfile)
+-	[`9.0.125-jre11-temurin-jammy`, `9.0-jre11-temurin-jammy`, `9-jre11-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre11/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jdk8-temurin-resolute`, `9.0-jdk8-temurin-resolute`, `9-jdk8-temurin-resolute`, `9.0.124-jdk8-temurin`, `9.0-jdk8-temurin`, `9-jdk8-temurin`, `9.0.124-jdk8`, `9.0-jdk8`, `9-jdk8`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk8/temurin-resolute/Dockerfile)
+-	[`9.0.125-jdk8-temurin-resolute`, `9.0-jdk8-temurin-resolute`, `9-jdk8-temurin-resolute`, `9.0.125-jdk8-temurin`, `9.0-jdk8-temurin`, `9-jdk8-temurin`, `9.0.125-jdk8`, `9.0-jdk8`, `9-jdk8`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk8/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jre8-temurin-resolute`, `9.0-jre8-temurin-resolute`, `9-jre8-temurin-resolute`, `9.0.124-jre8-temurin`, `9.0-jre8-temurin`, `9-jre8-temurin`, `9.0.124-jre8`, `9.0-jre8`, `9-jre8`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre8/temurin-resolute/Dockerfile)
+-	[`9.0.125-jre8-temurin-resolute`, `9.0-jre8-temurin-resolute`, `9-jre8-temurin-resolute`, `9.0.125-jre8-temurin`, `9.0-jre8-temurin`, `9-jre8-temurin`, `9.0.125-jre8`, `9.0-jre8`, `9-jre8`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre8/temurin-resolute/Dockerfile)
 
--	[`9.0.124-jdk8-temurin-noble`, `9.0-jdk8-temurin-noble`, `9-jdk8-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk8/temurin-noble/Dockerfile)
+-	[`9.0.125-jdk8-temurin-noble`, `9.0-jdk8-temurin-noble`, `9-jdk8-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk8/temurin-noble/Dockerfile)
 
--	[`9.0.124-jre8-temurin-noble`, `9.0-jre8-temurin-noble`, `9-jre8-temurin-noble`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre8/temurin-noble/Dockerfile)
+-	[`9.0.125-jre8-temurin-noble`, `9.0-jre8-temurin-noble`, `9-jre8-temurin-noble`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre8/temurin-noble/Dockerfile)
 
--	[`9.0.124-jdk8-temurin-jammy`, `9.0-jdk8-temurin-jammy`, `9-jdk8-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jdk8/temurin-jammy/Dockerfile)
+-	[`9.0.125-jdk8-temurin-jammy`, `9.0-jdk8-temurin-jammy`, `9-jdk8-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jdk8/temurin-jammy/Dockerfile)
 
--	[`9.0.124-jre8-temurin-jammy`, `9.0-jre8-temurin-jammy`, `9-jre8-temurin-jammy`](https://github.com/docker-library/tomcat/blob/fbddaa2ccb60c0cd1a88da7d52394d8d36ac5e5c/9.0/jre8/temurin-jammy/Dockerfile)
+-	[`9.0.125-jre8-temurin-jammy`, `9.0-jre8-temurin-jammy`, `9-jre8-temurin-jammy`](https://github.com/docker-library/tomcat/blob/e374f40d177aecb0f401a4780388a7f813b2066d/9.0/jre8/temurin-jammy/Dockerfile)
 
 # Quick reference (cont.)
 

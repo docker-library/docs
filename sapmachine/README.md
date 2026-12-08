@@ -24,6 +24,14 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
+-	[`jre-headless-ubuntu-resolute`, `jre-headless-ubuntu-26.04`, `27-jre-headless-ubuntu-resolute`, `27-jre-headless-ubuntu-26.04`, `27.0.1.1-jre-headless-ubuntu-resolute`, `27.0.1.1-jre-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/1848ba2835ccd486366932f070dd4d0ac4782b23/dockerfiles/27/ubuntu/26_04/jre-headless/Dockerfile)
+
+-	[`jre-ubuntu-resolute`, `jre-ubuntu-26.04`, `27-jre-ubuntu-resolute`, `27-jre-ubuntu-26.04`, `27.0.1.1-jre-ubuntu-resolute`, `27.0.1.1-jre-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/1848ba2835ccd486366932f070dd4d0ac4782b23/dockerfiles/27/ubuntu/26_04/jre/Dockerfile)
+
+-	[`jdk-headless-ubuntu-resolute`, `jdk-headless-ubuntu-26.04`, `27-jdk-headless-ubuntu-resolute`, `27-jdk-headless-ubuntu-26.04`, `27.0.1.1-jdk-headless-ubuntu-resolute`, `27.0.1.1-jdk-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/1848ba2835ccd486366932f070dd4d0ac4782b23/dockerfiles/27/ubuntu/26_04/jdk-headless/Dockerfile)
+
+-	[`ubuntu-resolute`, `ubuntu-26.04`, `jdk-ubuntu-resolute`, `jdk-ubuntu-26.04`, `27-ubuntu-resolute`, `27-ubuntu-26.04`, `27-jdk-ubuntu-resolute`, `27-jdk-ubuntu-26.04`, `27.0.1.1-ubuntu-resolute`, `27.0.1.1-ubuntu-26.04`, `27.0.1.1-jdk-ubuntu-resolute`, `27.0.1.1-jdk-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/1848ba2835ccd486366932f070dd4d0ac4782b23/dockerfiles/27/ubuntu/26_04/jdk/Dockerfile)
+
 -	[`jre-headless`, `jre-headless-ubuntu`, `27-jre-headless`, `27-jre-headless-ubuntu`, `27.0.1.1-jre-headless`, `27.0.1.1-jre-headless-ubuntu`, `jre-headless-ubuntu-noble`, `jre-headless-ubuntu-24.04`, `27-jre-headless-ubuntu-noble`, `27-jre-headless-ubuntu-24.04`, `27.0.1.1-jre-headless-ubuntu-noble`, `27.0.1.1-jre-headless-ubuntu-24.04`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/ubuntu/24_04/jre-headless/Dockerfile)
 
 -	[`jre`, `jre-ubuntu`, `27-jre`, `27-jre-ubuntu`, `27.0.1.1-jre`, `27.0.1.1-jre-ubuntu`, `jre-ubuntu-noble`, `jre-ubuntu-24.04`, `27-jre-ubuntu-noble`, `27-jre-ubuntu-24.04`, `27.0.1.1-jre-ubuntu-noble`, `27.0.1.1-jre-ubuntu-24.04`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/ubuntu/24_04/jre/Dockerfile)
@@ -40,21 +48,29 @@ WARNING:
 
 -	[`ubuntu-jammy`, `ubuntu-22.04`, `jdk-ubuntu-jammy`, `jdk-ubuntu-22.04`, `27-ubuntu-jammy`, `27-ubuntu-22.04`, `27-jdk-ubuntu-jammy`, `27-jdk-ubuntu-22.04`, `27.0.1.1-ubuntu-jammy`, `27.0.1.1-ubuntu-22.04`, `27.0.1.1-jdk-ubuntu-jammy`, `27.0.1.1-jdk-ubuntu-22.04`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/ubuntu/22_04/jdk/Dockerfile)
 
--	[`jre-alpine-3.24`, `27-jre-alpine-3.24`, `27.0.1.1-jre-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_24/jre/Dockerfile)
+-	[`jre-alpine-3.25`, `27-jre-alpine-3.25`, `27.0.1.1-jre-alpine-3.25`](https://github.com/SAP/SapMachine-infrastructure/blob/433c96ade6bf715805453462af284cd83af800df/dockerfiles/27/alpine/3_25/jre/Dockerfile)
 
--	[`alpine-3.24`, `jdk-alpine-3.24`, `27-alpine-3.24`, `27-jdk-alpine-3.24`, `27.0.1.1-alpine-3.24`, `27.0.1.1-jdk-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_24/jdk/Dockerfile)
+-	[`alpine-3.25`, `jdk-alpine-3.25`, `27-alpine-3.25`, `27-jdk-alpine-3.25`, `27.0.1.1-alpine-3.25`, `27.0.1.1-jdk-alpine-3.25`](https://github.com/SAP/SapMachine-infrastructure/blob/433c96ade6bf715805453462af284cd83af800df/dockerfiles/27/alpine/3_25/jdk/Dockerfile)
 
--	[`jre-alpine`, `27-jre-alpine`, `27.0.1.1-jre-alpine`, `jre-alpine-3.23`, `27-jre-alpine-3.23`, `27.0.1.1-jre-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_23/jre/Dockerfile)
+-	[`jre-alpine`, `27-jre-alpine`, `27.0.1.1-jre-alpine`, `jre-alpine-3.24`, `27-jre-alpine-3.24`, `27.0.1.1-jre-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_24/jre/Dockerfile)
 
--	[`alpine`, `jdk-alpine`, `27-alpine`, `27.0.1.1-alpine`, `27-jdk-alpine`, `27.0.1.1-jdk-alpine`, `alpine-3.23`, `jdk-alpine-3.23`, `27-alpine-3.23`, `27-jdk-alpine-3.23`, `27.0.1.1-alpine-3.23`, `27.0.1.1-jdk-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_23/jdk/Dockerfile)
+-	[`alpine`, `jdk-alpine`, `27-alpine`, `27.0.1.1-alpine`, `27-jdk-alpine`, `27.0.1.1-jdk-alpine`, `alpine-3.24`, `jdk-alpine-3.24`, `27-alpine-3.24`, `27-jdk-alpine-3.24`, `27.0.1.1-alpine-3.24`, `27.0.1.1-jdk-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_24/jdk/Dockerfile)
+
+-	[`jre-alpine-3.23`, `27-jre-alpine-3.23`, `27.0.1.1-jre-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_23/jre/Dockerfile)
+
+-	[`alpine-3.23`, `jdk-alpine-3.23`, `27-alpine-3.23`, `27-jdk-alpine-3.23`, `27.0.1.1-alpine-3.23`, `27.0.1.1-jdk-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_23/jdk/Dockerfile)
 
 -	[`jre-alpine-3.22`, `27-jre-alpine-3.22`, `27.0.1.1-jre-alpine-3.22`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_22/jre/Dockerfile)
 
 -	[`alpine-3.22`, `jdk-alpine-3.22`, `27-alpine-3.22`, `27-jdk-alpine-3.22`, `27.0.1.1-alpine-3.22`, `27.0.1.1-jdk-alpine-3.22`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_22/jdk/Dockerfile)
 
--	[`jre-alpine-3.21`, `27-jre-alpine-3.21`, `27.0.1.1-jre-alpine-3.21`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_21/jre/Dockerfile)
+-	[`lts-jre-headless-ubuntu-resolute`, `lts-jre-headless-ubuntu-26.04`, `25-jre-headless-ubuntu-resolute`, `25-jre-headless-ubuntu-26.04`, `25.0.5.1-jre-headless-ubuntu-resolute`, `25.0.5.1-jre-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/d118999abbccbcb12293cf5304fe40eadd3ec6aa/dockerfiles/25/ubuntu/26_04/jre-headless/Dockerfile)
 
--	[`alpine-3.21`, `jdk-alpine-3.21`, `27-alpine-3.21`, `27-jdk-alpine-3.21`, `27.0.1.1-alpine-3.21`, `27.0.1.1-jdk-alpine-3.21`](https://github.com/SAP/SapMachine-infrastructure/blob/d035be18175ab37c5db86b23424fab81dcc1c8f9/dockerfiles/27/alpine/3_21/jdk/Dockerfile)
+-	[`lts-jre-ubuntu-resolute`, `lts-jre-ubuntu-26.04`, `25-jre-ubuntu-resolute`, `25-jre-ubuntu-26.04`, `25.0.5.1-jre-ubuntu-resolute`, `25.0.5.1-jre-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/d118999abbccbcb12293cf5304fe40eadd3ec6aa/dockerfiles/25/ubuntu/26_04/jre/Dockerfile)
+
+-	[`lts-jdk-headless-ubuntu-resolute`, `lts-jdk-headless-ubuntu-26.04`, `25-jdk-headless-ubuntu-resolute`, `25-jdk-headless-ubuntu-26.04`, `25.0.5.1-jdk-headless-ubuntu-resolute`, `25.0.5.1-jdk-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/d118999abbccbcb12293cf5304fe40eadd3ec6aa/dockerfiles/25/ubuntu/26_04/jdk-headless/Dockerfile)
+
+-	[`lts-ubuntu-resolute`, `lts-ubuntu-26.04`, `lts-jdk-ubuntu-resolute`, `lts-jdk-ubuntu-26.04`, `25-ubuntu-resolute`, `25-ubuntu-26.04`, `25-jdk-ubuntu-resolute`, `25-jdk-ubuntu-26.04`, `25.0.5.1-ubuntu-resolute`, `25.0.5.1-ubuntu-26.04`, `25.0.5.1-jdk-ubuntu-resolute`, `25.0.5.1-jdk-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/d118999abbccbcb12293cf5304fe40eadd3ec6aa/dockerfiles/25/ubuntu/26_04/jdk/Dockerfile)
 
 -	[`25-jre-headless`, `25-jre-headless-ubuntu`, `25.0.5.1-jre-headless`, `25.0.5.1-jre-headless-ubuntu`, `lts-jre-headless-ubuntu`, `lts-jre-headless-ubuntu-noble`, `lts-jre-headless-ubuntu-24.04`, `25-jre-headless-ubuntu-noble`, `25-jre-headless-ubuntu-24.04`, `25.0.5.1-jre-headless-ubuntu-noble`, `25.0.5.1-jre-headless-ubuntu-24.04`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/ubuntu/24_04/jre-headless/Dockerfile)
 
@@ -72,21 +88,29 @@ WARNING:
 
 -	[`lts-ubuntu-jammy`, `lts-ubuntu-22.04`, `lts-jdk-ubuntu-jammy`, `lts-jdk-ubuntu-22.04`, `25-ubuntu-jammy`, `25-ubuntu-22.04`, `25-jdk-ubuntu-jammy`, `25-jdk-ubuntu-22.04`, `25.0.5.1-ubuntu-jammy`, `25.0.5.1-ubuntu-22.04`, `25.0.5.1-jdk-ubuntu-jammy`, `25.0.5.1-jdk-ubuntu-22.04`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/ubuntu/22_04/jdk/Dockerfile)
 
--	[`lts-jre-alpine-3.24`, `25-jre-alpine-3.24`, `25.0.5.1-jre-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_24/jre/Dockerfile)
+-	[`lts-jre-alpine-3.25`, `25-jre-alpine-3.25`, `25.0.5.1-jre-alpine-3.25`](https://github.com/SAP/SapMachine-infrastructure/blob/7707a8e25fb30ccfdca04a1dd7a0cef663e5f946/dockerfiles/25/alpine/3_25/jre/Dockerfile)
 
--	[`lts-alpine-3.24`, `lts-jdk-alpine-3.24`, `25-alpine-3.24`, `25-jdk-alpine-3.24`, `25.0.5.1-alpine-3.24`, `25.0.5.1-jdk-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_24/jdk/Dockerfile)
+-	[`lts-alpine-3.25`, `lts-jdk-alpine-3.25`, `25-alpine-3.25`, `25-jdk-alpine-3.25`, `25.0.5.1-alpine-3.25`, `25.0.5.1-jdk-alpine-3.25`](https://github.com/SAP/SapMachine-infrastructure/blob/7707a8e25fb30ccfdca04a1dd7a0cef663e5f946/dockerfiles/25/alpine/3_25/jdk/Dockerfile)
 
--	[`lts-jre-alpine`, `25-jre-alpine`, `25.0.5.1-jre-alpine`, `lts-jre-alpine-3.23`, `25-jre-alpine-3.23`, `25.0.5.1-jre-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_23/jre/Dockerfile)
+-	[`lts-jre-alpine`, `25-jre-alpine`, `25.0.5.1-jre-alpine`, `lts-jre-alpine-3.24`, `25-jre-alpine-3.24`, `25.0.5.1-jre-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_24/jre/Dockerfile)
 
--	[`lts-alpine`, `25-alpine`, `25.0.5.1-alpine`, `lts-jdk-alpine`, `25-jdk-alpine`, `25.0.5.1-jdk-alpine`, `lts-alpine-3.23`, `lts-jdk-alpine-3.23`, `25-alpine-3.23`, `25-jdk-alpine-3.23`, `25.0.5.1-alpine-3.23`, `25.0.5.1-jdk-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_23/jdk/Dockerfile)
+-	[`lts-alpine`, `25-alpine`, `25.0.5.1-alpine`, `lts-jdk-alpine`, `25-jdk-alpine`, `25.0.5.1-jdk-alpine`, `lts-alpine-3.24`, `lts-jdk-alpine-3.24`, `25-alpine-3.24`, `25-jdk-alpine-3.24`, `25.0.5.1-alpine-3.24`, `25.0.5.1-jdk-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_24/jdk/Dockerfile)
+
+-	[`lts-jre-alpine-3.23`, `25-jre-alpine-3.23`, `25.0.5.1-jre-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_23/jre/Dockerfile)
+
+-	[`lts-alpine-3.23`, `lts-jdk-alpine-3.23`, `25-alpine-3.23`, `25-jdk-alpine-3.23`, `25.0.5.1-alpine-3.23`, `25.0.5.1-jdk-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_23/jdk/Dockerfile)
 
 -	[`lts-jre-alpine-3.22`, `25-jre-alpine-3.22`, `25.0.5.1-jre-alpine-3.22`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_22/jre/Dockerfile)
 
 -	[`lts-alpine-3.22`, `lts-jdk-alpine-3.22`, `25-alpine-3.22`, `25-jdk-alpine-3.22`, `25.0.5.1-alpine-3.22`, `25.0.5.1-jdk-alpine-3.22`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_22/jdk/Dockerfile)
 
--	[`lts-jre-alpine-3.21`, `25-jre-alpine-3.21`, `25.0.5.1-jre-alpine-3.21`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_21/jre/Dockerfile)
+-	[`21-jre-headless-ubuntu-resolute`, `21-jre-headless-ubuntu-26.04`, `21.0.13.1-jre-headless-ubuntu-resolute`, `21.0.13.1-jre-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/89c9270eba3d60c9090b21ff740704d0f273258c/dockerfiles/21/ubuntu/26_04/jre-headless/Dockerfile)
 
--	[`lts-alpine-3.21`, `lts-jdk-alpine-3.21`, `25-alpine-3.21`, `25-jdk-alpine-3.21`, `25.0.5.1-alpine-3.21`, `25.0.5.1-jdk-alpine-3.21`](https://github.com/SAP/SapMachine-infrastructure/blob/8ac135207b87fd6ce5a522daedbd57b9d7c77872/dockerfiles/25/alpine/3_21/jdk/Dockerfile)
+-	[`21-jre-ubuntu-resolute`, `21-jre-ubuntu-26.04`, `21.0.13.1-jre-ubuntu-resolute`, `21.0.13.1-jre-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/89c9270eba3d60c9090b21ff740704d0f273258c/dockerfiles/21/ubuntu/26_04/jre/Dockerfile)
+
+-	[`21-jdk-headless-ubuntu-resolute`, `21-jdk-headless-ubuntu-26.04`, `21.0.13.1-jdk-headless-ubuntu-resolute`, `21.0.13.1-jdk-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/89c9270eba3d60c9090b21ff740704d0f273258c/dockerfiles/21/ubuntu/26_04/jdk-headless/Dockerfile)
+
+-	[`21-ubuntu-resolute`, `21-ubuntu-26.04`, `21-jdk-ubuntu-resolute`, `21-jdk-ubuntu-26.04`, `21.0.13.1-ubuntu-resolute`, `21.0.13.1-ubuntu-26.04`, `21.0.13.1-jdk-ubuntu-resolute`, `21.0.13.1-jdk-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/89c9270eba3d60c9090b21ff740704d0f273258c/dockerfiles/21/ubuntu/26_04/jdk/Dockerfile)
 
 -	[`21-jre-headless`, `21-jre-headless-ubuntu`, `21.0.13.1-jre-headless`, `21.0.13.1-jre-headless-ubuntu`, `21-jre-headless-ubuntu-noble`, `21-jre-headless-ubuntu-24.04`, `21.0.13.1-jre-headless-ubuntu-noble`, `21.0.13.1-jre-headless-ubuntu-24.04`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/ubuntu/24_04/jre-headless/Dockerfile)
 
@@ -104,21 +128,29 @@ WARNING:
 
 -	[`21-ubuntu-jammy`, `21-ubuntu-22.04`, `21-jdk-ubuntu-jammy`, `21-jdk-ubuntu-22.04`, `21.0.13.1-ubuntu-jammy`, `21.0.13.1-ubuntu-22.04`, `21.0.13.1-jdk-ubuntu-jammy`, `21.0.13.1-jdk-ubuntu-22.04`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/ubuntu/22_04/jdk/Dockerfile)
 
--	[`21-jre-alpine-3.24`, `21.0.13.1-jre-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_24/jre/Dockerfile)
+-	[`21-jre-alpine-3.25`, `21.0.13.1-jre-alpine-3.25`](https://github.com/SAP/SapMachine-infrastructure/blob/42066ce9eac3891cc2c8fc2715ca52714339027f/dockerfiles/21/alpine/3_25/jre/Dockerfile)
 
--	[`21-alpine-3.24`, `21-jdk-alpine-3.24`, `21.0.13.1-alpine-3.24`, `21.0.13.1-jdk-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_24/jdk/Dockerfile)
+-	[`21-alpine-3.25`, `21-jdk-alpine-3.25`, `21.0.13.1-alpine-3.25`, `21.0.13.1-jdk-alpine-3.25`](https://github.com/SAP/SapMachine-infrastructure/blob/42066ce9eac3891cc2c8fc2715ca52714339027f/dockerfiles/21/alpine/3_25/jdk/Dockerfile)
 
--	[`21-jre-alpine`, `21.0.13.1-jre-alpine`, `21-jre-alpine-3.23`, `21.0.13.1-jre-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_23/jre/Dockerfile)
+-	[`21-jre-alpine`, `21.0.13.1-jre-alpine`, `21-jre-alpine-3.24`, `21.0.13.1-jre-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_24/jre/Dockerfile)
 
--	[`21-alpine`, `21.0.13.1-alpine`, `21-jdk-alpine`, `21.0.13.1-jdk-alpine`, `21-alpine-3.23`, `21-jdk-alpine-3.23`, `21.0.13.1-alpine-3.23`, `21.0.13.1-jdk-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_23/jdk/Dockerfile)
+-	[`21-alpine`, `21.0.13.1-alpine`, `21-jdk-alpine`, `21.0.13.1-jdk-alpine`, `21-alpine-3.24`, `21-jdk-alpine-3.24`, `21.0.13.1-alpine-3.24`, `21.0.13.1-jdk-alpine-3.24`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_24/jdk/Dockerfile)
+
+-	[`21-jre-alpine-3.23`, `21.0.13.1-jre-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_23/jre/Dockerfile)
+
+-	[`21-alpine-3.23`, `21-jdk-alpine-3.23`, `21.0.13.1-alpine-3.23`, `21.0.13.1-jdk-alpine-3.23`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_23/jdk/Dockerfile)
 
 -	[`21-jre-alpine-3.22`, `21.0.13.1-jre-alpine-3.22`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_22/jre/Dockerfile)
 
 -	[`21-alpine-3.22`, `21-jdk-alpine-3.22`, `21.0.13.1-alpine-3.22`, `21.0.13.1-jdk-alpine-3.22`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_22/jdk/Dockerfile)
 
--	[`21-jre-alpine-3.21`, `21.0.13.1-jre-alpine-3.21`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_21/jre/Dockerfile)
+-	[`17-jre-headless-ubuntu-resolute`, `17-jre-headless-ubuntu-26.04`, `17.0.21.1-jre-headless-ubuntu-resolute`, `17.0.21.1-jre-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/2b9cbf2b7cbe8ade83467dd55cdbc021209abb19/dockerfiles/17/ubuntu/26_04/jre-headless/Dockerfile)
 
--	[`21-alpine-3.21`, `21-jdk-alpine-3.21`, `21.0.13.1-alpine-3.21`, `21.0.13.1-jdk-alpine-3.21`](https://github.com/SAP/SapMachine-infrastructure/blob/8a42c854ac725d94b98c5b9042d331a3038a132f/dockerfiles/21/alpine/3_21/jdk/Dockerfile)
+-	[`17-jre-ubuntu-resolute`, `17-jre-ubuntu-26.04`, `17.0.21.1-jre-ubuntu-resolute`, `17.0.21.1-jre-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/2b9cbf2b7cbe8ade83467dd55cdbc021209abb19/dockerfiles/17/ubuntu/26_04/jre/Dockerfile)
+
+-	[`17-jdk-headless-ubuntu-resolute`, `17-jdk-headless-ubuntu-26.04`, `17.0.21.1-jdk-headless-ubuntu-resolute`, `17.0.21.1-jdk-headless-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/2b9cbf2b7cbe8ade83467dd55cdbc021209abb19/dockerfiles/17/ubuntu/26_04/jdk-headless/Dockerfile)
+
+-	[`17-ubuntu-resolute`, `17-ubuntu-26.04`, `17-jdk-ubuntu-resolute`, `17-jdk-ubuntu-26.04`, `17.0.21.1-ubuntu-resolute`, `17.0.21.1-ubuntu-26.04`, `17.0.21.1-jdk-ubuntu-resolute`, `17.0.21.1-jdk-ubuntu-26.04`](https://github.com/SAP/SapMachine-infrastructure/blob/2b9cbf2b7cbe8ade83467dd55cdbc021209abb19/dockerfiles/17/ubuntu/26_04/jdk/Dockerfile)
 
 -	[`17-jre-headless`, `17-jre-headless-ubuntu`, `17.0.21.1-jre-headless`, `17.0.21.1-jre-headless-ubuntu`, `17-jre-headless-ubuntu-noble`, `17-jre-headless-ubuntu-24.04`, `17.0.21.1-jre-headless-ubuntu-noble`, `17.0.21.1-jre-headless-ubuntu-24.04`](https://github.com/SAP/SapMachine-infrastructure/blob/32bb7bbbe32dbb8d3d97588e523ba7962b957698/dockerfiles/17/ubuntu/24_04/jre-headless/Dockerfile)
 
@@ -200,7 +232,7 @@ The `sapmachine` images come in many flavors, each designed for a specific use c
 
 This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
 
-Some of these tags may have names like jammy or noble in them. These are the suite code names for releases of [Ubuntu](https://wiki.ubuntu.com/Releases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Ubuntu.
+Some of these tags may have names like jammy, noble, or resolute in them. These are the suite code names for releases of [Ubuntu](https://wiki.ubuntu.com/Releases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Ubuntu.
 
 ## `sapmachine:<version>-alpine`
 

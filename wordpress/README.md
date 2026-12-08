@@ -24,35 +24,35 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`7.1.5-php8.2-apache`, `7.1-php8.2-apache`, `7-php8.2-apache`, `php8.2-apache`, `7.1.5-php8.2`, `7.1-php8.2`, `7-php8.2`, `php8.2`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.2/apache/Dockerfile)
+-	[`7.2.0-php8.2-apache`, `7.2-php8.2-apache`, `7-php8.2-apache`, `php8.2-apache`, `7.2.0-php8.2`, `7.2-php8.2`, `7-php8.2`, `php8.2`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.2/apache/Dockerfile)
 
--	[`7.1.5-php8.2-fpm`, `7.1-php8.2-fpm`, `7-php8.2-fpm`, `php8.2-fpm`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.2/fpm/Dockerfile)
+-	[`7.2.0-php8.2-fpm`, `7.2-php8.2-fpm`, `7-php8.2-fpm`, `php8.2-fpm`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.2/fpm/Dockerfile)
 
--	[`7.1.5-php8.2-fpm-alpine`, `7.1-php8.2-fpm-alpine`, `7-php8.2-fpm-alpine`, `php8.2-fpm-alpine`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.2/fpm-alpine/Dockerfile)
+-	[`7.2.0-php8.2-fpm-alpine`, `7.2-php8.2-fpm-alpine`, `7-php8.2-fpm-alpine`, `php8.2-fpm-alpine`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.2/fpm-alpine/Dockerfile)
 
--	[`7.1.5-apache`, `7.1-apache`, `7-apache`, `apache`, `7.1.5`, `7.1`, `7`, `latest`, `7.1.5-php8.3-apache`, `7.1-php8.3-apache`, `7-php8.3-apache`, `php8.3-apache`, `7.1.5-php8.3`, `7.1-php8.3`, `7-php8.3`, `php8.3`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.3/apache/Dockerfile)
+-	[`7.2.0-apache`, `7.2-apache`, `7-apache`, `apache`, `7.2.0`, `7.2`, `7`, `latest`, `7.2.0-php8.3-apache`, `7.2-php8.3-apache`, `7-php8.3-apache`, `php8.3-apache`, `7.2.0-php8.3`, `7.2-php8.3`, `7-php8.3`, `php8.3`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.3/apache/Dockerfile)
 
--	[`7.1.5-fpm`, `7.1-fpm`, `7-fpm`, `fpm`, `7.1.5-php8.3-fpm`, `7.1-php8.3-fpm`, `7-php8.3-fpm`, `php8.3-fpm`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.3/fpm/Dockerfile)
+-	[`7.2.0-fpm`, `7.2-fpm`, `7-fpm`, `fpm`, `7.2.0-php8.3-fpm`, `7.2-php8.3-fpm`, `7-php8.3-fpm`, `php8.3-fpm`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.3/fpm/Dockerfile)
 
--	[`7.1.5-fpm-alpine`, `7.1-fpm-alpine`, `7-fpm-alpine`, `fpm-alpine`, `7.1.5-php8.3-fpm-alpine`, `7.1-php8.3-fpm-alpine`, `7-php8.3-fpm-alpine`, `php8.3-fpm-alpine`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.3/fpm-alpine/Dockerfile)
+-	[`7.2.0-fpm-alpine`, `7.2-fpm-alpine`, `7-fpm-alpine`, `fpm-alpine`, `7.2.0-php8.3-fpm-alpine`, `7.2-php8.3-fpm-alpine`, `7-php8.3-fpm-alpine`, `php8.3-fpm-alpine`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.3/fpm-alpine/Dockerfile)
 
--	[`7.1.5-php8.4-apache`, `7.1-php8.4-apache`, `7-php8.4-apache`, `php8.4-apache`, `7.1.5-php8.4`, `7.1-php8.4`, `7-php8.4`, `php8.4`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.4/apache/Dockerfile)
+-	[`7.2.0-php8.4-apache`, `7.2-php8.4-apache`, `7-php8.4-apache`, `php8.4-apache`, `7.2.0-php8.4`, `7.2-php8.4`, `7-php8.4`, `php8.4`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.4/apache/Dockerfile)
 
--	[`7.1.5-php8.4-fpm`, `7.1-php8.4-fpm`, `7-php8.4-fpm`, `php8.4-fpm`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.4/fpm/Dockerfile)
+-	[`7.2.0-php8.4-fpm`, `7.2-php8.4-fpm`, `7-php8.4-fpm`, `php8.4-fpm`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.4/fpm/Dockerfile)
 
--	[`7.1.5-php8.4-fpm-alpine`, `7.1-php8.4-fpm-alpine`, `7-php8.4-fpm-alpine`, `php8.4-fpm-alpine`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.4/fpm-alpine/Dockerfile)
+-	[`7.2.0-php8.4-fpm-alpine`, `7.2-php8.4-fpm-alpine`, `7-php8.4-fpm-alpine`, `php8.4-fpm-alpine`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.4/fpm-alpine/Dockerfile)
 
--	[`7.1.5-php8.5-apache`, `7.1-php8.5-apache`, `7-php8.5-apache`, `php8.5-apache`, `7.1.5-php8.5`, `7.1-php8.5`, `7-php8.5`, `php8.5`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.5/apache/Dockerfile)
+-	[`7.2.0-php8.5-apache`, `7.2-php8.5-apache`, `7-php8.5-apache`, `php8.5-apache`, `7.2.0-php8.5`, `7.2-php8.5`, `7-php8.5`, `php8.5`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.5/apache/Dockerfile)
 
--	[`7.1.5-php8.5-fpm`, `7.1-php8.5-fpm`, `7-php8.5-fpm`, `php8.5-fpm`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.5/fpm/Dockerfile)
+-	[`7.2.0-php8.5-fpm`, `7.2-php8.5-fpm`, `7-php8.5-fpm`, `php8.5-fpm`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.5/fpm/Dockerfile)
 
--	[`7.1.5-php8.5-fpm-alpine`, `7.1-php8.5-fpm-alpine`, `7-php8.5-fpm-alpine`, `php8.5-fpm-alpine`](https://github.com/docker-library/wordpress/blob/d38e80ec84af46800d5032344db39351c0bdd5fe/latest/php8.5/fpm-alpine/Dockerfile)
+-	[`7.2.0-php8.5-fpm-alpine`, `7.2-php8.5-fpm-alpine`, `7-php8.5-fpm-alpine`, `php8.5-fpm-alpine`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.5/fpm-alpine/Dockerfile)
 
--	[`7.1.5-php8.6-apache`, `7.1-php8.6-apache`, `7-php8.6-apache`, `php8.6-apache`, `7.1.5-php8.6`, `7.1-php8.6`, `7-php8.6`, `php8.6`](https://github.com/docker-library/wordpress/blob/26504289905d6d8d106d0f1eaf7b8f2fdc08f539/latest/php8.6/apache/Dockerfile)
+-	[`7.2.0-php8.6-apache`, `7.2-php8.6-apache`, `7-php8.6-apache`, `php8.6-apache`, `7.2.0-php8.6`, `7.2-php8.6`, `7-php8.6`, `php8.6`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.6/apache/Dockerfile)
 
--	[`7.1.5-php8.6-fpm`, `7.1-php8.6-fpm`, `7-php8.6-fpm`, `php8.6-fpm`](https://github.com/docker-library/wordpress/blob/26504289905d6d8d106d0f1eaf7b8f2fdc08f539/latest/php8.6/fpm/Dockerfile)
+-	[`7.2.0-php8.6-fpm`, `7.2-php8.6-fpm`, `7-php8.6-fpm`, `php8.6-fpm`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.6/fpm/Dockerfile)
 
--	[`7.1.5-php8.6-fpm-alpine`, `7.1-php8.6-fpm-alpine`, `7-php8.6-fpm-alpine`, `php8.6-fpm-alpine`](https://github.com/docker-library/wordpress/blob/26504289905d6d8d106d0f1eaf7b8f2fdc08f539/latest/php8.6/fpm-alpine/Dockerfile)
+-	[`7.2.0-php8.6-fpm-alpine`, `7.2-php8.6-fpm-alpine`, `7-php8.6-fpm-alpine`, `php8.6-fpm-alpine`](https://github.com/docker-library/wordpress/blob/fc1a546d6def72c1f3cd43cbc63d7320678243ca/latest/php8.6/fpm-alpine/Dockerfile)
 
 -	[`cli-3.0.1-php8.2`, `cli-3.0-php8.2`, `cli-3-php8.2`, `cli-php8.2`](https://github.com/docker-library/wordpress/blob/c905baf8a4afbdadfec9044173e6660d5ec43cda/cli/php8.2/alpine/Dockerfile)
 
@@ -63,36 +63,6 @@ WARNING:
 -	[`cli-3.0.1-php8.5`, `cli-3.0-php8.5`, `cli-3-php8.5`, `cli-php8.5`](https://github.com/docker-library/wordpress/blob/c905baf8a4afbdadfec9044173e6660d5ec43cda/cli/php8.5/alpine/Dockerfile)
 
 -	[`cli-3.0.1-php8.6`, `cli-3.0-php8.6`, `cli-3-php8.6`, `cli-php8.6`](https://github.com/docker-library/wordpress/blob/c905baf8a4afbdadfec9044173e6660d5ec43cda/cli/php8.6/alpine/Dockerfile)
-
--	[`beta-7.2-RC5-php8.2-apache`, `beta-7.2-php8.2-apache`, `beta-7-php8.2-apache`, `beta-php8.2-apache`, `beta-7.2-RC5-php8.2`, `beta-7.2-php8.2`, `beta-7-php8.2`, `beta-php8.2`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.2/apache/Dockerfile)
-
--	[`beta-7.2-RC5-php8.2-fpm`, `beta-7.2-php8.2-fpm`, `beta-7-php8.2-fpm`, `beta-php8.2-fpm`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.2/fpm/Dockerfile)
-
--	[`beta-7.2-RC5-php8.2-fpm-alpine`, `beta-7.2-php8.2-fpm-alpine`, `beta-7-php8.2-fpm-alpine`, `beta-php8.2-fpm-alpine`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.2/fpm-alpine/Dockerfile)
-
--	[`beta-7.2-RC5-apache`, `beta-7.2-apache`, `beta-7-apache`, `beta-apache`, `beta-7.2-RC5`, `beta-7.2`, `beta-7`, `beta`, `beta-7.2-RC5-php8.3-apache`, `beta-7.2-php8.3-apache`, `beta-7-php8.3-apache`, `beta-php8.3-apache`, `beta-7.2-RC5-php8.3`, `beta-7.2-php8.3`, `beta-7-php8.3`, `beta-php8.3`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.3/apache/Dockerfile)
-
--	[`beta-7.2-RC5-fpm`, `beta-7.2-fpm`, `beta-7-fpm`, `beta-fpm`, `beta-7.2-RC5-php8.3-fpm`, `beta-7.2-php8.3-fpm`, `beta-7-php8.3-fpm`, `beta-php8.3-fpm`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.3/fpm/Dockerfile)
-
--	[`beta-7.2-RC5-fpm-alpine`, `beta-7.2-fpm-alpine`, `beta-7-fpm-alpine`, `beta-fpm-alpine`, `beta-7.2-RC5-php8.3-fpm-alpine`, `beta-7.2-php8.3-fpm-alpine`, `beta-7-php8.3-fpm-alpine`, `beta-php8.3-fpm-alpine`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.3/fpm-alpine/Dockerfile)
-
--	[`beta-7.2-RC5-php8.4-apache`, `beta-7.2-php8.4-apache`, `beta-7-php8.4-apache`, `beta-php8.4-apache`, `beta-7.2-RC5-php8.4`, `beta-7.2-php8.4`, `beta-7-php8.4`, `beta-php8.4`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.4/apache/Dockerfile)
-
--	[`beta-7.2-RC5-php8.4-fpm`, `beta-7.2-php8.4-fpm`, `beta-7-php8.4-fpm`, `beta-php8.4-fpm`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.4/fpm/Dockerfile)
-
--	[`beta-7.2-RC5-php8.4-fpm-alpine`, `beta-7.2-php8.4-fpm-alpine`, `beta-7-php8.4-fpm-alpine`, `beta-php8.4-fpm-alpine`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.4/fpm-alpine/Dockerfile)
-
--	[`beta-7.2-RC5-php8.5-apache`, `beta-7.2-php8.5-apache`, `beta-7-php8.5-apache`, `beta-php8.5-apache`, `beta-7.2-RC5-php8.5`, `beta-7.2-php8.5`, `beta-7-php8.5`, `beta-php8.5`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.5/apache/Dockerfile)
-
--	[`beta-7.2-RC5-php8.5-fpm`, `beta-7.2-php8.5-fpm`, `beta-7-php8.5-fpm`, `beta-php8.5-fpm`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.5/fpm/Dockerfile)
-
--	[`beta-7.2-RC5-php8.5-fpm-alpine`, `beta-7.2-php8.5-fpm-alpine`, `beta-7-php8.5-fpm-alpine`, `beta-php8.5-fpm-alpine`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.5/fpm-alpine/Dockerfile)
-
--	[`beta-7.2-RC5-php8.6-apache`, `beta-7.2-php8.6-apache`, `beta-7-php8.6-apache`, `beta-php8.6-apache`, `beta-7.2-RC5-php8.6`, `beta-7.2-php8.6`, `beta-7-php8.6`, `beta-php8.6`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.6/apache/Dockerfile)
-
--	[`beta-7.2-RC5-php8.6-fpm`, `beta-7.2-php8.6-fpm`, `beta-7-php8.6-fpm`, `beta-php8.6-fpm`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.6/fpm/Dockerfile)
-
--	[`beta-7.2-RC5-php8.6-fpm-alpine`, `beta-7.2-php8.6-fpm-alpine`, `beta-7-php8.6-fpm-alpine`, `beta-php8.6-fpm-alpine`](https://github.com/docker-library/wordpress/blob/12b7bdce15c598bd9656e324d76c7ff1bd279bae/beta/php8.6/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
