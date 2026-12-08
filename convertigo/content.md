@@ -353,6 +353,12 @@ Log file still exists until you add the `LOG_FILE=false` environment variable :
 $ docker run -d --name C8O -e LOG_STDOUT=true -e LOG_FILE=false -p 28080:28080 %%IMAGE%%
 ```
 
+Add `LOG_STDOUT_FORMAT=json` to write one JSON object per line on the standard output, with the time, the level, the logger, the thread, the message, the stack trace and the contextual parameters (project, sequence, transaction, user, client IP...) as separate fields, or `LOG_STDOUT_FORMAT=json-ecs` for the same lines with the field names of the Elastic Common Schema (`@timestamp`, `log.level`, `error.stack_trace`, `user.name`, `convertigo.project`...). The **engine.log** file keeps its text format:
+
+```console
+$ docker run -d --name C8O -e LOG_STDOUT=true -e LOG_STDOUT_FORMAT=json -p 28080:28080 %%IMAGE%%
+```
+
 To ship these logs to a log platform (Elasticsearch / Kibana, Graylog, IBM Cloud Logs...), let the collector of your infrastructure read the container's standard output: the log format, the multi-line rule and a Fluent Bit example are described in the [Centralize the logs](https://doc.convertigo.com/documentation/latest/operating-guide/production-deployment-recommendations/#centralize-the-logs) section of the Operating Guide.
 
 ## `JXMX` Environment variable
