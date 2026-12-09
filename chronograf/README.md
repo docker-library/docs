@@ -24,13 +24,13 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.10`, `1.10.9`](https://github.com/influxdata/influxdata-docker/blob/f782d9a9dfbb799a6fb3e0b3f013bee405f20522/chronograf/1.10/Dockerfile)
+-	[`1.10`, `1.10.9`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.10/Dockerfile)
 
--	[`1.10-alpine`, `1.10.9-alpine`](https://github.com/influxdata/influxdata-docker/blob/f782d9a9dfbb799a6fb3e0b3f013bee405f20522/chronograf/1.10/alpine/Dockerfile)
+-	[`1.10-alpine`, `1.10.9-alpine`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.10/alpine/Dockerfile)
 
--	[`1.11`, `1.11.8`, `latest`](https://github.com/influxdata/influxdata-docker/blob/f782d9a9dfbb799a6fb3e0b3f013bee405f20522/chronograf/1.11/Dockerfile)
+-	[`1.11`, `1.11.9`, `latest`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.11/Dockerfile)
 
--	[`1.11-alpine`, `1.11.8-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/f782d9a9dfbb799a6fb3e0b3f013bee405f20522/chronograf/1.11/alpine/Dockerfile)
+-	[`1.11-alpine`, `1.11.9-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.11/alpine/Dockerfile)
 
 # Quick reference (cont.)
 

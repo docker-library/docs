@@ -30,11 +30,11 @@ WARNING:
 
 -	[`2.3.1-scala_2.12-java11`, `2.3-scala_2.12-java11`, `scala_2.12-java11`, `2.3.1-java11`, `2.3-java11`, `java11`](https://github.com/apache/flink-docker/blob/f7b2ef9408d07cdaaaf29e4a35f44e25e13de9f9/2.3/scala_2.12-java11-ubuntu/Dockerfile)
 
--	[`2.2.1-scala_2.12-java21`, `2.2-scala_2.12-java21`, `2.2.1-java21`, `2.2-java21`](https://github.com/apache/flink-docker/blob/983be3455636eb12cd1d3dee1efc8e32c4b875db/2.2/scala_2.12-java21-ubuntu/Dockerfile)
+-	[`2.2.2-scala_2.12-java21`, `2.2-scala_2.12-java21`, `2.2.2-java21`, `2.2-java21`](https://github.com/apache/flink-docker/blob/99ff00a612ecbcb58f77682d745b24d7a443cec7/2.2/scala_2.12-java21-ubuntu/Dockerfile)
 
--	[`2.2.1-scala_2.12-java17`, `2.2-scala_2.12-java17`, `2.2.1-scala_2.12`, `2.2-scala_2.12`, `2.2.1-java17`, `2.2-java17`, `2.2.1`, `2.2`](https://github.com/apache/flink-docker/blob/983be3455636eb12cd1d3dee1efc8e32c4b875db/2.2/scala_2.12-java17-ubuntu/Dockerfile)
+-	[`2.2.2-scala_2.12-java17`, `2.2-scala_2.12-java17`, `2.2.2-scala_2.12`, `2.2-scala_2.12`, `2.2.2-java17`, `2.2-java17`, `2.2.2`, `2.2`](https://github.com/apache/flink-docker/blob/99ff00a612ecbcb58f77682d745b24d7a443cec7/2.2/scala_2.12-java17-ubuntu/Dockerfile)
 
--	[`2.2.1-scala_2.12-java11`, `2.2-scala_2.12-java11`, `2.2.1-java11`, `2.2-java11`](https://github.com/apache/flink-docker/blob/983be3455636eb12cd1d3dee1efc8e32c4b875db/2.2/scala_2.12-java11-ubuntu/Dockerfile)
+-	[`2.2.2-scala_2.12-java11`, `2.2-scala_2.12-java11`, `2.2.2-java11`, `2.2-java11`](https://github.com/apache/flink-docker/blob/99ff00a612ecbcb58f77682d745b24d7a443cec7/2.2/scala_2.12-java11-ubuntu/Dockerfile)
 
 -	[`2.1.3-scala_2.12-java21`, `2.1-scala_2.12-java21`, `2.1.3-java21`, `2.1-java21`](https://github.com/apache/flink-docker/blob/dbd988b2995eed725b148961b237a9a2642e6cc9/2.1/scala_2.12-java21-ubuntu/Dockerfile)
 
