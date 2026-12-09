@@ -36,41 +36,41 @@ WARNING:
 
 -	[`27.0.0-alpha.0.2.0-trixie-slim`](https://github.com/nodejs/docker-node/blob/3250455e58a5941a0aa9ce54153564570625d5cd/27/trixie-slim/Dockerfile)
 
--	[`26-alpine3.24`, `26.14-alpine3.24`, `26.14.0-alpine3.24`, `alpine3.24`, `current-alpine3.24`, `lithium-alpine3.24`, `lts-alpine3.24`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/alpine3.24/Dockerfile)
+-	[`26-alpine3.24`, `26.15-alpine3.24`, `26.15.0-alpine3.24`, `alpine3.24`, `current-alpine3.24`, `lithium-alpine3.24`, `lts-alpine3.24`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/26/alpine3.24/Dockerfile)
 
--	[`26-alpine`, `26-alpine3.25`, `26.14-alpine`, `26.14-alpine3.25`, `26.14.0-alpine`, `26.14.0-alpine3.25`, `alpine`, `alpine3.25`, `current-alpine`, `current-alpine3.25`, `lithium-alpine`, `lithium-alpine3.25`, `lts-alpine`, `lts-alpine3.25`](https://github.com/nodejs/docker-node/blob/805b69a35b265509ab9ce22d404282825c0d1a50/26/alpine3.25/Dockerfile)
+-	[`26-alpine`, `26-alpine3.25`, `26.15-alpine`, `26.15-alpine3.25`, `26.15.0-alpine`, `26.15.0-alpine3.25`, `alpine`, `alpine3.25`, `current-alpine`, `current-alpine3.25`, `lithium-alpine`, `lithium-alpine3.25`, `lts-alpine`, `lts-alpine3.25`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/26/alpine3.25/Dockerfile)
 
--	[`26-bookworm`, `26.14-bookworm`, `26.14.0-bookworm`, `bookworm`, `current-bookworm`, `lithium-bookworm`, `lts-bookworm`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/bookworm/Dockerfile)
+-	[`26-bookworm`, `26.15-bookworm`, `26.15.0-bookworm`, `bookworm`, `current-bookworm`, `lithium-bookworm`, `lts-bookworm`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/26/bookworm/Dockerfile)
 
--	[`26-bookworm-slim`, `26.14-bookworm-slim`, `26.14.0-bookworm-slim`, `bookworm-slim`, `current-bookworm-slim`, `lithium-bookworm-slim`, `lts-bookworm-slim`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/bookworm-slim/Dockerfile)
+-	[`26-bookworm-slim`, `26.15-bookworm-slim`, `26.15.0-bookworm-slim`, `bookworm-slim`, `current-bookworm-slim`, `lithium-bookworm-slim`, `lts-bookworm-slim`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/26/bookworm-slim/Dockerfile)
 
--	[`26`, `26-trixie`, `26.14`, `26.14-trixie`, `26.14.0`, `26.14.0-trixie`, `current`, `current-trixie`, `latest`, `lithium`, `lithium-trixie`, `lts`, `lts-lithium`, `lts-trixie`, `trixie`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/trixie/Dockerfile)
+-	[`26`, `26-trixie`, `26.15`, `26.15-trixie`, `26.15.0`, `26.15.0-trixie`, `current`, `current-trixie`, `latest`, `lithium`, `lithium-trixie`, `lts`, `lts-lithium`, `lts-trixie`, `trixie`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/26/trixie/Dockerfile)
 
--	[`26-slim`, `26-trixie-slim`, `26.14-slim`, `26.14-trixie-slim`, `26.14.0-slim`, `26.14.0-trixie-slim`, `current-slim`, `current-trixie-slim`, `lithium-slim`, `lithium-trixie-slim`, `lts-slim`, `lts-trixie-slim`, `slim`, `trixie-slim`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/26/trixie-slim/Dockerfile)
+-	[`26-slim`, `26-trixie-slim`, `26.15-slim`, `26.15-trixie-slim`, `26.15.0-slim`, `26.15.0-trixie-slim`, `current-slim`, `current-trixie-slim`, `lithium-slim`, `lithium-trixie-slim`, `lts-slim`, `lts-trixie-slim`, `slim`, `trixie-slim`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/26/trixie-slim/Dockerfile)
 
--	[`24-alpine3.24`, `24.23-alpine3.24`, `24.23.0-alpine3.24`, `krypton-alpine3.24`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/alpine3.24/Dockerfile)
+-	[`24-alpine3.24`, `24.24-alpine3.24`, `24.24.0-alpine3.24`, `krypton-alpine3.24`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/24/alpine3.24/Dockerfile)
 
--	[`24-alpine`, `24-alpine3.25`, `24.23-alpine`, `24.23-alpine3.25`, `24.23.0-alpine`, `24.23.0-alpine3.25`, `krypton-alpine`, `krypton-alpine3.25`](https://github.com/nodejs/docker-node/blob/805b69a35b265509ab9ce22d404282825c0d1a50/24/alpine3.25/Dockerfile)
+-	[`24-alpine`, `24-alpine3.25`, `24.24-alpine`, `24.24-alpine3.25`, `24.24.0-alpine`, `24.24.0-alpine3.25`, `krypton-alpine`, `krypton-alpine3.25`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/24/alpine3.25/Dockerfile)
 
--	[`24`, `24-bookworm`, `24.23`, `24.23-bookworm`, `24.23.0`, `24.23.0-bookworm`, `krypton`, `krypton-bookworm`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/bookworm/Dockerfile)
+-	[`24`, `24-bookworm`, `24.24`, `24.24-bookworm`, `24.24.0`, `24.24.0-bookworm`, `krypton`, `krypton-bookworm`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/24/bookworm/Dockerfile)
 
--	[`24-bookworm-slim`, `24-slim`, `24.23-bookworm-slim`, `24.23-slim`, `24.23.0-bookworm-slim`, `24.23.0-slim`, `krypton-bookworm-slim`, `krypton-slim`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/bookworm-slim/Dockerfile)
+-	[`24-bookworm-slim`, `24-slim`, `24.24-bookworm-slim`, `24.24-slim`, `24.24.0-bookworm-slim`, `24.24.0-slim`, `krypton-bookworm-slim`, `krypton-slim`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/24/bookworm-slim/Dockerfile)
 
--	[`24-trixie`, `24.23-trixie`, `24.23.0-trixie`, `krypton-trixie`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/trixie/Dockerfile)
+-	[`24-trixie`, `24.24-trixie`, `24.24.0-trixie`, `krypton-trixie`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/24/trixie/Dockerfile)
 
--	[`24-trixie-slim`, `24.23-trixie-slim`, `24.23.0-trixie-slim`, `krypton-trixie-slim`](https://github.com/nodejs/docker-node/blob/124c15078a1583bc7507428f416af056abb0ee2b/24/trixie-slim/Dockerfile)
+-	[`24-trixie-slim`, `24.24-trixie-slim`, `24.24.0-trixie-slim`, `krypton-trixie-slim`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/24/trixie-slim/Dockerfile)
 
--	[`22-alpine3.24`, `22.23-alpine3.24`, `22.23.5-alpine3.24`, `jod-alpine3.24`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/alpine3.24/Dockerfile)
+-	[`22-alpine3.24`, `22.24-alpine3.24`, `22.24.0-alpine3.24`, `jod-alpine3.24`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/22/alpine3.24/Dockerfile)
 
--	[`22-alpine`, `22-alpine3.25`, `22.23-alpine`, `22.23-alpine3.25`, `22.23.5-alpine`, `22.23.5-alpine3.25`, `jod-alpine`, `jod-alpine3.25`](https://github.com/nodejs/docker-node/blob/805b69a35b265509ab9ce22d404282825c0d1a50/22/alpine3.25/Dockerfile)
+-	[`22-alpine`, `22-alpine3.25`, `22.24-alpine`, `22.24-alpine3.25`, `22.24.0-alpine`, `22.24.0-alpine3.25`, `jod-alpine`, `jod-alpine3.25`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/22/alpine3.25/Dockerfile)
 
--	[`22`, `22-bookworm`, `22.23`, `22.23-bookworm`, `22.23.5`, `22.23.5-bookworm`, `jod`, `jod-bookworm`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/bookworm/Dockerfile)
+-	[`22`, `22-bookworm`, `22.24`, `22.24-bookworm`, `22.24.0`, `22.24.0-bookworm`, `jod`, `jod-bookworm`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/22/bookworm/Dockerfile)
 
--	[`22-bookworm-slim`, `22-slim`, `22.23-bookworm-slim`, `22.23-slim`, `22.23.5-bookworm-slim`, `22.23.5-slim`, `jod-bookworm-slim`, `jod-slim`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/bookworm-slim/Dockerfile)
+-	[`22-bookworm-slim`, `22-slim`, `22.24-bookworm-slim`, `22.24-slim`, `22.24.0-bookworm-slim`, `22.24.0-slim`, `jod-bookworm-slim`, `jod-slim`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/22/bookworm-slim/Dockerfile)
 
--	[`22-trixie`, `22.23-trixie`, `22.23.5-trixie`, `jod-trixie`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/trixie/Dockerfile)
+-	[`22-trixie`, `22.24-trixie`, `22.24.0-trixie`, `jod-trixie`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/22/trixie/Dockerfile)
 
--	[`22-trixie-slim`, `22.23-trixie-slim`, `22.23.5-trixie-slim`, `jod-trixie-slim`](https://github.com/nodejs/docker-node/blob/1274f3ee37d4d0e59d308ea25b83d9e21e4db862/22/trixie-slim/Dockerfile)
+-	[`22-trixie-slim`, `22.24-trixie-slim`, `22.24.0-trixie-slim`, `jod-trixie-slim`](https://github.com/nodejs/docker-node/blob/b2c4882ec26580c99b471818debd76e04aac40d7/22/trixie-slim/Dockerfile)
 
 # Quick reference (cont.)
 

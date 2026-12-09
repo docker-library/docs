@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.1.3`, `3.1`, `3`, `latest`](https://github.com/distribution/distribution-library-image/blob/2da1865063ace3b82288305c85267233b712f6a0/Dockerfile)
+-	[`3.1.4`, `3.1`, `3`, `latest`](https://github.com/distribution/distribution-library-image/blob/7b2fde2b782fc7378dcdc8ee871af1f9242ec279/Dockerfile)
 
 # Quick reference (cont.)
 
