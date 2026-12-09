@@ -31,6 +31,7 @@ docker run --name some-%%REPO%% -d -p 9000:9000 %%IMAGE%%:fpm
 ### Using an external database
 
 Monica currently support MySQL, MariaDB, PostgreSQL and SQLite databases.
+
 You can use SQLite to test Monica without setting up an external database, but for production use, it is recommended to use MySQL, MariaDB, or PostgreSQL.
 
 You can also link a database container, e. g. `--link my-mysql:db`, and then use `db` as the database host on setup. More info is in the Docker Compose section.
