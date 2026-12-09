@@ -24,45 +24,21 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`4.4.1`, `4.4`, `4`, `latest`](https://github.com/docker-library/rabbitmq/blob/e2b530f28ad78b8a8e9065f580c0f6875921a1cd/4.4/ubuntu/Dockerfile)
+-	[`4.4.1`, `4.4`, `4`, `latest`](https://github.com/docker-library/rabbitmq/blob/e7b5459f70b3489bd10d4451d92d237a7d29b36b/4.4/ubuntu/Dockerfile)
 
 -	[`4.4.1-management`, `4.4-management`, `4-management`, `management`](https://github.com/docker-library/rabbitmq/blob/4ad287295317ea1d9a577396fa28466a1bbf3430/4.4/ubuntu/management/Dockerfile)
 
--	[`4.4.1-alpine`, `4.4-alpine`, `4-alpine`, `alpine`](https://github.com/docker-library/rabbitmq/blob/e2b530f28ad78b8a8e9065f580c0f6875921a1cd/4.4/alpine/Dockerfile)
+-	[`4.4.1-alpine`, `4.4-alpine`, `4-alpine`, `alpine`](https://github.com/docker-library/rabbitmq/blob/e7b5459f70b3489bd10d4451d92d237a7d29b36b/4.4/alpine/Dockerfile)
 
 -	[`4.4.1-management-alpine`, `4.4-management-alpine`, `4-management-alpine`, `management-alpine`](https://github.com/docker-library/rabbitmq/blob/4ad287295317ea1d9a577396fa28466a1bbf3430/4.4/alpine/management/Dockerfile)
 
--	[`4.3.8`, `4.3`](https://github.com/docker-library/rabbitmq/blob/cdee6518a4b474f38f27083c58d16b8802ee60fb/4.3/ubuntu/Dockerfile)
+-	[`4.3.8`, `4.3`](https://github.com/docker-library/rabbitmq/blob/656d6ebe3f89dd190b1b0267b85d3dfa9824e99c/4.3/ubuntu/Dockerfile)
 
 -	[`4.3.8-management`, `4.3-management`](https://github.com/docker-library/rabbitmq/blob/a2d49841fbcf81713cf0e1c279facbce545e2292/4.3/ubuntu/management/Dockerfile)
 
--	[`4.3.8-alpine`, `4.3-alpine`](https://github.com/docker-library/rabbitmq/blob/cdee6518a4b474f38f27083c58d16b8802ee60fb/4.3/alpine/Dockerfile)
+-	[`4.3.8-alpine`, `4.3-alpine`](https://github.com/docker-library/rabbitmq/blob/656d6ebe3f89dd190b1b0267b85d3dfa9824e99c/4.3/alpine/Dockerfile)
 
 -	[`4.3.8-management-alpine`, `4.3-management-alpine`](https://github.com/docker-library/rabbitmq/blob/a2d49841fbcf81713cf0e1c279facbce545e2292/4.3/alpine/management/Dockerfile)
-
--	[`4.2.9`, `4.2`](https://github.com/docker-library/rabbitmq/blob/45cc4d87cdc379a8ccae504ed91a07444c53c999/4.2/ubuntu/Dockerfile)
-
--	[`4.2.9-management`, `4.2-management`](https://github.com/docker-library/rabbitmq/blob/1e39120acefdff683137abc064a21bc17731a84f/4.2/ubuntu/management/Dockerfile)
-
--	[`4.2.9-alpine`, `4.2-alpine`](https://github.com/docker-library/rabbitmq/blob/45cc4d87cdc379a8ccae504ed91a07444c53c999/4.2/alpine/Dockerfile)
-
--	[`4.2.9-management-alpine`, `4.2-management-alpine`](https://github.com/docker-library/rabbitmq/blob/1e39120acefdff683137abc064a21bc17731a84f/4.2/alpine/management/Dockerfile)
-
--	[`4.1.8`, `4.1`](https://github.com/docker-library/rabbitmq/blob/6e8635e25f8f6fd9773315008eada789b336ffa3/4.1/ubuntu/Dockerfile)
-
--	[`4.1.8-management`, `4.1-management`](https://github.com/docker-library/rabbitmq/blob/77700515643c9fc8c93421b828758401f1a7b953/4.1/ubuntu/management/Dockerfile)
-
--	[`4.1.8-alpine`, `4.1-alpine`](https://github.com/docker-library/rabbitmq/blob/6e8635e25f8f6fd9773315008eada789b336ffa3/4.1/alpine/Dockerfile)
-
--	[`4.1.8-management-alpine`, `4.1-management-alpine`](https://github.com/docker-library/rabbitmq/blob/77700515643c9fc8c93421b828758401f1a7b953/4.1/alpine/management/Dockerfile)
-
--	[`4.0.9`, `4.0`](https://github.com/docker-library/rabbitmq/blob/d4742401a5d01fb26f2731a2b30ddd2dbd70cb25/4.0/ubuntu/Dockerfile)
-
--	[`4.0.9-management`, `4.0-management`](https://github.com/docker-library/rabbitmq/blob/453af2d84b44206ae685da6b341aef6bf8fda4ae/4.0/ubuntu/management/Dockerfile)
-
--	[`4.0.9-alpine`, `4.0-alpine`](https://github.com/docker-library/rabbitmq/blob/d4742401a5d01fb26f2731a2b30ddd2dbd70cb25/4.0/alpine/Dockerfile)
-
--	[`4.0.9-management-alpine`, `4.0-management-alpine`](https://github.com/docker-library/rabbitmq/blob/453af2d84b44206ae685da6b341aef6bf8fda4ae/4.0/alpine/management/Dockerfile)
 
 # Quick reference (cont.)
 

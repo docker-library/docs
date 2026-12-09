@@ -24,33 +24,33 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.31.10`, `mainline`, `1`, `1.31`, `latest`, `1.31.10-trixie`, `mainline-trixie`, `1-trixie`, `1.31-trixie`, `trixie`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/mainline/debian/Dockerfile)
+-	[`1.31.11`, `mainline`, `1`, `1.31`, `latest`, `1.31.11-trixie`, `mainline-trixie`, `1-trixie`, `1.31-trixie`, `trixie`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/mainline/debian/Dockerfile)
 
--	[`1.31.10-perl`, `mainline-perl`, `1-perl`, `1.31-perl`, `perl`, `1.31.10-trixie-perl`, `mainline-trixie-perl`, `1-trixie-perl`, `1.31-trixie-perl`, `trixie-perl`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/mainline/debian-perl/Dockerfile)
+-	[`1.31.11-perl`, `mainline-perl`, `1-perl`, `1.31-perl`, `perl`, `1.31.11-trixie-perl`, `mainline-trixie-perl`, `1-trixie-perl`, `1.31-trixie-perl`, `trixie-perl`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/mainline/debian-perl/Dockerfile)
 
--	[`1.31.10-otel`, `mainline-otel`, `1-otel`, `1.31-otel`, `otel`, `1.31.10-trixie-otel`, `mainline-trixie-otel`, `1-trixie-otel`, `1.31-trixie-otel`, `trixie-otel`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/mainline/debian-otel/Dockerfile)
+-	[`1.31.11-otel`, `mainline-otel`, `1-otel`, `1.31-otel`, `otel`, `1.31.11-trixie-otel`, `mainline-trixie-otel`, `1-trixie-otel`, `1.31-trixie-otel`, `trixie-otel`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/mainline/debian-otel/Dockerfile)
 
--	[`1.31.10-alpine`, `mainline-alpine`, `1-alpine`, `1.31-alpine`, `alpine`, `1.31.10-alpine3.24`, `mainline-alpine3.24`, `1-alpine3.24`, `1.31-alpine3.24`, `alpine3.24`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/mainline/alpine/Dockerfile)
+-	[`1.31.11-alpine`, `mainline-alpine`, `1-alpine`, `1.31-alpine`, `alpine`, `1.31.11-alpine3.24`, `mainline-alpine3.24`, `1-alpine3.24`, `1.31-alpine3.24`, `alpine3.24`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/mainline/alpine/Dockerfile)
 
--	[`1.31.10-alpine-perl`, `mainline-alpine-perl`, `1-alpine-perl`, `1.31-alpine-perl`, `alpine-perl`, `1.31.10-alpine3.24-perl`, `mainline-alpine3.24-perl`, `1-alpine3.24-perl`, `1.31-alpine3.24-perl`, `alpine3.24-perl`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/mainline/alpine-perl/Dockerfile)
+-	[`1.31.11-alpine-perl`, `mainline-alpine-perl`, `1-alpine-perl`, `1.31-alpine-perl`, `alpine-perl`, `1.31.11-alpine3.24-perl`, `mainline-alpine3.24-perl`, `1-alpine3.24-perl`, `1.31-alpine3.24-perl`, `alpine3.24-perl`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/mainline/alpine-perl/Dockerfile)
 
--	[`1.31.10-alpine-slim`, `mainline-alpine-slim`, `1-alpine-slim`, `1.31-alpine-slim`, `alpine-slim`, `1.31.10-alpine3.24-slim`, `mainline-alpine3.24-slim`, `1-alpine3.24-slim`, `1.31-alpine3.24-slim`, `alpine3.24-slim`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/mainline/alpine-slim/Dockerfile)
+-	[`1.31.11-alpine-slim`, `mainline-alpine-slim`, `1-alpine-slim`, `1.31-alpine-slim`, `alpine-slim`, `1.31.11-alpine3.24-slim`, `mainline-alpine3.24-slim`, `1-alpine3.24-slim`, `1.31-alpine3.24-slim`, `alpine3.24-slim`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/mainline/alpine-slim/Dockerfile)
 
--	[`1.31.10-alpine-otel`, `mainline-alpine-otel`, `1-alpine-otel`, `1.31-alpine-otel`, `alpine-otel`, `1.31.10-alpine3.24-otel`, `mainline-alpine3.24-otel`, `1-alpine3.24-otel`, `1.31-alpine3.24-otel`, `alpine3.24-otel`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/mainline/alpine-otel/Dockerfile)
+-	[`1.31.11-alpine-otel`, `mainline-alpine-otel`, `1-alpine-otel`, `1.31-alpine-otel`, `alpine-otel`, `1.31.11-alpine3.24-otel`, `mainline-alpine3.24-otel`, `1-alpine3.24-otel`, `1.31-alpine3.24-otel`, `alpine3.24-otel`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/mainline/alpine-otel/Dockerfile)
 
--	[`1.30.8`, `stable`, `1.30`, `1.30.8-trixie`, `stable-trixie`, `1.30-trixie`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/stable/debian/Dockerfile)
+-	[`1.30.9`, `stable`, `1.30`, `1.30.9-trixie`, `stable-trixie`, `1.30-trixie`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/stable/debian/Dockerfile)
 
--	[`1.30.8-perl`, `stable-perl`, `1.30-perl`, `1.30.8-trixie-perl`, `stable-trixie-perl`, `1.30-trixie-perl`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/stable/debian-perl/Dockerfile)
+-	[`1.30.9-perl`, `stable-perl`, `1.30-perl`, `1.30.9-trixie-perl`, `stable-trixie-perl`, `1.30-trixie-perl`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/stable/debian-perl/Dockerfile)
 
--	[`1.30.8-otel`, `stable-otel`, `1.30-otel`, `1.30.8-trixie-otel`, `stable-trixie-otel`, `1.30-trixie-otel`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/stable/debian-otel/Dockerfile)
+-	[`1.30.9-otel`, `stable-otel`, `1.30-otel`, `1.30.9-trixie-otel`, `stable-trixie-otel`, `1.30-trixie-otel`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/stable/debian-otel/Dockerfile)
 
--	[`1.30.8-alpine`, `stable-alpine`, `1.30-alpine`, `1.30.8-alpine3.24`, `stable-alpine3.24`, `1.30-alpine3.24`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/stable/alpine/Dockerfile)
+-	[`1.30.9-alpine`, `stable-alpine`, `1.30-alpine`, `1.30.9-alpine3.24`, `stable-alpine3.24`, `1.30-alpine3.24`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/stable/alpine/Dockerfile)
 
--	[`1.30.8-alpine-perl`, `stable-alpine-perl`, `1.30-alpine-perl`, `1.30.8-alpine3.24-perl`, `stable-alpine3.24-perl`, `1.30-alpine3.24-perl`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/stable/alpine-perl/Dockerfile)
+-	[`1.30.9-alpine-perl`, `stable-alpine-perl`, `1.30-alpine-perl`, `1.30.9-alpine3.24-perl`, `stable-alpine3.24-perl`, `1.30-alpine3.24-perl`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/stable/alpine-perl/Dockerfile)
 
--	[`1.30.8-alpine-slim`, `stable-alpine-slim`, `1.30-alpine-slim`, `1.30.8-alpine3.24-slim`, `stable-alpine3.24-slim`, `1.30-alpine3.24-slim`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/stable/alpine-slim/Dockerfile)
+-	[`1.30.9-alpine-slim`, `stable-alpine-slim`, `1.30-alpine-slim`, `1.30.9-alpine3.24-slim`, `stable-alpine3.24-slim`, `1.30-alpine3.24-slim`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/stable/alpine-slim/Dockerfile)
 
--	[`1.30.8-alpine-otel`, `stable-alpine-otel`, `1.30-alpine-otel`, `1.30.8-alpine3.24-otel`, `stable-alpine3.24-otel`, `1.30-alpine3.24-otel`](https://github.com/nginx/docker-nginx/blob/d6e8ee84e5fa87b7279a3a25b0b6de7d55c24f3e/stable/alpine-otel/Dockerfile)
+-	[`1.30.9-alpine-otel`, `stable-alpine-otel`, `1.30-alpine-otel`, `1.30.9-alpine3.24-otel`, `stable-alpine3.24-otel`, `1.30-alpine3.24-otel`](https://github.com/nginx/docker-nginx/blob/0f97ccfcfb9b2c1947583e741d33ee2535953ffa/stable/alpine-otel/Dockerfile)
 
 # Quick reference (cont.)
 
