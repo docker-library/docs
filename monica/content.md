@@ -118,10 +118,10 @@ Make sure to pass in values for `APP_KEY` variable before you run this setup.
 	  db:
 	    image: mariadb:lts
 	    environment:
-          MARIADB_DATABASE: monica
-          MARIADB_USER: monica
-          MARIADB_PASSWORD: secret
-          MARIADB_ROOT_PASSWORD: secret
+	      MARIADB_DATABASE: monica
+	      MARIADB_USER: monica
+	      MARIADB_PASSWORD: secret
+	      MARIADB_ROOT_PASSWORD: secret
 	    volumes:
 	      - mysql:/var/lib/mysql
 	    restart: always
@@ -147,7 +147,6 @@ Make sure to pass in values for `APP_KEY` variable before you run this setup.
 	```
 
 	Wait until all migrations are done and then access Monica at http://localhost:8080/ from your host system. If this looks ok, add your first user account.
-
 
 ### FPM version
 
@@ -205,10 +204,10 @@ When using FPM image, you will need another container with a webserver to proxy 
 	  db:
 	    image: mariadb:lts
 	    environment:
-          MARIADB_DATABASE: monica
-          MARIADB_USER: monica
-          MARIADB_PASSWORD: secret
-          MARIADB_ROOT_PASSWORD: secret
+	      MARIADB_DATABASE: monica
+	      MARIADB_USER: monica
+	      MARIADB_PASSWORD: secret
+	      MARIADB_ROOT_PASSWORD: secret
 	    volumes:
 	      - mysql:/var/lib/mysql
 	    restart: always
@@ -234,7 +233,6 @@ When using FPM image, you will need another container with a webserver to proxy 
 	```
 
 	Wait until all migrations are done and then access Monica at http://localhost:8080/ from your host system. If this looks ok, add your first user account.
-
 
 ### Set a queue and cron jobs
 
