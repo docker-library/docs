@@ -24,13 +24,13 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2026.10.2-community-trixie`, `2026.10-community-trixie`, `2026-community-trixie`, `2026.10.2-community`, `2026.10-community`, `2026-community`, `2026.10.2-trixie`, `2026.10-trixie`, `2026-trixie`, `2026.10.2`, `2026.10`, `2026`, `community-trixie`, `community`, `trixie`, `latest`](https://github.com/neo4j/docker-neo4j-publish/blob/ee28cddedce0e46411e8eb0005f6d7f71415d2c7/2026.10.2/trixie/community/Dockerfile)
+-	[`2026.11.0-community-trixie`, `2026.11-community-trixie`, `2026-community-trixie`, `2026.11.0-community`, `2026.11-community`, `2026-community`, `2026.11.0-trixie`, `2026.11-trixie`, `2026-trixie`, `2026.11.0`, `2026.11`, `2026`, `community-trixie`, `community`, `trixie`, `latest`](https://github.com/neo4j/docker-neo4j-publish/blob/afb31dd0b5615dfc26a8635ed2f6a0c798944893/2026.11.0/trixie/community/Dockerfile)
 
--	[`2026.10.2-enterprise-trixie`, `2026.10-enterprise-trixie`, `2026-enterprise-trixie`, `2026.10.2-enterprise`, `2026.10-enterprise`, `2026-enterprise`, `enterprise-trixie`, `enterprise`](https://github.com/neo4j/docker-neo4j-publish/blob/ee28cddedce0e46411e8eb0005f6d7f71415d2c7/2026.10.2/trixie/enterprise/Dockerfile)
+-	[`2026.11.0-enterprise-trixie`, `2026.11-enterprise-trixie`, `2026-enterprise-trixie`, `2026.11.0-enterprise`, `2026.11-enterprise`, `2026-enterprise`, `enterprise-trixie`, `enterprise`](https://github.com/neo4j/docker-neo4j-publish/blob/afb31dd0b5615dfc26a8635ed2f6a0c798944893/2026.11.0/trixie/enterprise/Dockerfile)
 
--	[`2026.10.2-community-ubi10`, `2026.10-community-ubi10`, `2026-community-ubi10`, `2026.10.2-ubi10`, `2026.10-ubi10`, `2026-ubi10`, `community-ubi10`, `ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/ee28cddedce0e46411e8eb0005f6d7f71415d2c7/2026.10.2/ubi10/community/Dockerfile)
+-	[`2026.11.0-community-ubi10`, `2026.11-community-ubi10`, `2026-community-ubi10`, `2026.11.0-ubi10`, `2026.11-ubi10`, `2026-ubi10`, `community-ubi10`, `ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/afb31dd0b5615dfc26a8635ed2f6a0c798944893/2026.11.0/ubi10/community/Dockerfile)
 
--	[`2026.10.2-enterprise-ubi10`, `2026.10-enterprise-ubi10`, `2026-enterprise-ubi10`, `enterprise-ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/ee28cddedce0e46411e8eb0005f6d7f71415d2c7/2026.10.2/ubi10/enterprise/Dockerfile)
+-	[`2026.11.0-enterprise-ubi10`, `2026.11-enterprise-ubi10`, `2026-enterprise-ubi10`, `enterprise-ubi10`](https://github.com/neo4j/docker-neo4j-publish/blob/afb31dd0b5615dfc26a8635ed2f6a0c798944893/2026.11.0/ubi10/enterprise/Dockerfile)
 
 -	[`5.26.35-community-trixie`, `5.26-community-trixie`, `5-community-trixie`, `5.26.35-community`, `5.26-community`, `5-community`, `5.26.35-trixie`, `5.26-trixie`, `5-trixie`, `5.26.35`, `5.26`, `5`](https://github.com/neo4j/docker-neo4j-publish/blob/94a69ed109c3517dbb3a5044cd6d89d02af0b12b/5.26.35/trixie/community/Dockerfile)
 
