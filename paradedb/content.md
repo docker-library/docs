@@ -39,7 +39,7 @@ When you're ready to deploy, check out our [hosting options](https://www.paraded
 
 [ParadeDB](https://paradedb.com) upgrades Postgres with a custom index for fast full-text and vector search, BM25 scoring, filtering, and aggregations. Your application data and search engine live in one database, with no second system to deploy and nothing to sync.
 
-Vectors are currently indexed using the [pgvector](https://github.com/pgvector/pgvector) extension, but native vector support is coming to our search index soon.
+ParadeDB supports native vector search with the `pdb.vector` type. The official image includes everything you need for full-text and vector search.
 
 -	[Full-Text Search](https://www.paradedb.com/docs/documentation/full-text/overview)
 	-	[BM25 Scoring](https://www.paradedb.com/docs/documentation/sorting/score)
