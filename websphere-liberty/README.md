@@ -24,58 +24,70 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`kernel`, `kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/latest/kernel/Dockerfile.ubuntu.ibmjava8)
+-	[`kernel`, `kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/latest/kernel/Dockerfile.ubuntu.ibmjava8)
 
--	[`kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/latest/kernel/Dockerfile.ubuntu.openjdk11)
+-	[`kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/latest/kernel/Dockerfile.ubuntu.openjdk11)
 
--	[`kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/latest/kernel/Dockerfile.ubuntu.openjdk17)
+-	[`kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/latest/kernel/Dockerfile.ubuntu.openjdk17)
 
--	[`full`, `latest`, `full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/latest/full/Dockerfile.ubuntu.ibmjava8)
+-	[`full`, `latest`, `full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/latest/full/Dockerfile.ubuntu.ibmjava8)
 
--	[`full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/latest/full/Dockerfile.ubuntu.openjdk11)
+-	[`full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/latest/full/Dockerfile.ubuntu.openjdk11)
 
--	[`full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/latest/full/Dockerfile.ubuntu.openjdk17)
+-	[`full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/latest/full/Dockerfile.ubuntu.openjdk17)
 
--	[`25.0.0.9-kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.9/kernel/Dockerfile.ubuntu.ibmjava8)
+-	[`26.0.0.3-kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.3/kernel/Dockerfile.ubuntu.ibmjava8)
 
--	[`25.0.0.9-kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.9/kernel/Dockerfile.ubuntu.openjdk11)
+-	[`26.0.0.3-kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.3/kernel/Dockerfile.ubuntu.openjdk11)
 
--	[`25.0.0.9-kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.9/kernel/Dockerfile.ubuntu.openjdk17)
+-	[`26.0.0.3-kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.3/kernel/Dockerfile.ubuntu.openjdk17)
 
--	[`25.0.0.9-full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.9/full/Dockerfile.ubuntu.ibmjava8)
+-	[`26.0.0.3-full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.3/full/Dockerfile.ubuntu.ibmjava8)
 
--	[`25.0.0.9-full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.9/full/Dockerfile.ubuntu.openjdk11)
+-	[`26.0.0.3-full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.3/full/Dockerfile.ubuntu.openjdk11)
 
--	[`25.0.0.9-full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.9/full/Dockerfile.ubuntu.openjdk17)
+-	[`26.0.0.3-full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.3/full/Dockerfile.ubuntu.openjdk17)
 
--	[`25.0.0.12-kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.12/kernel/Dockerfile.ubuntu.ibmjava8)
+-	[`26.0.0.6-kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.6/kernel/Dockerfile.ubuntu.ibmjava8)
 
--	[`25.0.0.12-kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.12/kernel/Dockerfile.ubuntu.openjdk11)
+-	[`26.0.0.6-kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.6/kernel/Dockerfile.ubuntu.openjdk11)
 
--	[`25.0.0.12-kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.12/kernel/Dockerfile.ubuntu.openjdk17)
+-	[`26.0.0.6-kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.6/kernel/Dockerfile.ubuntu.openjdk17)
 
--	[`25.0.0.12-full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.12/full/Dockerfile.ubuntu.ibmjava8)
+-	[`26.0.0.6-full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.6/full/Dockerfile.ubuntu.ibmjava8)
 
--	[`25.0.0.12-full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.12/full/Dockerfile.ubuntu.openjdk11)
+-	[`26.0.0.6-full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.6/full/Dockerfile.ubuntu.openjdk11)
 
--	[`25.0.0.12-full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/25.0.0.12/full/Dockerfile.ubuntu.openjdk17)
+-	[`26.0.0.6-full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.6/full/Dockerfile.ubuntu.openjdk17)
 
--	[`26.0.0.3-kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/26.0.0.3/kernel/Dockerfile.ubuntu.ibmjava8)
+-	[`26.0.0.9-kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.9/kernel/Dockerfile.ubuntu.ibmjava8)
 
--	[`26.0.0.3-kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/26.0.0.3/kernel/Dockerfile.ubuntu.openjdk11)
+-	[`26.0.0.9-kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.9/kernel/Dockerfile.ubuntu.openjdk11)
 
--	[`26.0.0.3-kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/26.0.0.3/kernel/Dockerfile.ubuntu.openjdk17)
+-	[`26.0.0.9-kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.9/kernel/Dockerfile.ubuntu.openjdk17)
 
--	[`26.0.0.3-full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/26.0.0.3/full/Dockerfile.ubuntu.ibmjava8)
+-	[`26.0.0.9-full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.9/full/Dockerfile.ubuntu.ibmjava8)
 
--	[`26.0.0.3-full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/26.0.0.3/full/Dockerfile.ubuntu.openjdk11)
+-	[`26.0.0.9-full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.9/full/Dockerfile.ubuntu.openjdk11)
 
--	[`26.0.0.3-full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/54529ecf782ed915ecac031a5f1edf5add0392f6/ga/26.0.0.3/full/Dockerfile.ubuntu.openjdk17)
+-	[`26.0.0.9-full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.9/full/Dockerfile.ubuntu.openjdk17)
+
+-	[`26.0.0.11-kernel-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.11/kernel/Dockerfile.ubuntu.ibmjava8)
+
+-	[`26.0.0.11-kernel-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.11/kernel/Dockerfile.ubuntu.openjdk11)
+
+-	[`26.0.0.11-kernel-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.11/kernel/Dockerfile.ubuntu.openjdk17)
+
+-	[`26.0.0.11-full-java8-ibmjava`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.11/full/Dockerfile.ubuntu.ibmjava8)
+
+-	[`26.0.0.11-full-java11-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.11/full/Dockerfile.ubuntu.openjdk11)
+
+-	[`26.0.0.11-full-java17-openj9`](https://github.com/WASdev/ci.docker/blob/4a269e2d57d52337125517b6b7d6d51332c868dd/ga/26.0.0.11/full/Dockerfile.ubuntu.openjdk17)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/WASdev/ci.docker/issues](https://github.com/WASdev/ci.docker/issues?q=)
+	[https://github.com/WASdev/ci.docker/issues](https://github.com/WASdev/ci.docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/websphere-liberty/), [`arm64v8`](https://hub.docker.com/r/arm64v8/websphere-liberty/), [`ppc64le`](https://hub.docker.com/r/ppc64le/websphere-liberty/), [`s390x`](https://hub.docker.com/r/s390x/websphere-liberty/)

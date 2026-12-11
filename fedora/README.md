@@ -24,13 +24,13 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`42`](https://github.com/fedora-cloud/docker-brew-fedora/blob/1405a216732508569f05ceab40c3799fc40abf8c/x86_64/Dockerfile)
+-	[`43`](https://github.com/fedora-cloud/docker-brew-fedora/blob/f1fb36e9365cd76d6b36ce59dbb1ef0b820796f4/x86_64/Dockerfile)
 
--	[`43`](https://github.com/fedora-cloud/docker-brew-fedora/blob/02023e118f0494128304c52882945d9435bbeb87/x86_64/Dockerfile)
+-	[`44`](https://github.com/fedora-cloud/docker-brew-fedora/blob/9f8d995b33ecc9756007adfd66b81c18d1301c83/x86_64/Dockerfile)
 
--	[`44`, `latest`](https://github.com/fedora-cloud/docker-brew-fedora/blob/555419bbb1a4c2fb185a1b688c79cd6a6396dfc6/x86_64/Dockerfile)
+-	[`45`, `latest`](https://github.com/fedora-cloud/docker-brew-fedora/blob/a980be0a4c57354f94e13f0e70dd859ec3144ac8/x86_64/Dockerfile)
 
--	[`45`, `rawhide`](https://github.com/fedora-cloud/docker-brew-fedora/blob/93addbf5244fcbcc1a6afc1c30c4d33bbd9024ab/x86_64/Dockerfile)
+-	[`46`, `rawhide`](https://github.com/fedora-cloud/docker-brew-fedora/blob/556f47bf4828fb02cee0fe1d25b0961f37a3e7ee/x86_64/Dockerfile)
 
 # Quick reference (cont.)
 

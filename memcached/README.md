@@ -24,14 +24,14 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.6.41`, `1.6`, `1`, `latest`, `1.6.41-trixie`, `1.6-trixie`, `1-trixie`, `trixie`](https://github.com/docker-library/memcached/blob/cba550f257148ea0ee5a63a52404a228e0f08fe8/1/debian/Dockerfile)
+-	[`1.6.46`, `1.6`, `1`, `latest`, `1.6.46-trixie`, `1.6-trixie`, `1-trixie`, `trixie`](https://github.com/docker-library/memcached/blob/f6c584ce6744cc0635f023db75c92cfc780b9fb5/1/debian/Dockerfile)
 
--	[`1.6.41-alpine`, `1.6-alpine`, `1-alpine`, `alpine`, `1.6.41-alpine3.23`, `1.6-alpine3.23`, `1-alpine3.23`, `alpine3.23`](https://github.com/docker-library/memcached/blob/cba550f257148ea0ee5a63a52404a228e0f08fe8/1/alpine/Dockerfile)
+-	[`1.6.46-alpine`, `1.6-alpine`, `1-alpine`, `alpine`, `1.6.46-alpine3.25`, `1.6-alpine3.25`, `1-alpine3.25`, `alpine3.25`](https://github.com/docker-library/memcached/blob/84294c706e389b0d75b486f051e68046b844adbb/1/alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/memcached/issues](https://github.com/docker-library/memcached/issues?q=)
+	[https://github.com/docker-library/memcached/issues](https://github.com/docker-library/memcached/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/memcached/), [`arm32v5`](https://hub.docker.com/r/arm32v5/memcached/), [`arm32v6`](https://hub.docker.com/r/arm32v6/memcached/), [`arm32v7`](https://hub.docker.com/r/arm32v7/memcached/), [`arm64v8`](https://hub.docker.com/r/arm64v8/memcached/), [`i386`](https://hub.docker.com/r/i386/memcached/), [`ppc64le`](https://hub.docker.com/r/ppc64le/memcached/), [`riscv64`](https://hub.docker.com/r/riscv64/memcached/), [`s390x`](https://hub.docker.com/r/s390x/memcached/)

@@ -24,13 +24,17 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.0.45-36-centos`, `8.0-centos`, `8-centos`, `8.0.45-36`, `8.0`, `8`, `ps-8.0.45-35`, `ps-8.0`, `ps-8`](https://github.com/percona/percona-docker/blob/808750eaacf6726a5a74b3ac1cb9096e61dfc379/percona-server-8.0/Dockerfile-dockerhub)
+-	[`9.7.4-4`, `9.7`, `9`, `ps-9.7.4-4`, `ps-9.7`, `ps-9`](https://github.com/percona/percona-docker/blob/552e990ea9a77115b02d0d9252e9ff70fa12fce6/percona-server-9.x/Dockerfile-dockerhub)
 
--	[`psmdb-8.0.21`, `psmdb-8.0`](https://github.com/percona/percona-docker/blob/ace47bd654a66c6a469d025bda6a9c6e21d8f9bf/percona-server-mongodb-8.0/Dockerfile-dockerhub)
+-	[`8.0.46-37-centos`, `8.0-centos`, `8-centos`, `8.0.46-37`, `8.0`, `8`, `ps-8.0.46-37`, `ps-8.0`, `ps-8`](https://github.com/percona/percona-docker/blob/be7be52aa71cf58828246b526bd3271379dbe42f/percona-server-8.0/Dockerfile-dockerhub)
 
--	[`psmdb-7.0.32`, `psmdb-7.0`](https://github.com/percona/percona-docker/blob/538fa0b9a15466ec190d7d3ab2aa76bf8168deb6/percona-server-mongodb-7.0/Dockerfile-dockerhub)
+-	[`psmdb-8.3.13`, `psmdb-8.3`](https://github.com/percona/percona-docker/blob/70f8aa3fb5bfe1d1b3459b6b7ac787e570ec577e/percona-server-mongodb-8.3/Dockerfile-dockerhub)
 
--	[`psmdb-6.0.27`, `psmdb-6.0`](https://github.com/percona/percona-docker/blob/d6cf3b9675f07ec443c5059806ac4ba3ac14a6ac/percona-server-mongodb-6.0/Dockerfile-dockerhub)
+-	[`psmdb-8.0.34`, `psmdb-8.0`](https://github.com/percona/percona-docker/blob/a999acac60a7156a13406ce64a4a9b55b1aa7f6a/percona-server-mongodb-8.0/Dockerfile-dockerhub)
+
+-	[`psmdb-7.0.45`, `psmdb-7.0`](https://github.com/percona/percona-docker/blob/0df2986b4b6cadfb24a08f5e854c3df5cad74839/percona-server-mongodb-7.0/Dockerfile-dockerhub)
+
+-	[`psmdb-6.0.29`, `psmdb-6.0`](https://github.com/percona/percona-docker/blob/c721e628d1427de4e03353c10d40611fe5bc1ad4/percona-server-mongodb-6.0/Dockerfile-dockerhub)
 
 # Quick reference (cont.)
 
@@ -99,6 +103,10 @@ Example `compose.yaml` for `percona`:
 
 ```yaml
 # Use root/example as user/password credentials
+# WARNING: for local testing only. As written, Adminer is published on port 8080 on
+# every interface and the root password is "example", so anyone who can reach this
+# host on port 8080 can log in to the database as root. Change the password and
+# publish the port on localhost only (127.0.0.1:8080:8080) otherwise.
 
 services:
 

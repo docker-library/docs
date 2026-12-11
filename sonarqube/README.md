@@ -24,44 +24,44 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2026.2.1-developer`, `2026.2-developer`, `developer`](https://github.com/SonarSource/docker-sonarqube/blob/46da64077d8567ace61a27c3e7c178b1f5511d05/commercial-editions/developer/Dockerfile)
+-	[`2026.6.0-developer`, `2026.6-developer`, `developer`](https://github.com/SonarSource/docker-sonarqube/blob/eedab6de2f93f4ee42ce6a5770e5fe0cc926d466/commercial-editions/developer/Dockerfile)
 
--	[`2026.2.1-enterprise`, `2026.2-enterprise`, `enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/46da64077d8567ace61a27c3e7c178b1f5511d05/commercial-editions/enterprise/Dockerfile)
+-	[`2026.6.0-enterprise`, `2026.6-enterprise`, `enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/eedab6de2f93f4ee42ce6a5770e5fe0cc926d466/commercial-editions/enterprise/Dockerfile)
 
--	[`2026.2.1-datacenter-app`, `2026.2-datacenter-app`, `datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/46da64077d8567ace61a27c3e7c178b1f5511d05/commercial-editions/datacenter/app/Dockerfile)
+-	[`2026.6.0-datacenter-app`, `2026.6-datacenter-app`, `datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/eedab6de2f93f4ee42ce6a5770e5fe0cc926d466/commercial-editions/datacenter/app/Dockerfile)
 
--	[`2026.2.1-datacenter-search`, `2026.2-datacenter-search`, `datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/46da64077d8567ace61a27c3e7c178b1f5511d05/commercial-editions/datacenter/search/Dockerfile)
+-	[`2026.6.0-datacenter-search`, `2026.6-datacenter-search`, `datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/eedab6de2f93f4ee42ce6a5770e5fe0cc926d466/commercial-editions/datacenter/search/Dockerfile)
 
--	[`2026.1.2-developer`, `2026.1-developer`, `2026-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/59e7de50ef26f501eb09471f6d37588025ec9d7c/commercial-editions/developer/Dockerfile)
+-	[`2026.5.7-developer`, `2026.5-developer`, `2026.5-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/6b03a65a7b41dc496439e90803b0bb6afa54121c/commercial-editions/developer/Dockerfile)
 
--	[`2026.1.2-enterprise`, `2026.1-enterprise`, `2026-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/59e7de50ef26f501eb09471f6d37588025ec9d7c/commercial-editions/enterprise/Dockerfile)
+-	[`2026.5.7-enterprise`, `2026.5-enterprise`, `2026.5-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/6b03a65a7b41dc496439e90803b0bb6afa54121c/commercial-editions/enterprise/Dockerfile)
 
--	[`2026.1.2-datacenter-app`, `2026.1-datacenter-app`, `2026-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/59e7de50ef26f501eb09471f6d37588025ec9d7c/commercial-editions/datacenter/app/Dockerfile)
+-	[`2026.5.7-datacenter-app`, `2026.5-datacenter-app`, `2026.5-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/6b03a65a7b41dc496439e90803b0bb6afa54121c/commercial-editions/datacenter/app/Dockerfile)
 
--	[`2026.1.2-datacenter-search`, `2026.1-datacenter-search`, `2026-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/59e7de50ef26f501eb09471f6d37588025ec9d7c/commercial-editions/datacenter/search/Dockerfile)
+-	[`2026.5.7-datacenter-search`, `2026.5-datacenter-search`, `2026.5-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/6b03a65a7b41dc496439e90803b0bb6afa54121c/commercial-editions/datacenter/search/Dockerfile)
 
--	[`2025.4.6-developer`, `2025.4-developer`, `2025.4-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/e493ac520eba893f488a4980e6edb99128f08abb/commercial-editions/developer/Dockerfile)
+-	[`2026.1.9-developer`, `2026.1-developer`, `2026-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/developer/Dockerfile)
 
--	[`2025.4.6-enterprise`, `2025.4-enterprise`, `2025.4-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/e493ac520eba893f488a4980e6edb99128f08abb/commercial-editions/enterprise/Dockerfile)
+-	[`2026.1.9-enterprise`, `2026.1-enterprise`, `2026-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/enterprise/Dockerfile)
 
--	[`2025.4.6-datacenter-app`, `2025.4-datacenter-app`, `2025.4-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/e493ac520eba893f488a4980e6edb99128f08abb/commercial-editions/datacenter/app/Dockerfile)
+-	[`2026.1.9-datacenter-app`, `2026.1-datacenter-app`, `2026-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/datacenter/app/Dockerfile)
 
--	[`2025.4.6-datacenter-search`, `2025.4-datacenter-search`, `2025.4-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/e493ac520eba893f488a4980e6edb99128f08abb/commercial-editions/datacenter/search/Dockerfile)
+-	[`2026.1.9-datacenter-search`, `2026.1-datacenter-search`, `2026-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/datacenter/search/Dockerfile)
 
--	[`2025.1.7-developer`, `2025.1-developer`, `2025-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/81ba255ef68dcc154df0a5d1cb022419d8cfba77/commercial-editions/developer/Dockerfile)
+-	[`2025.4.12-developer`, `2025.4-developer`, `2025.4-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/fd7aadca9a77867ff9a4e2195ff67d3b9f2a946b/commercial-editions/developer/Dockerfile)
 
--	[`2025.1.7-enterprise`, `2025.1-enterprise`, `2025-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/81ba255ef68dcc154df0a5d1cb022419d8cfba77/commercial-editions/enterprise/Dockerfile)
+-	[`2025.4.12-enterprise`, `2025.4-enterprise`, `2025.4-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/fd7aadca9a77867ff9a4e2195ff67d3b9f2a946b/commercial-editions/enterprise/Dockerfile)
 
--	[`2025.1.7-datacenter-app`, `2025.1-datacenter-app`, `2025-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/81ba255ef68dcc154df0a5d1cb022419d8cfba77/commercial-editions/datacenter/app/Dockerfile)
+-	[`2025.4.12-datacenter-app`, `2025.4-datacenter-app`, `2025.4-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/fd7aadca9a77867ff9a4e2195ff67d3b9f2a946b/commercial-editions/datacenter/app/Dockerfile)
 
--	[`2025.1.7-datacenter-search`, `2025.1-datacenter-search`, `2025-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/81ba255ef68dcc154df0a5d1cb022419d8cfba77/commercial-editions/datacenter/search/Dockerfile)
+-	[`2025.4.12-datacenter-search`, `2025.4-datacenter-search`, `2025.4-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/fd7aadca9a77867ff9a4e2195ff67d3b9f2a946b/commercial-editions/datacenter/search/Dockerfile)
 
--	[`26.4.0.121862-community`, `community`, `latest`](https://github.com/SonarSource/docker-sonarqube/blob/3c72218664ce0438f30b81d942426d8316f2fa7c/community-build/Dockerfile)
+-	[`26.12.0.136340-community`, `community`, `latest`](https://github.com/SonarSource/docker-sonarqube/blob/fd297dceaabbb8b3fc0981a9cf41d49ecdd27681/community-build/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/SonarSource/docker-sonarqube/issues](https://github.com/SonarSource/docker-sonarqube/issues?q=)
+	[https://github.com/SonarSource/docker-sonarqube/issues](https://github.com/SonarSource/docker-sonarqube/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/sonarqube/), [`arm64v8`](https://hub.docker.com/r/arm64v8/sonarqube/)
@@ -116,7 +116,7 @@ To run a cluster with the SonarQube Server Data Center Edition, please refer to 
 
 ### Long-Term Active (LTA) versions
 
-[LTA](https://www.sonarsource.com/products/sonarqube/downloads/lta/) refers to the version of SonarQube Server that will stay active for a longer period of time. Currently, `2026.1` is the latest LTA version and should be used when LTA version is preferred. To install the latest LTA, you can pull one of the `2026-lta-<edition>` tags.
+[LTA](https://www.sonarsource.com/products/sonarqube/downloads/lta/) refers to the version of SonarQube Server that will stay active for a longer period of time. Currently, `2026.5` is the latest LTA version and should be used when LTA version is preferred. To install the latest LTA, you can pull one of the `2026.5-lta-<edition>` tags.
 
 ## Configuration
 

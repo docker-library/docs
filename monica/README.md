@@ -39,7 +39,7 @@ WARNING:
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/monicahq/docker/issues](https://github.com/monicahq/docker/issues?q=)
+	[https://github.com/monicahq/docker/issues](https://github.com/monicahq/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/monica/), [`arm32v5`](https://hub.docker.com/r/arm32v5/monica/), [`arm32v6`](https://hub.docker.com/r/arm32v6/monica/), [`arm32v7`](https://hub.docker.com/r/arm32v7/monica/), [`arm64v8`](https://hub.docker.com/r/arm64v8/monica/), [`i386`](https://hub.docker.com/r/i386/monica/), [`ppc64le`](https://hub.docker.com/r/ppc64le/monica/), [`riscv64`](https://hub.docker.com/r/riscv64/monica/), [`s390x`](https://hub.docker.com/r/s390x/monica/)
@@ -57,7 +57,7 @@ WARNING:
 
 # What is Monica?
 
-Monica is a great open source personal relationship management system to organize the interactions with your loved ones.
+Monica is an open-source web application that enables you to document your life, the people you care about, the things you own, and whatever else. Imagine a CRM—a commonly used tool by sales teams in the corporate world, but for your friends and family, and life.
 
 ![logo](https://raw.githubusercontent.com/docker-library/docs/b962028212dbd77c9531dbcf8d5a81db79d4a735/monica/logo.svg?sanitize=true)
 
@@ -87,7 +87,11 @@ docker run --name some-monica -d -p 9000:9000 monica:fpm
 
 ### Using an external database
 
-You'll need to setup an external database. Monica currently support MySQL/MariaDB database. You can also link a database container, e. g. `--link my-mysql:db`, and then use `db` as the database host on setup. More info is in the Docker Compose section.
+Monica currently support MySQL, MariaDB, PostgreSQL and SQLite databases.
+
+You can use SQLite to test Monica without setting up an external database, but for production use, it is recommended to use MySQL, MariaDB, or PostgreSQL.
+
+You can also link a database container, e. g. `--link my-mysql:db`, and then use `db` as the database host on setup. More info is in the Docker Compose section.
 
 ### Persistent data storage
 
@@ -119,11 +123,13 @@ where `monica` is the name of the service in your `compose.yaml` file.
 
 ## Configuration using environment variables
 
-The Monica image will use environment variables to setup the application. See [Monica documentation](https://github.com/monicahq/monica/blob/4.x/.env.example) for common used variables you should setup.
+The Monica image will use environment variables to setup the application. See [Monica documentation](https://my.monicahq.com/docs/en/run-your-own-instance/configuration-reference) for common used variables you should setup.
 
 ## Running the image with Docker Compose
 
 See some examples of Docker Compose possibilities in the [example section](https://github.com/monicahq/docker/blob/main/.examples).
+
+You'll find more documentation in the [Monica documentation](https://my.monicahq.com/docs/en/run-your-own-instance/).
 
 ---
 
@@ -144,24 +150,44 @@ Make sure to pass in values for `APP_KEY` variable before you run this setup.
 	    ports:
 	      - 8080:80
 	    environment:
-	      - APP_KEY= # Generate with `echo -n 'base64:'; openssl rand -base64 32`
-	      - DB_HOST=db
-	      - DB_USERNAME=monica
-	      - DB_PASSWORD=secret
+	      # Application key for Laravel, generated outside the container with `echo -n "base64:"; openssl rand -base64 32`
+	      APP_KEY: ${APP_KEY}
+	      DB_CONNECTION: mariadb
+	      DB_HOST: db
+	      DB_DATABASE: monica
+	      DB_USERNAME: monica
+	      DB_PASSWORD: secret
+	      QUEUE_CONNECTION: database
 	    volumes:
 	      - data:/var/www/html/storage
 	    restart: always
+	    healthcheck:
+	      # The health route answers only once the database answers, which is what the listener on
+	      # DiagnosingHealth checks. The first start installs the dependencies, hence the long grace.
+	      test: ['CMD', 'php', '-r', "exit((int) ! @file_get_contents('http://127.0.0.1/up'));"]
+	      interval: 10s
+	      timeout: 5s
+	      retries: 6
+	      start_period: 300s
+	    depends_on:
+	      db:
+	        condition: service_healthy
 
 	  db:
-	    image: mariadb:11
+	    image: mariadb:lts
 	    environment:
-	      - MYSQL_RANDOM_ROOT_PASSWORD=true
-	      - MYSQL_DATABASE=monica
-	      - MYSQL_USER=monica
-	      - MYSQL_PASSWORD=secret
+	      MARIADB_DATABASE: monica
+	      MARIADB_USER: monica
+	      MARIADB_PASSWORD: secret
+	      MARIADB_ROOT_PASSWORD: secret
 	    volumes:
 	      - mysql:/var/lib/mysql
 	    restart: always
+	    healthcheck:
+	      test: ['CMD', 'healthcheck.sh', '--connect', '--innodb_initialized']
+	      interval: 5s
+	      timeout: 5s
+	      retries: 20
 
 	volumes:
 	  data:
@@ -179,12 +205,6 @@ Make sure to pass in values for `APP_KEY` variable before you run this setup.
 	```
 
 	Wait until all migrations are done and then access Monica at http://localhost:8080/ from your host system. If this looks ok, add your first user account.
-
-4.	Run this command once:
-
-	```console
-	docker compose exec app php artisan setup:production
-	```
 
 ### FPM version
 
@@ -206,16 +226,28 @@ When using FPM image, you will need another container with a webserver to proxy 
 	services:
 	  app:
 	    image: monica:fpm
-	    depends_on:
-	      - db
 	    environment:
-	      - APP_KEY= # Generate with `echo -n 'base64:'; openssl rand -base64 32`
-	      - DB_HOST=db
-	      - DB_USERNAME=monica
-	      - DB_PASSWORD=secret
+	      # Application key for Laravel, generated outside the container with `echo -n "base64:"; openssl rand -base64 32`
+	      APP_KEY: ${APP_KEY}
+	      DB_CONNECTION: mariadb
+	      DB_HOST: db
+	      DB_DATABASE: monica
+	      DB_USERNAME: monica
+	      DB_PASSWORD: secret
 	    volumes:
 	      - data:/var/www/html/storage
 	    restart: always
+	    healthcheck:
+	      # The health route answers only once the database answers, which is what the listener on
+	      # DiagnosingHealth checks. The first start installs the dependencies, hence the long grace.
+	      test: ['CMD', 'php', '-r', "exit((int) ! @file_get_contents('http://127.0.0.1/up'));"]
+	      interval: 10s
+	      timeout: 5s
+	      retries: 6
+	      start_period: 300s
+	    depends_on:
+	      db:
+	        condition: service_healthy
 
 	  web:
 	    build: ./web
@@ -228,15 +260,20 @@ When using FPM image, you will need another container with a webserver to proxy 
 	    restart: always
 
 	  db:
-	    image: mariadb:11
+	    image: mariadb:lts
 	    environment:
-	      - MYSQL_RANDOM_ROOT_PASSWORD=true
-	      - MYSQL_DATABASE=monica
-	      - MYSQL_USER=monica
-	      - MYSQL_PASSWORD=secret
+	      MARIADB_DATABASE: monica
+	      MARIADB_USER: monica
+	      MARIADB_PASSWORD: secret
+	      MARIADB_ROOT_PASSWORD: secret
 	    volumes:
 	      - mysql:/var/lib/mysql
 	    restart: always
+	    healthcheck:
+	      test: ['CMD', 'healthcheck.sh', '--connect', '--innodb_initialized']
+	      interval: 5s
+	      timeout: 5s
+	      retries: 20
 
 	volumes:
 	  data:
@@ -255,11 +292,49 @@ When using FPM image, you will need another container with a webserver to proxy 
 
 	Wait until all migrations are done and then access Monica at http://localhost:8080/ from your host system. If this looks ok, add your first user account.
 
-5.	Run this command once:
+### Set a queue and cron jobs
 
-	```console
-	docker compose exec app php artisan setup:production
-	```
+Monica uses a queue system to handle background tasks and cron jobs to schedule recurring tasks. You can configure the queue connection and cron jobs in your Docker Compose setup. Make sure to set the `QUEUE_CONNECTION` environment variable to `database` and run the `cron.sh` and `queue.sh` commands in separate service containers as shown in the Docker Compose examples.
+
+```yaml
+services:
+  app: &app
+    image: monica
+    environment:
+      QUEUE_CONNECTION: database
+    ports:
+      - 8080:80
+    healthcheck:
+      # The health route answers only once the database answers, which is what the listener on
+      # DiagnosingHealth checks. The first start installs the dependencies, hence the long grace.
+      test: ['CMD', 'php', '-r', "exit((int) ! @file_get_contents('http://127.0.0.1/up'));"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 300s
+
+  # The one process development adds. It waits for the application to report itself healthy, so
+  # that it starts against a database the migrations have reached, and it steps over the entrypoint
+  # so that only one container prepares anything.
+  queue:
+    <<: *app
+    command: queue.sh
+    ports: []
+    depends_on:
+      app:
+        condition: service_healthy
+
+  # The cron process runs the scheduled tasks defined in the application. It also waits for the
+  # application to be healthy before starting, ensuring that the database and other dependencies
+  # are ready.
+  cron:
+    <<: *app
+    command: cron.sh
+    ports: []
+    depends_on:
+      app:
+        condition: service_healthy
+```
 
 ## Make Monica available from the internet
 

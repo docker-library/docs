@@ -28,30 +28,30 @@ WARNING:
 
 ## Simple Tags
 
--	[`29.4.3-cli`, `29.4-cli`, `29-cli`, `cli`, `29.4.3-cli-alpine3.23`](https://github.com/docker-library/docker/blob/85f809403de527c7b1e193435392ab0c58041613/29/cli/Dockerfile)
+-	[`29.10.1-cli`, `29.10-cli`, `29-cli`, `cli`, `29.10.1-cli-alpine3.25`](https://github.com/docker-library/docker/blob/e3c264820e061732d64e73e3836cbbaae3f0415f/29/cli/Dockerfile)
 
--	[`29.4.3-dind`, `29.4-dind`, `29-dind`, `dind`, `29.4.3-dind-alpine3.23`, `29.4.3`, `29.4`, `29`, `latest`, `29.4.3-alpine3.23`](https://github.com/docker-library/docker/blob/85f809403de527c7b1e193435392ab0c58041613/29/dind/Dockerfile)
+-	[`29.10.1-dind`, `29.10-dind`, `29-dind`, `dind`, `29.10.1-dind-alpine3.25`, `29.10.1`, `29.10`, `29`, `latest`, `29.10.1-alpine3.25`](https://github.com/docker-library/docker/blob/e3c264820e061732d64e73e3836cbbaae3f0415f/29/dind/Dockerfile)
 
--	[`29.4.3-dind-rootless`, `29.4-dind-rootless`, `29-dind-rootless`, `dind-rootless`](https://github.com/docker-library/docker/blob/85f809403de527c7b1e193435392ab0c58041613/29/dind-rootless/Dockerfile)
+-	[`29.10.1-dind-rootless`, `29.10-dind-rootless`, `29-dind-rootless`, `dind-rootless`](https://github.com/docker-library/docker/blob/5582709f55958f4485de248399d2a4b6129450ea/29/dind-rootless/Dockerfile)
 
--	[`29.4.3-windowsservercore-ltsc2025`, `29.4-windowsservercore-ltsc2025`, `29-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/85f809403de527c7b1e193435392ab0c58041613/29/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`29.10.1-windowsservercore-ltsc2025`, `29.10-windowsservercore-ltsc2025`, `29-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`29.4.3-windowsservercore-ltsc2022`, `29.4-windowsservercore-ltsc2022`, `29-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/85f809403de527c7b1e193435392ab0c58041613/29/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`29.10.1-windowsservercore-ltsc2022`, `29.10-windowsservercore-ltsc2022`, `29-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2022/Dockerfile)
 
 ## Shared Tags
 
--	`29.4.3-windowsservercore`, `29.4-windowsservercore`, `29-windowsservercore`, `windowsservercore`:
+-	`29.10.1-windowsservercore`, `29.10-windowsservercore`, `29-windowsservercore`, `windowsservercore`:
 
-	-	[`29.4.3-windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/85f809403de527c7b1e193435392ab0c58041613/29/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`29.4.3-windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/85f809403de527c7b1e193435392ab0c58041613/29/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`29.10.1-windowsservercore-ltsc2025`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`29.10.1-windowsservercore-ltsc2022`](https://github.com/docker-library/docker/blob/ecf05545cfa4cb9222876bdb3ee5873b87fa4d95/29/windows/windowsservercore-ltsc2022/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/docker/issues](https://github.com/docker-library/docker/issues?q=)
+	[https://github.com/docker-library/docker/issues](https://github.com/docker-library/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
-	[`amd64`](https://hub.docker.com/r/amd64/docker/), [`arm32v6`](https://hub.docker.com/r/arm32v6/docker/), [`arm32v7`](https://hub.docker.com/r/arm32v7/docker/), [`arm64v8`](https://hub.docker.com/r/arm64v8/docker/), [`windows-amd64`](https://hub.docker.com/r/winamd64/docker/)
+	[`amd64`](https://hub.docker.com/r/amd64/docker/), [`arm32v6`](https://hub.docker.com/r/arm32v6/docker/), [`arm32v7`](https://hub.docker.com/r/arm32v7/docker/), [`arm64v8`](https://hub.docker.com/r/arm64v8/docker/), [`ppc64le`](https://hub.docker.com/r/ppc64le/docker/), [`riscv64`](https://hub.docker.com/r/riscv64/docker/), [`s390x`](https://hub.docker.com/r/s390x/docker/), [`windows-amd64`](https://hub.docker.com/r/winamd64/docker/)
 
 -	**Published image artifact details**:  
 	[repo-info repo's `repos/docker/` directory](https://github.com/docker-library/repo-info/blob/master/repos/docker) ([history](https://github.com/docker-library/repo-info/commits/master/repos/docker))  
@@ -72,7 +72,7 @@ Although running Docker inside Docker is generally not recommended, there are so
 
 > [wikipedia.org/wiki/Docker_(software)](https://en.wikipedia.org/wiki/Docker_%28software%29)
 
-![logo](https://raw.githubusercontent.com/docker-library/docs/c350af05d3fac7b5c3f6327ac82fe4d990d8729c/docker/logo.png)
+![logo](https://raw.githubusercontent.com/docker-library/docs/5a91603489ec73c140124e84f4d19441e7b58f9f/docker/logo.svg?sanitize=true)
 
 Before running Docker-in-Docker, be sure to read through [Jérôme Petazzoni's excellent blog post on the subject](https://jpetazzo.github.io/2015/09/03/do-not-use-docker-in-docker-for-ci/), where he outlines some of the pros and cons of doing so (and some nasty gotchas you might run into).
 
@@ -112,6 +112,8 @@ $ docker run --privileged --name some-docker -d \
 ```
 
 **Note:** `--privileged` is required for Docker-in-Docker to function properly, but it should be used with care as it provides full access to the host environment, as explained [in the relevant section of the Docker documentation](https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities).
+
+**Warning:** do not run `docker:dind` with `--network=host`. The Docker daemon manages iptables rules in whatever network namespace it runs in, and on startup it removes Docker's `DOCKER*` chains and recreates only the rules for its own networks. With `--network=host`, that namespace is the host's, so the chains it removes are the host's own Docker daemon's: containers on the host's bridge networks can lose outbound access, and published ports can stop working, until the host's daemon recreates its rules.
 
 ## Connect to it from a second container
 
@@ -310,7 +312,9 @@ The default variant is the Docker in Docker variant. It contains the Docker engi
 
 For more information about using the experimental "rootless" image variants, see [docker-library/docker#174](https://github.com/docker-library/docker/pull/174).
 
-**Note:** just like the regular `dind` images, `--privileged` is required for Docker-in-Docker to function properly ([docker-library/docker#151](https://github.com/docker-library/docker/issues/151#issuecomment-483185972) & [docker-library/docker#281](https://github.com/docker-library/docker/issues/281#issuecomment-744766015)), which is a security issue that needs to be treated appropriately.
+**Note:** just like the regular `dind` images, `--privileged` is the simplest way to get rootless Docker-in-Docker functioning ([docker-library/docker#151](https://github.com/docker-library/docker/issues/151#issuecomment-483185972) & [docker-library/docker#281](https://github.com/docker-library/docker/issues/281#issuecomment-744766015)), which is a security issue that needs to be treated appropriately. Rootless itself needs less than `--privileged` grants (ie, seccomp and AppArmor disabled, unmasked `/proc` and `/sys` paths, and `/dev/net/tun`), but exactly how to grant that varies by host, so we do not document a specific recipe.
+
+Even under `--privileged`, the daemon (and everything it runs) is an unprivileged user inside the container, so `root` in a nested container is not real `root` -- compared to the plain `dind` variant, that adds a layer, but it is defense-in-depth rather than a substitute for real isolation (a VM, for example).
 
 Basic example usage:
 
@@ -318,14 +322,14 @@ Basic example usage:
 $ docker run -d --name some-docker --privileged docker:dind-rootless
 $ docker logs --tail=3 some-docker # to verify the daemon has finished generating TLS certificates and is listening successfully
 time="xxx" level=info msg="Daemon has completed initialization"
-time="xxx" level=info msg="API listen on /run/user/1000/docker.sock"
 time="xxx" level=info msg="API listen on [::]:2376"
+time="xxx" level=info msg="API listen on /run/user/1000/docker.sock"
 $ docker exec -it some-docker docker-entrypoint.sh sh # using "docker-entrypoint.sh" which auto-sets "DOCKER_HOST" appropriately
 / $ docker info --format '{{ json .SecurityOptions }}'
-["name=seccomp,profile=default","name=rootless"]
+["name=seccomp,profile=builtin","name=rootless","name=cgroupns"]
 ```
 
-To run with a different UID/GID than the one baked into the image, modify `/etc/passwd`, `/etc/group`, and filesystem permissions (especially for the `rootless` user's home directory) as appropriate; for example:
+To run with a different UID/GID than the one baked into the image (the default `1000` is likely to match a real user on the host, which matters if host paths are bind-mounted or if a container escape is in your threat model), modify `/etc/passwd`, `/etc/group`, and filesystem permissions (especially for the `rootless` user's home directory) as appropriate; for example:
 
 ```dockerfile
 FROM docker:dind-rootless
@@ -333,9 +337,13 @@ USER root
 RUN set -eux; \
 	sed -i -e 's/^rootless:x:1000:1000:/rootless:x:1234:5678:/' /etc/passwd; \
 	sed -i -e 's/^rootless:x:1000:/rootless:x:5678:/' /etc/group; \
-	chown -R rootless ~rootless
+	chown -R rootless:rootless ~rootless
 USER rootless
 ```
+
+Arbitrary runtime UIDs (`docker run --user`, or OpenShift's random ones, for example) are not supported without this sort of change: the image needs matching `/etc/passwd`, `/etc/subuid`, and `/etc/subgid` entries for the UID.
+
+**Note:** `--security-opt no-new-privileges` cannot be applied to the rootless container itself (the daemon fails to start with `newuidmap: Could not set caps`, because `newuidmap` relies on file capabilities and RootlessKit re-execs to gain capabilities in its new user namespace, and `no-new-privileges` blocks both), but it works as usual for containers run *inside* it.
 
 ## `docker:<version>-windowsservercore`
 

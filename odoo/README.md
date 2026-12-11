@@ -24,16 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`19.0-20260504`, `19.0`, `19`, `latest`](https://github.com/odoo/docker/blob/7b39d976b8d5a0ad59bcf39642a27e6c9062b35b/19.0/Dockerfile)
+-	[`20.0-20261203`, `20.0`, `20`, `latest`](https://github.com/odoo/docker/blob/5e49be1d5df773e6d07df0b51eee54fde8091c56/20.0/Dockerfile)
 
--	[`18.0-20260504`, `18.0`, `18`](https://github.com/odoo/docker/blob/7b39d976b8d5a0ad59bcf39642a27e6c9062b35b/18.0/Dockerfile)
+-	[`19.0-20261203`, `19.0`, `19`](https://github.com/odoo/docker/blob/5e49be1d5df773e6d07df0b51eee54fde8091c56/19.0/Dockerfile)
 
--	[`17.0-20260504`, `17.0`, `17`](https://github.com/odoo/docker/blob/7b39d976b8d5a0ad59bcf39642a27e6c9062b35b/17.0/Dockerfile)
+-	[`18.0-20261203`, `18.0`, `18`](https://github.com/odoo/docker/blob/5e49be1d5df773e6d07df0b51eee54fde8091c56/18.0/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/odoo/docker/issues](https://github.com/odoo/docker/issues?q=)
+	[https://github.com/odoo/docker/issues](https://github.com/odoo/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/odoo/), [`arm64v8`](https://hub.docker.com/r/arm64v8/odoo/), [`ppc64le`](https://hub.docker.com/r/ppc64le/odoo/)

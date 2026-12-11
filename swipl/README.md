@@ -24,14 +24,14 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`latest`, `10.1.6`](https://github.com/SWI-Prolog/docker-swipl/blob/cb916a7490ac3cdcad77f876e977c7d08d3335e9/10.1.6/trixie/Dockerfile)
+-	[`latest`, `11.1.1`](https://github.com/SWI-Prolog/docker-swipl/blob/78d74d18098ae8567cebd4ecc6748893ad4cc87b/11.1.1/trixie/Dockerfile)
 
--	[`stable`, `10.0.2`](https://github.com/SWI-Prolog/docker-swipl/blob/cb916a7490ac3cdcad77f876e977c7d08d3335e9/10.0.2/bookworm/Dockerfile)
+-	[`stable`, `11.0.2`](https://github.com/SWI-Prolog/docker-swipl/blob/78d74d18098ae8567cebd4ecc6748893ad4cc87b/11.0.2/trixie/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/SWI-Prolog/docker-swipl/issues](https://github.com/SWI-Prolog/docker-swipl/issues?q=)
+	[https://github.com/SWI-Prolog/docker-swipl/issues](https://github.com/SWI-Prolog/docker-swipl/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/swipl/), [`arm32v7`](https://hub.docker.com/r/arm32v7/swipl/), [`arm64v8`](https://hub.docker.com/r/arm64v8/swipl/)

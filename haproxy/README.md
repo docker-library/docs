@@ -24,38 +24,42 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.4-dev11`, `3.4-dev`, `3.4-dev11-trixie`, `3.4-dev-trixie`](https://github.com/docker-library/haproxy/blob/761288e860aa894892275688c3b99d73e61e7d54/3.4/Dockerfile)
+-	[`3.6-dev0`, `3.6-dev`, `3.6-dev0-trixie`, `3.6-dev-trixie`](https://github.com/docker-library/haproxy/blob/f39e9c9fc4e48faed7115703980261521fb17f73/3.6/Dockerfile)
 
--	[`3.4-dev11-alpine`, `3.4-dev-alpine`, `3.4-dev11-alpine3.23`, `3.4-dev-alpine3.23`](https://github.com/docker-library/haproxy/blob/761288e860aa894892275688c3b99d73e61e7d54/3.4/alpine/Dockerfile)
+-	[`3.6-dev0-alpine`, `3.6-dev-alpine`, `3.6-dev0-alpine3.25`, `3.6-dev-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.6/alpine/Dockerfile)
 
--	[`3.3.9`, `3.3`, `latest`, `3.3.9-trixie`, `3.3-trixie`, `trixie`](https://github.com/docker-library/haproxy/blob/3e7b2d58dc43c85f9a0479c7c3d88950c10cc4f7/3.3/Dockerfile)
+-	[`3.5.0`, `3.5`, `latest`, `3.5.0-trixie`, `3.5-trixie`, `trixie`](https://github.com/docker-library/haproxy/blob/eebc49d8eae18f4a24fab2ef1fd3a0ba13316966/3.5/Dockerfile)
 
--	[`3.3.9-alpine`, `3.3-alpine`, `alpine`, `3.3.9-alpine3.23`, `3.3-alpine3.23`, `alpine3.23`](https://github.com/docker-library/haproxy/blob/3e7b2d58dc43c85f9a0479c7c3d88950c10cc4f7/3.3/alpine/Dockerfile)
+-	[`3.5.0-alpine`, `3.5-alpine`, `alpine`, `3.5.0-alpine3.25`, `3.5-alpine3.25`, `alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.5/alpine/Dockerfile)
 
--	[`3.2.18`, `3.2`, `lts`, `3.2.18-trixie`, `3.2-trixie`, `lts-trixie`](https://github.com/docker-library/haproxy/blob/076e607d7e92ce2da6a3402f4056deeb0273d098/3.2/Dockerfile)
+-	[`3.4.9`, `3.4`, `lts`, `3.4.9-trixie`, `3.4-trixie`, `lts-trixie`](https://github.com/docker-library/haproxy/blob/6c71f78b9f09e6ad10edcd56f1c272a7913f16b3/3.4/Dockerfile)
 
--	[`3.2.18-alpine`, `3.2-alpine`, `lts-alpine`, `3.2.18-alpine3.23`, `3.2-alpine3.23`, `lts-alpine3.23`](https://github.com/docker-library/haproxy/blob/076e607d7e92ce2da6a3402f4056deeb0273d098/3.2/alpine/Dockerfile)
+-	[`3.4.9-alpine`, `3.4-alpine`, `lts-alpine`, `3.4.9-alpine3.25`, `3.4-alpine3.25`, `lts-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.4/alpine/Dockerfile)
 
--	[`3.0.22`, `3.0`, `3.0.22-trixie`, `3.0-trixie`](https://github.com/docker-library/haproxy/blob/61958a8c3347db441a9a1a38669bf769be45f6c6/3.0/Dockerfile)
+-	[`3.3.19`, `3.3`, `3.3.19-trixie`, `3.3-trixie`](https://github.com/docker-library/haproxy/blob/478ce34532ed380ea57dd70c49991dc82ed02470/3.3/Dockerfile)
 
--	[`3.0.22-alpine`, `3.0-alpine`, `3.0.22-alpine3.23`, `3.0-alpine3.23`](https://github.com/docker-library/haproxy/blob/61958a8c3347db441a9a1a38669bf769be45f6c6/3.0/alpine/Dockerfile)
+-	[`3.3.19-alpine`, `3.3-alpine`, `3.3.19-alpine3.25`, `3.3-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.3/alpine/Dockerfile)
 
--	[`2.8.23`, `2.8`, `2.8.23-trixie`, `2.8-trixie`](https://github.com/docker-library/haproxy/blob/98a5338407357a6c9f34ea80e453b76382e7e9b7/2.8/Dockerfile)
+-	[`3.2.28`, `3.2`, `3.2.28-trixie`, `3.2-trixie`](https://github.com/docker-library/haproxy/blob/54cce9a609ba59851e3e4ed79ab4516267ea1f0a/3.2/Dockerfile)
 
--	[`2.8.23-alpine`, `2.8-alpine`, `2.8.23-alpine3.23`, `2.8-alpine3.23`](https://github.com/docker-library/haproxy/blob/98a5338407357a6c9f34ea80e453b76382e7e9b7/2.8/alpine/Dockerfile)
+-	[`3.2.28-alpine`, `3.2-alpine`, `3.2.28-alpine3.25`, `3.2-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.2/alpine/Dockerfile)
 
--	[`2.6.28`, `2.6`, `2.6.28-trixie`, `2.6-trixie`](https://github.com/docker-library/haproxy/blob/261594ae62a427a48d0a8f926ef62c51ec5a96b4/2.6/Dockerfile)
+-	[`3.0.32`, `3.0`, `3.0.32-trixie`, `3.0-trixie`](https://github.com/docker-library/haproxy/blob/70940c527cbe7f5e3cdd148f7ae6812a76a8ad75/3.0/Dockerfile)
 
--	[`2.6.28-alpine`, `2.6-alpine`, `2.6.28-alpine3.23`, `2.6-alpine3.23`](https://github.com/docker-library/haproxy/blob/261594ae62a427a48d0a8f926ef62c51ec5a96b4/2.6/alpine/Dockerfile)
+-	[`3.0.32-alpine`, `3.0-alpine`, `3.0.32-alpine3.25`, `3.0-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.0/alpine/Dockerfile)
 
--	[`2.4.34`, `2.4`, `2.4.34-trixie`, `2.4-trixie`](https://github.com/docker-library/haproxy/blob/940062eb8b33568ae18a56a8625699d92cb6f8a2/2.4/Dockerfile)
+-	[`2.8.33`, `2.8`, `2.8.33-trixie`, `2.8-trixie`](https://github.com/docker-library/haproxy/blob/84923906bdce29c272c4c70560603625cb1f811d/2.8/Dockerfile)
 
--	[`2.4.34-alpine`, `2.4-alpine`, `2.4.34-alpine3.23`, `2.4-alpine3.23`](https://github.com/docker-library/haproxy/blob/940062eb8b33568ae18a56a8625699d92cb6f8a2/2.4/alpine/Dockerfile)
+-	[`2.8.33-alpine`, `2.8-alpine`, `2.8.33-alpine3.25`, `2.8-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/2.8/alpine/Dockerfile)
+
+-	[`2.6.37`, `2.6`, `2.6.37-trixie`, `2.6-trixie`](https://github.com/docker-library/haproxy/blob/3c6636583352c6c726df58aea757e251f8df12f1/2.6/Dockerfile)
+
+-	[`2.6.37-alpine`, `2.6-alpine`, `2.6.37-alpine3.25`, `2.6-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/2.6/alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/haproxy/issues](https://github.com/docker-library/haproxy/issues?q=)
+	[https://github.com/docker-library/haproxy/issues](https://github.com/docker-library/haproxy/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/haproxy/), [`arm32v5`](https://hub.docker.com/r/arm32v5/haproxy/), [`arm32v6`](https://hub.docker.com/r/arm32v6/haproxy/), [`arm32v7`](https://hub.docker.com/r/arm32v7/haproxy/), [`arm64v8`](https://hub.docker.com/r/arm64v8/haproxy/), [`i386`](https://hub.docker.com/r/i386/haproxy/), [`ppc64le`](https://hub.docker.com/r/ppc64le/haproxy/), [`riscv64`](https://hub.docker.com/r/riscv64/haproxy/), [`s390x`](https://hub.docker.com/r/s390x/haproxy/)

@@ -24,49 +24,49 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`29.0.0.0-rc3`, `29.0.0`, `29.0`, `29`](https://github.com/erlang/docker-erlang-otp/blob/5023621d041a093c883d34e7d06601c9018287fa/29/Dockerfile)
+-	[`29.2.0.0`, `29.2.0`, `29.2`, `29`, `latest`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/29/Dockerfile)
 
--	[`29.0.0.0-rc3-slim`, `29.0.0-slim`, `29.0-slim`, `29-slim`](https://github.com/erlang/docker-erlang-otp/blob/5023621d041a093c883d34e7d06601c9018287fa/29/slim/Dockerfile)
+-	[`29.2.0.0-slim`, `29.2.0-slim`, `29.2-slim`, `29-slim`, `slim`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/29/slim/Dockerfile)
 
--	[`29.0.0.0-rc3-alpine`, `29.0.0-alpine`, `29.0-alpine`, `29-alpine`](https://github.com/erlang/docker-erlang-otp/blob/5023621d041a093c883d34e7d06601c9018287fa/29/alpine/Dockerfile)
+-	[`29.2.0.0-alpine`, `29.2.0-alpine`, `29.2-alpine`, `29-alpine`, `alpine`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/29/alpine/Dockerfile)
 
--	[`28.5.0.0`, `28.5.0`, `28.5`, `28`, `latest`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/28/Dockerfile)
+-	[`28.5.0.10`, `28.5.0`, `28.5`, `28`](https://github.com/erlang/docker-erlang-otp/blob/29b8b9025e44d6dcb3cead4ebb1d86a69e373bf3/28/Dockerfile)
 
--	[`28.5.0.0-slim`, `28.5.0-slim`, `28.5-slim`, `28-slim`, `slim`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/28/slim/Dockerfile)
+-	[`28.5.0.10-slim`, `28.5.0-slim`, `28.5-slim`, `28-slim`](https://github.com/erlang/docker-erlang-otp/blob/29b8b9025e44d6dcb3cead4ebb1d86a69e373bf3/28/slim/Dockerfile)
 
--	[`28.5.0.0-alpine`, `28.5.0-alpine`, `28.5-alpine`, `28-alpine`, `alpine`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/28/alpine/Dockerfile)
+-	[`28.5.0.10-alpine`, `28.5.0-alpine`, `28.5-alpine`, `28-alpine`](https://github.com/erlang/docker-erlang-otp/blob/29b8b9025e44d6dcb3cead4ebb1d86a69e373bf3/28/alpine/Dockerfile)
 
--	[`27.3.4.11`, `27.3.4`, `27.3`, `27`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/27/Dockerfile)
+-	[`27.3.4.21`, `27.3.4`, `27.3`, `27`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/27/Dockerfile)
 
--	[`27.3.4.11-slim`, `27.3.4-slim`, `27.3-slim`, `27-slim`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/27/slim/Dockerfile)
+-	[`27.3.4.21-slim`, `27.3.4-slim`, `27.3-slim`, `27-slim`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/27/slim/Dockerfile)
 
--	[`27.3.4.11-alpine`, `27.3.4-alpine`, `27.3-alpine`, `27-alpine`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/27/alpine/Dockerfile)
+-	[`27.3.4.21-alpine`, `27.3.4-alpine`, `27.3-alpine`, `27-alpine`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/27/alpine/Dockerfile)
 
--	[`26.2.5.20`, `26.2.5`, `26.2`, `26`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/26/Dockerfile)
+-	[`26.2.5.21`, `26.2.5`, `26.2`, `26`](https://github.com/erlang/docker-erlang-otp/blob/42dc30d58e6daad4656375b1b746625d4fe30614/26/Dockerfile)
 
--	[`26.2.5.20-slim`, `26.2.5-slim`, `26.2-slim`, `26-slim`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/26/slim/Dockerfile)
+-	[`26.2.5.21-slim`, `26.2.5-slim`, `26.2-slim`, `26-slim`](https://github.com/erlang/docker-erlang-otp/blob/42dc30d58e6daad4656375b1b746625d4fe30614/26/slim/Dockerfile)
 
--	[`26.2.5.20-alpine`, `26.2.5-alpine`, `26.2-alpine`, `26-alpine`](https://github.com/erlang/docker-erlang-otp/blob/6b2f1799be8710ccc251526354d018f3d840a0d7/26/alpine/Dockerfile)
+-	[`26.2.5.21-alpine`, `26.2.5-alpine`, `26.2-alpine`, `26-alpine`](https://github.com/erlang/docker-erlang-otp/blob/5c0a7956e328ab5f22b1eedd27ebb0d87758b3fd/26/alpine/Dockerfile)
 
--	[`25.3.2.21`, `25.3.2`, `25.3`, `25`](https://github.com/erlang/docker-erlang-otp/blob/ed3c77d4426badd6646abb7aff04d38612918848/25/Dockerfile)
+-	[`25.3.2.21`, `25.3.2`, `25.3`, `25`](https://github.com/erlang/docker-erlang-otp/blob/6af42fc8698433a3f732ebb793b963bd3d2caf43/25/Dockerfile)
 
--	[`25.3.2.21-slim`, `25.3.2-slim`, `25.3-slim`, `25-slim`](https://github.com/erlang/docker-erlang-otp/blob/ed3c77d4426badd6646abb7aff04d38612918848/25/slim/Dockerfile)
+-	[`25.3.2.21-slim`, `25.3.2-slim`, `25.3-slim`, `25-slim`](https://github.com/erlang/docker-erlang-otp/blob/6af42fc8698433a3f732ebb793b963bd3d2caf43/25/slim/Dockerfile)
 
--	[`25.3.2.21-alpine`, `25.3.2-alpine`, `25.3-alpine`, `25-alpine`](https://github.com/erlang/docker-erlang-otp/blob/ed3c77d4426badd6646abb7aff04d38612918848/25/alpine/Dockerfile)
+-	[`25.3.2.21-alpine`, `25.3.2-alpine`, `25.3-alpine`, `25-alpine`](https://github.com/erlang/docker-erlang-otp/blob/5c0a7956e328ab5f22b1eedd27ebb0d87758b3fd/25/alpine/Dockerfile)
 
--	[`24.3.4.17`, `24.3.4`, `24.3`, `24`](https://github.com/erlang/docker-erlang-otp/blob/c7e3d58244259ec45bd0b84df7287096d9833d19/24/Dockerfile)
+-	[`24.3.4.17`, `24.3.4`, `24.3`, `24`](https://github.com/erlang/docker-erlang-otp/blob/6af42fc8698433a3f732ebb793b963bd3d2caf43/24/Dockerfile)
 
--	[`24.3.4.17-slim`, `24.3.4-slim`, `24.3-slim`, `24-slim`](https://github.com/erlang/docker-erlang-otp/blob/c7e3d58244259ec45bd0b84df7287096d9833d19/24/slim/Dockerfile)
+-	[`24.3.4.17-slim`, `24.3.4-slim`, `24.3-slim`, `24-slim`](https://github.com/erlang/docker-erlang-otp/blob/6af42fc8698433a3f732ebb793b963bd3d2caf43/24/slim/Dockerfile)
 
--	[`24.3.4.17-alpine`, `24.3.4-alpine`, `24.3-alpine`, `24-alpine`](https://github.com/erlang/docker-erlang-otp/blob/31b38022c405588392cfb37ff4ccb0cff92873ea/24/alpine/Dockerfile)
+-	[`24.3.4.17-alpine`, `24.3.4-alpine`, `24.3-alpine`, `24-alpine`](https://github.com/erlang/docker-erlang-otp/blob/5c0a7956e328ab5f22b1eedd27ebb0d87758b3fd/24/alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/erlang/docker-erlang-otp/issues](https://github.com/erlang/docker-erlang-otp/issues?q=)
+	[https://github.com/erlang/docker-erlang-otp/issues](https://github.com/erlang/docker-erlang-otp/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
-	[`amd64`](https://hub.docker.com/r/amd64/erlang/), [`arm32v5`](https://hub.docker.com/r/arm32v5/erlang/), [`arm32v7`](https://hub.docker.com/r/arm32v7/erlang/), [`arm64v8`](https://hub.docker.com/r/arm64v8/erlang/), [`i386`](https://hub.docker.com/r/i386/erlang/), [`mips64le`](https://hub.docker.com/r/mips64le/erlang/), [`ppc64le`](https://hub.docker.com/r/ppc64le/erlang/), [`s390x`](https://hub.docker.com/r/s390x/erlang/)
+	[`amd64`](https://hub.docker.com/r/amd64/erlang/), [`arm32v5`](https://hub.docker.com/r/arm32v5/erlang/), [`arm32v7`](https://hub.docker.com/r/arm32v7/erlang/), [`arm64v8`](https://hub.docker.com/r/arm64v8/erlang/), [`i386`](https://hub.docker.com/r/i386/erlang/), [`ppc64le`](https://hub.docker.com/r/ppc64le/erlang/), [`s390x`](https://hub.docker.com/r/s390x/erlang/)
 
 -	**Published image artifact details**:  
 	[repo-info repo's `repos/erlang/` directory](https://github.com/docker-library/repo-info/blob/master/repos/erlang) ([history](https://github.com/docker-library/repo-info/commits/master/repos/erlang))  

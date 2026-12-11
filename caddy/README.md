@@ -28,50 +28,50 @@ WARNING:
 
 ## Simple Tags
 
--	[`2.11.2-alpine`, `2.11-alpine`, `2-alpine`, `alpine`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/alpine/Dockerfile)
+-	[`2.11.9-alpine`, `2.11-alpine`, `2-alpine`, `alpine`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/alpine/Dockerfile)
 
--	[`2.11.2-builder-alpine`, `2.11-builder-alpine`, `2-builder-alpine`, `builder-alpine`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/builder/Dockerfile)
+-	[`2.11.9-builder-alpine`, `2.11-builder-alpine`, `2-builder-alpine`, `builder-alpine`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/builder/Dockerfile)
 
--	[`2.11.2-windowsservercore-ltsc2022`, `2.11-windowsservercore-ltsc2022`, `2-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows/ltsc2022/Dockerfile)
+-	[`2.11.9-windowsservercore-ltsc2022`, `2.11-windowsservercore-ltsc2022`, `2-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows/ltsc2022/Dockerfile)
 
--	[`2.11.2-windowsservercore-ltsc2025`, `2.11-windowsservercore-ltsc2025`, `2-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows/ltsc2025/Dockerfile)
+-	[`2.11.9-windowsservercore-ltsc2025`, `2.11-windowsservercore-ltsc2025`, `2-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows/ltsc2025/Dockerfile)
 
--	[`2.11.2-nanoserver-ltsc2022`, `2.11-nanoserver-ltsc2022`, `2-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-nanoserver/ltsc2022/Dockerfile)
+-	[`2.11.9-nanoserver-ltsc2022`, `2.11-nanoserver-ltsc2022`, `2-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-nanoserver/ltsc2022/Dockerfile)
 
--	[`2.11.2-nanoserver-ltsc2025`, `2.11-nanoserver-ltsc2025`, `2-nanoserver-ltsc2025`, `nanoserver-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-nanoserver/ltsc2025/Dockerfile)
+-	[`2.11.9-nanoserver-ltsc2025`, `2.11-nanoserver-ltsc2025`, `2-nanoserver-ltsc2025`, `nanoserver-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-nanoserver/ltsc2025/Dockerfile)
 
--	[`2.11.2-builder-windowsservercore-ltsc2022`, `2.11-builder-windowsservercore-ltsc2022`, `2-builder-windowsservercore-ltsc2022`, `builder-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-builder/ltsc2022/Dockerfile)
+-	[`2.11.9-builder-windowsservercore-ltsc2022`, `2.11-builder-windowsservercore-ltsc2022`, `2-builder-windowsservercore-ltsc2022`, `builder-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-builder/ltsc2022/Dockerfile)
 
--	[`2.11.2-builder-windowsservercore-ltsc2025`, `2.11-builder-windowsservercore-ltsc2025`, `2-builder-windowsservercore-ltsc2025`, `builder-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-builder/ltsc2025/Dockerfile)
+-	[`2.11.9-builder-windowsservercore-ltsc2025`, `2.11-builder-windowsservercore-ltsc2025`, `2-builder-windowsservercore-ltsc2025`, `builder-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-builder/ltsc2025/Dockerfile)
 
 ## Shared Tags
 
--	`2.11.2`, `2.11`, `2`, `latest`:
+-	`2.11.9`, `2.11`, `2`, `latest`:
 
-	-	[`2.11.2-alpine`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/alpine/Dockerfile)
-	-	[`2.11.2-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows/ltsc2022/Dockerfile)
-	-	[`2.11.2-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows/ltsc2025/Dockerfile)
+	-	[`2.11.9-alpine`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/alpine/Dockerfile)
+	-	[`2.11.9-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows/ltsc2022/Dockerfile)
+	-	[`2.11.9-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows/ltsc2025/Dockerfile)
 
--	`2.11.2-builder`, `2.11-builder`, `2-builder`, `builder`:
+-	`2.11.9-builder`, `2.11-builder`, `2-builder`, `builder`:
 
-	-	[`2.11.2-builder-alpine`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/builder/Dockerfile)
-	-	[`2.11.2-builder-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-builder/ltsc2022/Dockerfile)
-	-	[`2.11.2-builder-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-builder/ltsc2025/Dockerfile)
+	-	[`2.11.9-builder-alpine`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/builder/Dockerfile)
+	-	[`2.11.9-builder-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-builder/ltsc2022/Dockerfile)
+	-	[`2.11.9-builder-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-builder/ltsc2025/Dockerfile)
 
--	`2.11.2-windowsservercore`, `2.11-windowsservercore`, `2-windowsservercore`, `windowsservercore`:
+-	`2.11.9-windowsservercore`, `2.11-windowsservercore`, `2-windowsservercore`, `windowsservercore`:
 
-	-	[`2.11.2-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows/ltsc2022/Dockerfile)
-	-	[`2.11.2-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows/ltsc2025/Dockerfile)
+	-	[`2.11.9-windowsservercore-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows/ltsc2022/Dockerfile)
+	-	[`2.11.9-windowsservercore-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows/ltsc2025/Dockerfile)
 
--	`2.11.2-nanoserver`, `2.11-nanoserver`, `2-nanoserver`, `nanoserver`:
+-	`2.11.9-nanoserver`, `2.11-nanoserver`, `2-nanoserver`, `nanoserver`:
 
-	-	[`2.11.2-nanoserver-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-nanoserver/ltsc2022/Dockerfile)
-	-	[`2.11.2-nanoserver-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/03d78cdcd835a384ab5567ea2a5ffa022ce3ec3b/2.11/windows-nanoserver/ltsc2025/Dockerfile)
+	-	[`2.11.9-nanoserver-ltsc2022`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-nanoserver/ltsc2022/Dockerfile)
+	-	[`2.11.9-nanoserver-ltsc2025`](https://github.com/caddyserver/caddy-docker/blob/d322e6686bbce5622d98a04c84fadd43b5eb8c58/2.11/windows-nanoserver/ltsc2025/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/caddyserver/caddy-docker/issues](https://github.com/caddyserver/caddy-docker/issues?q=)
+	[https://github.com/caddyserver/caddy-docker/issues](https://github.com/caddyserver/caddy-docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/caddy/), [`arm32v6`](https://hub.docker.com/r/arm32v6/caddy/), [`arm32v7`](https://hub.docker.com/r/arm32v7/caddy/), [`arm64v8`](https://hub.docker.com/r/arm64v8/caddy/), [`ppc64le`](https://hub.docker.com/r/ppc64le/caddy/), [`riscv64`](https://hub.docker.com/r/riscv64/caddy/), [`s390x`](https://hub.docker.com/r/s390x/caddy/), [`windows-amd64`](https://hub.docker.com/r/winamd64/caddy/)

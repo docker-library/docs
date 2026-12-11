@@ -24,34 +24,58 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.1.0-php8.3-apache`, `6.1-php8.3-apache`, `6-php8.3-apache`, `php8.3-apache`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/6.1/php8.3/apache/Dockerfile)
+-	[`6.2.2-php8.3-apache`, `6.2-php8.3-apache`, `6-php8.3-apache`, `php8.3-apache`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.3/apache/Dockerfile)
 
--	[`6.1.0-php8.3-fpm-alpine`, `6.1-php8.3-fpm-alpine`, `6-php8.3-fpm-alpine`, `php8.3-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/6.1/php8.3/fpm-alpine/Dockerfile)
+-	[`6.2.2-php8.3-apache-dev`, `6.2-php8.3-apache-dev`, `6-php8.3-apache-dev`, `php8.3-apache-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.3/apache-dev/Dockerfile)
 
--	[`6.1.0-php8.3-fpm`, `6.1-php8.3-fpm`, `6-php8.3-fpm`, `php8.3-fpm`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/6.1/php8.3/fpm/Dockerfile)
+-	[`6.2.2-php8.3-fpm-alpine`, `6.2-php8.3-fpm-alpine`, `6-php8.3-fpm-alpine`, `php8.3-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.3/fpm-alpine/Dockerfile)
 
--	[`6.1.0`, `6.1`, `6`, `latest`, `6.1.0-apache`, `6.1-apache`, `6-apache`, `apache`, `6.1.0-php8.4`, `6.1-php8.4`, `6-php8.4`, `php8.4`, `6.1.0-php8.4-apache`, `6.1-php8.4-apache`, `6-php8.4-apache`, `php8.4-apache`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/6.1/php8.4/apache/Dockerfile)
+-	[`6.2.2-php8.3-fpm-alpine-dev`, `6.2-php8.3-fpm-alpine-dev`, `6-php8.3-fpm-alpine-dev`, `php8.3-fpm-alpine-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.3/fpm-alpine-dev/Dockerfile)
 
--	[`6.1.0-php8.4-fpm-alpine`, `6.1-php8.4-fpm-alpine`, `6-php8.4-fpm-alpine`, `php8.4-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/6.1/php8.4/fpm-alpine/Dockerfile)
+-	[`6.2.2-php8.3-fpm`, `6.2-php8.3-fpm`, `6-php8.3-fpm`, `php8.3-fpm`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.3/fpm/Dockerfile)
 
--	[`6.1.0-php8.4-fpm`, `6.1-php8.4-fpm`, `6-php8.4-fpm`, `php8.4-fpm`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/6.1/php8.4/fpm/Dockerfile)
+-	[`6.2.2-php8.3-fpm-dev`, `6.2-php8.3-fpm-dev`, `6-php8.3-fpm-dev`, `php8.3-fpm-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.3/fpm-dev/Dockerfile)
 
--	[`5.4.5-php8.2-apache`, `5.4-php8.2-apache`, `5-php8.2-apache`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/5.4/php8.2/apache/Dockerfile)
+-	[`6.2.2`, `6.2`, `6`, `latest`, `6.2.2-apache`, `6.2-apache`, `6-apache`, `apache`, `6.2.2-php8.4`, `6.2-php8.4`, `6-php8.4`, `php8.4`, `6.2.2-php8.4-apache`, `6.2-php8.4-apache`, `6-php8.4-apache`, `php8.4-apache`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.4/apache/Dockerfile)
 
--	[`5.4.5-php8.2-fpm-alpine`, `5.4-php8.2-fpm-alpine`, `5-php8.2-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/5.4/php8.2/fpm-alpine/Dockerfile)
+-	[`6.2.2-dev`, `6.2-dev`, `6-dev`, `6.2.2-apache-dev`, `6.2-apache-dev`, `6-apache-dev`, `apache-dev`, `6.2.2-php8.4-dev`, `6.2-php8.4-dev`, `6-php8.4-dev`, `php8.4-dev`, `6.2.2-php8.4-apache-dev`, `6.2-php8.4-apache-dev`, `6-php8.4-apache-dev`, `php8.4-apache-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.4/apache-dev/Dockerfile)
 
--	[`5.4.5-php8.2-fpm`, `5.4-php8.2-fpm`, `5-php8.2-fpm`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/5.4/php8.2/fpm/Dockerfile)
+-	[`6.2.2-php8.4-fpm-alpine`, `6.2-php8.4-fpm-alpine`, `6-php8.4-fpm-alpine`, `php8.4-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.4/fpm-alpine/Dockerfile)
 
--	[`5.4.5`, `5.4`, `5`, `5.4.5-apache`, `5.4-apache`, `5-apache`, `5.4.5-php8.3`, `5.4-php8.3`, `5-php8.3`, `5.4.5-php8.3-apache`, `5.4-php8.3-apache`, `5-php8.3-apache`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/5.4/php8.3/apache/Dockerfile)
+-	[`6.2.2-php8.4-fpm-alpine-dev`, `6.2-php8.4-fpm-alpine-dev`, `6-php8.4-fpm-alpine-dev`, `php8.4-fpm-alpine-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.4/fpm-alpine-dev/Dockerfile)
 
--	[`5.4.5-php8.3-fpm-alpine`, `5.4-php8.3-fpm-alpine`, `5-php8.3-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/5.4/php8.3/fpm-alpine/Dockerfile)
+-	[`6.2.2-php8.4-fpm`, `6.2-php8.4-fpm`, `6-php8.4-fpm`, `php8.4-fpm`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.4/fpm/Dockerfile)
 
--	[`5.4.5-php8.3-fpm`, `5.4-php8.3-fpm`, `5-php8.3-fpm`](https://github.com/joomla-docker/docker-joomla/blob/562e0feb6f118eb87010ece972df7c720ab8a6a5/5.4/php8.3/fpm/Dockerfile)
+-	[`6.2.2-php8.4-fpm-dev`, `6.2-php8.4-fpm-dev`, `6-php8.4-fpm-dev`, `php8.4-fpm-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.4/fpm-dev/Dockerfile)
+
+-	[`6.2.2-php8.5-apache`, `6.2-php8.5-apache`, `6-php8.5-apache`, `php8.5-apache`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.5/apache/Dockerfile)
+
+-	[`6.2.2-php8.5-apache-dev`, `6.2-php8.5-apache-dev`, `6-php8.5-apache-dev`, `php8.5-apache-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.5/apache-dev/Dockerfile)
+
+-	[`6.2.2-php8.5-fpm-alpine`, `6.2-php8.5-fpm-alpine`, `6-php8.5-fpm-alpine`, `php8.5-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.5/fpm-alpine/Dockerfile)
+
+-	[`6.2.2-php8.5-fpm-alpine-dev`, `6.2-php8.5-fpm-alpine-dev`, `6-php8.5-fpm-alpine-dev`, `php8.5-fpm-alpine-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.5/fpm-alpine-dev/Dockerfile)
+
+-	[`6.2.2-php8.5-fpm`, `6.2-php8.5-fpm`, `6-php8.5-fpm`, `php8.5-fpm`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.5/fpm/Dockerfile)
+
+-	[`6.2.2-php8.5-fpm-dev`, `6.2-php8.5-fpm-dev`, `6-php8.5-fpm-dev`, `php8.5-fpm-dev`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/6.2/stable/php8.5/fpm-dev/Dockerfile)
+
+-	[`5.4.12-php8.2-apache`, `5.4-php8.2-apache`, `5-php8.2-apache`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/5.4/stable/php8.2/apache/Dockerfile)
+
+-	[`5.4.12-php8.2-fpm-alpine`, `5.4-php8.2-fpm-alpine`, `5-php8.2-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/5.4/stable/php8.2/fpm-alpine/Dockerfile)
+
+-	[`5.4.12-php8.2-fpm`, `5.4-php8.2-fpm`, `5-php8.2-fpm`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/5.4/stable/php8.2/fpm/Dockerfile)
+
+-	[`5.4.12`, `5.4`, `5`, `5.4.12-apache`, `5.4-apache`, `5-apache`, `5.4.12-php8.3`, `5.4-php8.3`, `5-php8.3`, `5.4.12-php8.3-apache`, `5.4-php8.3-apache`, `5-php8.3-apache`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/5.4/stable/php8.3/apache/Dockerfile)
+
+-	[`5.4.12-php8.3-fpm-alpine`, `5.4-php8.3-fpm-alpine`, `5-php8.3-fpm-alpine`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/5.4/stable/php8.3/fpm-alpine/Dockerfile)
+
+-	[`5.4.12-php8.3-fpm`, `5.4-php8.3-fpm`, `5-php8.3-fpm`](https://github.com/joomla-docker/docker-joomla/blob/c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3/images/5.4/stable/php8.3/fpm/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/joomla-docker/docker-joomla/issues](https://github.com/joomla-docker/docker-joomla/issues?q=)
+	[https://github.com/joomla-docker/docker-joomla/issues](https://github.com/joomla-docker/docker-joomla/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/joomla/), [`arm32v5`](https://hub.docker.com/r/arm32v5/joomla/), [`arm32v6`](https://hub.docker.com/r/arm32v6/joomla/), [`arm32v7`](https://hub.docker.com/r/arm32v7/joomla/), [`arm64v8`](https://hub.docker.com/r/arm64v8/joomla/), [`i386`](https://hub.docker.com/r/i386/joomla/), [`ppc64le`](https://hub.docker.com/r/ppc64le/joomla/), [`riscv64`](https://hub.docker.com/r/riscv64/joomla/), [`s390x`](https://hub.docker.com/r/s390x/joomla/)

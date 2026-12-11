@@ -24,14 +24,14 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.11.6-sdk`, `3.11-sdk`, `3-sdk`, `stable-sdk`, `sdk`, `3.11.6`, `3.11`, `3`, `stable`, `latest`](https://github.com/dart-lang/dart-docker/blob/024ebfe49bccf2d2f62f5c699d3cc8e5cda8f2a2/stable/trixie/Dockerfile)
+-	[`3.14.3-sdk`, `3.14-sdk`, `3-sdk`, `stable-sdk`, `sdk`, `3.14.3`, `3.14`, `3`, `stable`, `latest`](https://github.com/dart-lang/dart-docker/blob/eebdd6157e8428df5a23f8c0f6f0ad88333b5ce1/stable/trixie/Dockerfile)
 
--	[`3.13.0-103.1.beta-sdk`, `beta-sdk`, `3.13.0-103.1.beta`, `beta`](https://github.com/dart-lang/dart-docker/blob/024ebfe49bccf2d2f62f5c699d3cc8e5cda8f2a2/beta/trixie/Dockerfile)
+-	[`3.15.0-118.1.beta-sdk`, `beta-sdk`, `3.15.0-118.1.beta`, `beta`](https://github.com/dart-lang/dart-docker/blob/eebdd6157e8428df5a23f8c0f6f0ad88333b5ce1/beta/trixie/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/dart-lang/dart-docker/issues](https://github.com/dart-lang/dart-docker/issues?q=)
+	[https://github.com/dart-lang/dart-docker/issues](https://github.com/dart-lang/dart-docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/dart/), [`arm32v7`](https://hub.docker.com/r/arm32v7/dart/), [`arm64v8`](https://hub.docker.com/r/arm64v8/dart/), [`riscv64`](https://hub.docker.com/r/riscv64/dart/)

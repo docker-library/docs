@@ -24,41 +24,49 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.8-m03`, `8.8-m03-trixie`](https://github.com/redis/docker-library-redis/blob/47b5cf675aac356867239fae932a7871768ec020/debian/Dockerfile)
+-	[`8.12.2`, `8.12`, `8`, `8.12.2-trixie`, `8.12-trixie`, `8-trixie`, `latest`, `trixie`](https://github.com/redis/docker-library-redis/blob/ae96fe2ac06329a341cbb410ee722c05b4061566/debian/Dockerfile)
 
--	[`8.8-m03-alpine`, `8.8-m03-alpine3.23`](https://github.com/redis/docker-library-redis/blob/47b5cf675aac356867239fae932a7871768ec020/alpine/Dockerfile)
+-	[`8.12.2-alpine`, `8.12-alpine`, `8-alpine`, `8.12.2-alpine3.23`, `8.12-alpine3.23`, `8-alpine3.23`, `alpine`, `alpine3.23`](https://github.com/redis/docker-library-redis/blob/ae96fe2ac06329a341cbb410ee722c05b4061566/alpine/Dockerfile)
 
--	[`8.6.3`, `8.6`, `8`, `8.6.3-trixie`, `8.6-trixie`, `8-trixie`, `latest`, `trixie`](https://github.com/redis/docker-library-redis/blob/0e8b375a38d5b818b5baf23372e395ff8ee99d8e/debian/Dockerfile)
+-	[`8.10.5`, `8.10`, `8.10.5-trixie`, `8.10-trixie`](https://github.com/redis/docker-library-redis/blob/dff98552f09f1172d401113cf0c8765b3ae83384/debian/Dockerfile)
 
--	[`8.6.3-alpine`, `8.6-alpine`, `8-alpine`, `8.6.3-alpine3.23`, `8.6-alpine3.23`, `8-alpine3.23`, `alpine`, `alpine3.23`](https://github.com/redis/docker-library-redis/blob/0e8b375a38d5b818b5baf23372e395ff8ee99d8e/alpine/Dockerfile)
+-	[`8.10.5-alpine`, `8.10-alpine`, `8.10.5-alpine3.23`, `8.10-alpine3.23`](https://github.com/redis/docker-library-redis/blob/dff98552f09f1172d401113cf0c8765b3ae83384/alpine/Dockerfile)
 
--	[`8.4.3`, `8.4`, `8.4.3-trixie`, `8.4-trixie`](https://github.com/redis/docker-library-redis/blob/5d4599c7c6c1a8cce4f7863f960315ba825e3020/debian/Dockerfile)
+-	[`8.8.6`, `8.8`, `8.8.6-trixie`, `8.8-trixie`](https://github.com/redis/docker-library-redis/blob/67a898bddd64feb37afcb74e175b20f8262c2289/debian/Dockerfile)
 
--	[`8.4.3-alpine`, `8.4-alpine`, `8.4.3-alpine3.22`, `8.4-alpine3.22`](https://github.com/redis/docker-library-redis/blob/5d4599c7c6c1a8cce4f7863f960315ba825e3020/alpine/Dockerfile)
+-	[`8.8.6-alpine`, `8.8-alpine`, `8.8.6-alpine3.23`, `8.8-alpine3.23`](https://github.com/redis/docker-library-redis/blob/67a898bddd64feb37afcb74e175b20f8262c2289/alpine/Dockerfile)
 
--	[`8.2.6`, `8.2`, `8.2.6-bookworm`, `8.2-bookworm`](https://github.com/redis/docker-library-redis/blob/8f9c996974573b6031d867a49ec1d46e4e94e9e2/debian/Dockerfile)
+-	[`8.6.10`, `8.6`, `8.6.10-trixie`, `8.6-trixie`](https://github.com/redis/docker-library-redis/blob/fa8c112e4975eca93490c628b16ee99428f8bb46/debian/Dockerfile)
 
--	[`8.2.6-alpine`, `8.2-alpine`, `8.2.6-alpine3.22`, `8.2-alpine3.22`](https://github.com/redis/docker-library-redis/blob/8f9c996974573b6031d867a49ec1d46e4e94e9e2/alpine/Dockerfile)
+-	[`8.6.10-alpine`, `8.6-alpine`, `8.6.10-alpine3.23`, `8.6-alpine3.23`](https://github.com/redis/docker-library-redis/blob/fa8c112e4975eca93490c628b16ee99428f8bb46/alpine/Dockerfile)
 
--	[`7.4.9`, `7.4`, `7`, `7.4.9-bookworm`, `7.4-bookworm`, `7-bookworm`](https://github.com/redis/docker-library-redis/blob/2b76f51f4af2f8586e137c49c55bfedb41d6751c/debian/Dockerfile)
+-	[`8.4.10`, `8.4`, `8.4.10-trixie`, `8.4-trixie`](https://github.com/redis/docker-library-redis/blob/3dbecc5265ed25485c7abdcc9dee7be5fd793127/debian/Dockerfile)
 
--	[`7.4.9-alpine`, `7.4-alpine`, `7-alpine`, `7.4.9-alpine3.21`, `7.4-alpine3.21`, `7-alpine3.21`](https://github.com/redis/docker-library-redis/blob/2b76f51f4af2f8586e137c49c55bfedb41d6751c/alpine/Dockerfile)
+-	[`8.4.10-alpine`, `8.4-alpine`, `8.4.10-alpine3.22`, `8.4-alpine3.22`, `8-alpine3.22`, `alpine3.22`](https://github.com/redis/docker-library-redis/blob/3dbecc5265ed25485c7abdcc9dee7be5fd793127/alpine/Dockerfile)
 
--	[`7.2.14`, `7.2`, `7.2.14-bookworm`, `7.2-bookworm`](https://github.com/redis/docker-library-redis/blob/0a362f52c58445de1faf950919711fd1afab319a/debian/Dockerfile)
+-	[`8.2.13`, `8.2`, `8.2.13-bookworm`, `8.2-bookworm`, `8-bookworm`, `bookworm`](https://github.com/redis/docker-library-redis/blob/5957de048ebc5574b2ab20b2a87f835c2bcb8fa1/debian/Dockerfile)
 
--	[`7.2.14-alpine`, `7.2-alpine`, `7.2.14-alpine3.21`, `7.2-alpine3.21`](https://github.com/redis/docker-library-redis/blob/0a362f52c58445de1faf950919711fd1afab319a/alpine/Dockerfile)
+-	[`8.2.13-alpine`, `8.2-alpine`, `8.2.13-alpine3.22`, `8.2-alpine3.22`](https://github.com/redis/docker-library-redis/blob/5957de048ebc5574b2ab20b2a87f835c2bcb8fa1/alpine/Dockerfile)
 
--	[`6.2.22`, `6.2`, `6`, `6.2.22-bookworm`, `6.2-bookworm`, `6-bookworm`](https://github.com/redis/docker-library-redis/blob/2598ca399aad20a20058ba8d043f4ac54207d994/debian/Dockerfile)
+-	[`7.4.12`, `7.4`, `7`, `7.4.12-bookworm`, `7.4-bookworm`, `7-bookworm`](https://github.com/redis/docker-library-redis/blob/346d38e447b5f2266de15081b60f952448c93594/debian/Dockerfile)
 
--	[`6.2.22-alpine`, `6.2-alpine`, `6-alpine`, `6.2.22-alpine3.21`, `6.2-alpine3.21`, `6-alpine3.21`](https://github.com/redis/docker-library-redis/blob/2598ca399aad20a20058ba8d043f4ac54207d994/alpine/Dockerfile)
+-	[`7.4.12-alpine`, `7.4-alpine`, `7-alpine`, `7.4.12-alpine3.22`, `7.4-alpine3.22`, `7-alpine3.22`](https://github.com/redis/docker-library-redis/blob/346d38e447b5f2266de15081b60f952448c93594/alpine/Dockerfile)
+
+-	[`7.2.17`, `7.2`, `7.2.17-bookworm`, `7.2-bookworm`](https://github.com/redis/docker-library-redis/blob/f40d1b25dbd4ab13868e764644d5e7298b3440c8/debian/Dockerfile)
+
+-	[`7.2.17-alpine`, `7.2-alpine`, `7.2.17-alpine3.22`, `7.2-alpine3.22`](https://github.com/redis/docker-library-redis/blob/f40d1b25dbd4ab13868e764644d5e7298b3440c8/alpine/Dockerfile)
+
+-	[`6.2.24`, `6.2`, `6`, `6.2.24-bookworm`, `6.2-bookworm`, `6-bookworm`](https://github.com/redis/docker-library-redis/blob/d7e6fa4aed5f32798da5fbb59fc5028bdeaec137/debian/Dockerfile)
+
+-	[`6.2.24-alpine`, `6.2-alpine`, `6-alpine`, `6.2.24-alpine3.22`, `6.2-alpine3.22`, `6-alpine3.22`](https://github.com/redis/docker-library-redis/blob/d7e6fa4aed5f32798da5fbb59fc5028bdeaec137/alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/redis/docker-library-redis/issues](https://github.com/redis/docker-library-redis/issues?q=)
+	[https://github.com/redis/docker-library-redis/issues](https://github.com/redis/docker-library-redis/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
-	[`amd64`](https://hub.docker.com/r/amd64/redis/), [`arm32v5`](https://hub.docker.com/r/arm32v5/redis/), [`arm32v6`](https://hub.docker.com/r/arm32v6/redis/), [`arm32v7`](https://hub.docker.com/r/arm32v7/redis/), [`arm64v8`](https://hub.docker.com/r/arm64v8/redis/), [`i386`](https://hub.docker.com/r/i386/redis/), [`mips64le`](https://hub.docker.com/r/mips64le/redis/), [`ppc64le`](https://hub.docker.com/r/ppc64le/redis/), [`riscv64`](https://hub.docker.com/r/riscv64/redis/), [`s390x`](https://hub.docker.com/r/s390x/redis/)
+	[`amd64`](https://hub.docker.com/r/amd64/redis/), [`arm32v5`](https://hub.docker.com/r/arm32v5/redis/), [`arm32v6`](https://hub.docker.com/r/arm32v6/redis/), [`arm32v7`](https://hub.docker.com/r/arm32v7/redis/), [`arm64v8`](https://hub.docker.com/r/arm64v8/redis/), [`i386`](https://hub.docker.com/r/i386/redis/), [`ppc64le`](https://hub.docker.com/r/ppc64le/redis/), [`riscv64`](https://hub.docker.com/r/riscv64/redis/), [`s390x`](https://hub.docker.com/r/s390x/redis/)
 
 -	**Published image artifact details**:  
 	[repo-info repo's `repos/redis/` directory](https://github.com/docker-library/repo-info/blob/master/repos/redis) ([history](https://github.com/docker-library/repo-info/commits/master/repos/redis))  
@@ -150,6 +158,16 @@ $ docker run -v /myredis/conf:/usr/local/etc/redis --name myredis redis redis-se
 Where `/myredis/conf/` is a local directory containing your `redis.conf` file. Using this method means that there is no need for you to have a Dockerfile for your redis container.
 
 The mapped directory should be writable, as depending on the configuration and mode of operation, Redis may need to create additional configuration files or rewrite existing ones.
+
+### CONFIG REWRITE behavior
+
+Starting with image version 8.12-rc2, pass `--config-rewrite-source-aware yes` directly to `redis-server` to prevent `CONFIG REWRITE` from copying command-line settings and unchanged settings from included files into the main `redis.conf`. In particular, this prevents [duplicate module loading on restart](https://github.com/redis/redis/issues/14178).
+
+```console
+$ docker run -v /myredis/conf:/usr/local/etc/redis --name myredis redis:8.12-rc2 redis-server /usr/local/etc/redis/redis.conf --config-rewrite-source-aware yes
+```
+
+Redis’s [`config-rewrite-source-aware`](https://github.com/redis/redis/pull/16009) option is experimental. This behavior is expected to become the default in the next major release.
 
 # Image Variants
 

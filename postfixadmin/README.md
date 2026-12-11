@@ -24,16 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`4.0.1-apache`, `4.0-apache`, `4-apache`, `apache`, `4.0.1`, `4.0`, `4`, `latest`](https://github.com/postfixadmin/docker/blob/f7a67465b3b4a6b930cc98be5d04cdad2292609a/apache/Dockerfile)
+-	[`4.0.7-apache`, `4.0-apache`, `4-apache`, `apache`, `4.0.7`, `4.0`, `4`, `latest`](https://github.com/postfixadmin/docker/blob/e6593a6d5a11963690e3b34369b26fb876e6de37/apache/Dockerfile)
 
--	[`4.0.1-fpm`, `4.0-fpm`, `4-fpm`, `fpm`](https://github.com/postfixadmin/docker/blob/f7a67465b3b4a6b930cc98be5d04cdad2292609a/fpm/Dockerfile)
+-	[`4.0.7-fpm`, `4.0-fpm`, `4-fpm`, `fpm`](https://github.com/postfixadmin/docker/blob/e6593a6d5a11963690e3b34369b26fb876e6de37/fpm/Dockerfile)
 
--	[`4.0.1-fpm-alpine`, `4.0-fpm-alpine`, `4-fpm-alpine`, `fpm-alpine`](https://github.com/postfixadmin/docker/blob/f7a67465b3b4a6b930cc98be5d04cdad2292609a/fpm-alpine/Dockerfile)
+-	[`4.0.7-fpm-alpine`, `4.0-fpm-alpine`, `4-fpm-alpine`, `fpm-alpine`](https://github.com/postfixadmin/docker/blob/e6593a6d5a11963690e3b34369b26fb876e6de37/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/postfixadmin/docker/issues](https://github.com/postfixadmin/docker/issues?q=)
+	[https://github.com/postfixadmin/docker/issues](https://github.com/postfixadmin/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/postfixadmin/), [`arm32v6`](https://hub.docker.com/r/arm32v6/postfixadmin/), [`arm32v7`](https://hub.docker.com/r/arm32v7/postfixadmin/), [`arm64v8`](https://hub.docker.com/r/arm64v8/postfixadmin/), [`i386`](https://hub.docker.com/r/i386/postfixadmin/), [`ppc64le`](https://hub.docker.com/r/ppc64le/postfixadmin/), [`riscv64`](https://hub.docker.com/r/riscv64/postfixadmin/), [`s390x`](https://hub.docker.com/r/s390x/postfixadmin/)

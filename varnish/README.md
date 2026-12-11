@@ -24,18 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`fresh`, `9.0.1`, `9`, `9.0`, `latest`](https://github.com/varnish/docker-varnish/blob/29c77e93eaf363a1353c3d39ef170ca1dc559f87/fresh/debian/Dockerfile)
+-	[`fresh`, `latest`, `9.1.0-2`, `9.1.0`, `9.1`, `9`](https://github.com/varnish/docker-varnish/blob/c92a4a8c429093f26b6370e3e417e9bf5709426f/fresh/debian/Dockerfile)
 
--	[`old`, `8.0.1`, `8`, `8.0`](https://github.com/varnish/docker-varnish/blob/86705c07fadc4d579a6104250f958e493b4699a6/old/debian/Dockerfile)
+-	[`old`, `9.0.4-5`, `9.0.4`, `9.0`](https://github.com/varnish/docker-varnish/blob/bbf9c9fc658b1c61da64e1bfe82a50b20d4e66b5/old/debian/Dockerfile)
 
--	[`old-alpine`, `8.0.1-alpine`, `8-alpine`, `8.0-alpine`](https://github.com/varnish/docker-varnish/blob/86705c07fadc4d579a6104250f958e493b4699a6/old/alpine/Dockerfile)
-
--	[`stable`, `6.0.17`, `6.0`](https://github.com/varnish/docker-varnish/blob/e049c0a37dec0db6f81bbab0aba45f8f238bd0f1/stable/debian/Dockerfile)
+-	[`stable`](https://github.com/varnish/docker-varnish/blob/cef3cc6aef8841c9d104f8f9d94320933ec93146/stable/debian/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/varnish/docker-varnish/issues](https://github.com/varnish/docker-varnish/issues?q=)
+	[https://github.com/varnish/docker-varnish/issues](https://github.com/varnish/docker-varnish/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/varnish/), [`arm64v8`](https://hub.docker.com/r/arm64v8/varnish/)
@@ -221,7 +219,11 @@ This can notably be used to extract logs using [varnishncsa or varnishlog](https
 
 ## Vmods
 
-The docker image is built with a collection of "`VCL` modules" or "vmods" that extend Varnish capability. We've already covered `vmod-fileserver` (file backend) and `vmod-reqwest` (dynamic backends), but more are available and can be used in your custom `VCL` with `import <vmod_name>`. Please refer to the documentation of each vmod for more information.
+The docker image is built with a collection of "`VCL` modules" or "vmods" that extend Varnish capability.
+
+We've already covered `vmod-fileserver` (file backend) and `vmod-reqwest` (dynamic backends), but more are available and can be used in your custom `VCL` with `import <vmod_name>`. Please refer to the documentation of each vmod for more information.
+
+The full list can be found on the [varnish/pkg-varnish-cache repository on github](https://github.com/varnish/pkg-varnish-cache).
 
 # ulimit and tmpfs notes
 
@@ -229,22 +231,6 @@ Varnish uses [memory-mapped files](https://docs.varnish-software.com/varnish-ent
 
 -	mount the working directory as `tmpfs` to make sure disk I/O isn't a bottleneck; that's what the `--tmpfs` switch does
 -	allow Varnish to lock those memory-mapped files so they aren't paged out by the kernel; hence the `--ulimit` switch
-
-# Image Variants
-
-The `varnish` images come in many flavors, each designed for a specific use case.
-
-## `varnish:<version>`
-
-This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
-
-## `varnish:<version>-alpine`
-
-This image is based on the popular [Alpine Linux project](https://alpinelinux.org), available in [the `alpine` official image](https://hub.docker.com/_/alpine). Alpine Linux is much smaller than most distribution base images (~5MB), and thus leads to much slimmer images in general.
-
-This variant is useful when final image size being as small as possible is your primary concern. The main caveat to note is that it does use [musl libc](https://musl.libc.org) instead of [glibc and friends](https://www.etalabs.net/compare_libcs.html), so software will often run into issues depending on the depth of their libc requirements/assumptions. See [this Hacker News comment thread](https://news.ycombinator.com/item?id=10782897) for more discussion of the issues that might arise and some pro/con comparisons of using Alpine-based images.
-
-To minimize image size, it's uncommon for additional related tools (such as `git` or `bash`) to be included in Alpine-based images. Using this image as a base, add the things you need in your own Dockerfile (see the [`alpine` image description](https://hub.docker.com/_/alpine/) for examples of how to install packages if you are unfamiliar).
 
 # License
 

@@ -24,16 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`5.10.0-apache`, `5.10-apache`, `5-apache`, `apache`, `5.10.0`, `5.10`, `5`, `latest`](https://github.com/matomo-org/docker/blob/adb618afe1527cfed9655983fe79a6275b65ad1b/apache/Dockerfile)
+-	[`6.0.0-apache`, `6.0-apache`, `6-apache`, `apache`, `6.0.0`, `6.0`, `6`, `latest`](https://github.com/matomo-org/docker/blob/633baa9c26d3d0a0929b9317856f935ed23fa723/apache/Dockerfile)
 
--	[`5.10.0-fpm`, `5.10-fpm`, `5-fpm`, `fpm`](https://github.com/matomo-org/docker/blob/adb618afe1527cfed9655983fe79a6275b65ad1b/fpm/Dockerfile)
+-	[`6.0.0-fpm`, `6.0-fpm`, `6-fpm`, `fpm`](https://github.com/matomo-org/docker/blob/633baa9c26d3d0a0929b9317856f935ed23fa723/fpm/Dockerfile)
 
--	[`5.10.0-fpm-alpine`, `5.10-fpm-alpine`, `5-fpm-alpine`, `fpm-alpine`](https://github.com/matomo-org/docker/blob/adb618afe1527cfed9655983fe79a6275b65ad1b/fpm-alpine/Dockerfile)
+-	[`6.0.0-fpm-alpine`, `6.0-fpm-alpine`, `6-fpm-alpine`, `fpm-alpine`](https://github.com/matomo-org/docker/blob/633baa9c26d3d0a0929b9317856f935ed23fa723/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/matomo-org/docker/issues](https://github.com/matomo-org/docker/issues?q=)
+	[https://github.com/matomo-org/docker/issues](https://github.com/matomo-org/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/matomo/), [`arm32v5`](https://hub.docker.com/r/arm32v5/matomo/), [`arm32v6`](https://hub.docker.com/r/arm32v6/matomo/), [`arm32v7`](https://hub.docker.com/r/arm32v7/matomo/), [`arm64v8`](https://hub.docker.com/r/arm64v8/matomo/), [`i386`](https://hub.docker.com/r/i386/matomo/), [`ppc64le`](https://hub.docker.com/r/ppc64le/matomo/), [`riscv64`](https://hub.docker.com/r/riscv64/matomo/), [`s390x`](https://hub.docker.com/r/s390x/matomo/)
@@ -119,7 +119,7 @@ docker run --rm --volumes-from="matomo-app-1" --link matomo-app-1 python:3-alpin
 
 Pull requests are very welcome!
 
-We'd love to hear your feedback and suggestions in the issue tracker: [[https://github.com/matomo-org/docker/issues](https://github.com/matomo-org/docker/issues?q=)]([https://github.com/matomo-org/docker/issues](https://github.com/matomo-org/docker/issues?q=)).
+We'd love to hear your feedback and suggestions in the issue tracker: [[https://github.com/matomo-org/docker/issues](https://github.com/matomo-org/docker/issues?q=is:issue+is:pr)]([https://github.com/matomo-org/docker/issues](https://github.com/matomo-org/docker/issues?q=is:issue+is:pr)).
 
 ## GeoIP
 

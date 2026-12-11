@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2.8.7-jre17`, `2.8-jre17`, `2.8.7`, `2.8`, `latest`](https://github.com/apache/storm-docker/blob/625f431e16c92c9c76a6271326c920f844d487ab/2.8.7/Dockerfile)
+-	[`3.2.0-jre25`, `3.2-jre25`, `3.2.0`, `3.2`, `latest`](https://github.com/apache/storm-docker/blob/49e37a9ac677a2104d3ad0738631a3ef2102b5ac/3.2.0/Dockerfile)
 
--	[`2.8.7-jre21`, `2.8-jre21`](https://github.com/apache/storm-docker/blob/625f431e16c92c9c76a6271326c920f844d487ab/2.8.7-jre21/Dockerfile)
+-	[`3.2.0-lite-jre25`, `3.2-lite-jre25`, `3.2.0-lite`, `3.2-lite`](https://github.com/apache/storm-docker/blob/49e37a9ac677a2104d3ad0738631a3ef2102b5ac/3.2.0-lite/Dockerfile)
 
 # Quick reference (cont.)
 

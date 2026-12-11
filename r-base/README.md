@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`4.6.0`, `latest`](https://github.com/rocker-org/rocker/blob/353d611b3ee5457b645f322f819eda32255a03ac/r-base/4.6.0/Dockerfile)
+-	[`4.6.2`, `latest`](https://github.com/rocker-org/rocker/blob/43028b68febaeda68c9c574f08824488405063d4/r-base/4.6.2/Dockerfile)
 
 # Quick reference (cont.)
 

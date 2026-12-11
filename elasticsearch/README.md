@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.19.15`](https://github.com/elastic/dockerfiles/blob/0160f81459263c51ec69192c639c7f7cf8b77778/elasticsearch/Dockerfile)
+-	[`8.19.26`](https://github.com/elastic/dockerfiles/blob/22204e26db12bcbff1e065802ebee56596c4e5a9/elasticsearch/Dockerfile)
 
--	[`9.3.4`](https://github.com/elastic/dockerfiles/blob/82d52284ccbfe049efc893d110b35ccde03235fa/elasticsearch/Dockerfile)
+-	[`9.4.10`](https://github.com/elastic/dockerfiles/blob/e4976750e5ec36dba7766f18bbc4075e09a42e35/elasticsearch/Dockerfile)
 
--	[`9.4.0`](https://github.com/elastic/dockerfiles/blob/40351d59b2e635f4d132c488ce5cc0e0962013d9/elasticsearch/Dockerfile)
+-	[`9.5.7`](https://github.com/elastic/dockerfiles/blob/b9742ef0ae5f20c1db11a085dddbbc8c0dfce48a/elasticsearch/Dockerfile)
 
 # Quick reference (cont.)
 

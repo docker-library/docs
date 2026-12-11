@@ -24,26 +24,24 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.4.0`, `8.4`, `8`, `latest`](https://github.com/RocketChat/Docker.Official.Image/blob/91e17d95982f90e77585256da17b0c58537171f8/8.4/Dockerfile)
+-	[`9.1.0`, `9.1`, `latest`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/9.1/Dockerfile)
 
--	[`8.3.2`, `8.3`](https://github.com/RocketChat/Docker.Official.Image/blob/6f1f6ea034842e4677cdcfca3a910e810c6d0304/8.3/Dockerfile)
+-	[`9.0.1`, `9.0`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/9.0/Dockerfile)
 
--	[`8.2.2`, `8.2`](https://github.com/RocketChat/Docker.Official.Image/blob/6f1f6ea034842e4677cdcfca3a910e810c6d0304/8.2/Dockerfile)
+-	[`8.9.2`, `8.9`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.9/Dockerfile)
 
--	[`8.1.3`, `8.1`](https://github.com/RocketChat/Docker.Official.Image/blob/6f1f6ea034842e4677cdcfca3a910e810c6d0304/8.1/Dockerfile)
+-	[`8.8.3`, `8.8`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.8/Dockerfile)
 
--	[`8.0.4`, `8.0`](https://github.com/RocketChat/Docker.Official.Image/blob/6f1f6ea034842e4677cdcfca3a910e810c6d0304/8.0/Dockerfile)
+-	[`8.7.3`, `8.7`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.7/Dockerfile)
 
--	[`7.13.6`, `7.13`, `7`](https://github.com/RocketChat/Docker.Official.Image/blob/6f1f6ea034842e4677cdcfca3a910e810c6d0304/7.13/Dockerfile)
+-	[`8.6.5`, `8.6`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.6/Dockerfile)
 
--	[`7.12.7`, `7.12`](https://github.com/RocketChat/Docker.Official.Image/blob/6f1f6ea034842e4677cdcfca3a910e810c6d0304/7.12/Dockerfile)
-
--	[`7.10.9`, `7.10`](https://github.com/RocketChat/Docker.Official.Image/blob/2f4945d910dade78b5d1ad6e5b7a351b7d6ae939/7.10/Dockerfile)
+-	[`8.5.6`, `8.5`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.5/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/RocketChat/Docker.Official.Image/issues](https://github.com/RocketChat/Docker.Official.Image/issues?q=)
+	[https://github.com/RocketChat/Docker.Official.Image/issues](https://github.com/RocketChat/Docker.Official.Image/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/rocket.chat/)

@@ -26,29 +26,31 @@ Also see the ["Getting Help with MariaDB" article on the MariaDB Knowledge Base]
 
 # Supported tags and respective `Dockerfile` links
 
--	[`12.3.1-ubi10-rc`, `12.3-ubi10-rc`, `12.3.1-ubi-rc`, `12.3-ubi-rc`](https://github.com/MariaDB/mariadb-docker/blob/fff6ab37913bbbe25bfc6c6ea6f095e4ad7a039c/12.3-ubi/Dockerfile)
+-	[`13.2.1-ubi10-rc`, `13.2-ubi10-rc`, `13.2.1-ubi-rc`, `13.2-ubi-rc`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/13.2-ubi/Dockerfile)
 
--	[`12.3.1-noble-rc`, `12.3-noble-rc`, `12.3.1-rc`, `12.3-rc`](https://github.com/MariaDB/mariadb-docker/blob/3fbf86c7b9301bcb6b0dc0f4f478800ee458224f/12.3/Dockerfile)
+-	[`13.2.1-resolute-rc`, `13.2-resolute-rc`, `13.2.1-rc`, `13.2-rc`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/13.2/Dockerfile)
 
--	[`12.2.2-ubi10`, `12.2-ubi10`, `12-ubi10`, `12.2.2-ubi`, `12.2-ubi`, `12-ubi`](https://github.com/MariaDB/mariadb-docker/blob/fff6ab37913bbbe25bfc6c6ea6f095e4ad7a039c/12.2-ubi/Dockerfile)
+-	[`13.1.2-ubi10`, `13.1-ubi10`, `13-ubi10`, `13.1.2-ubi`, `13.1-ubi`, `13-ubi`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/13.1-ubi/Dockerfile)
 
--	[`12.2.2-noble`, `12.2-noble`, `12-noble`, `noble`, `12.2.2`, `12.2`, `12`, `latest`](https://github.com/MariaDB/mariadb-docker/blob/3fbf86c7b9301bcb6b0dc0f4f478800ee458224f/12.2/Dockerfile)
+-	[`13.1.2-resolute`, `13.1-resolute`, `13-resolute`, `resolute`, `13.1.2`, `13.1`, `13`, `latest`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/13.1/Dockerfile)
 
--	[`11.8.6-ubi9`, `11.8-ubi9`, `11-ubi9`, `lts-ubi9`, `11.8.6-ubi`, `11.8-ubi`, `11-ubi`, `lts-ubi`](https://github.com/MariaDB/mariadb-docker/blob/fff6ab37913bbbe25bfc6c6ea6f095e4ad7a039c/11.8-ubi/Dockerfile)
+-	[`12.3.4-ubi10`, `12.3-ubi10`, `12-ubi10`, `lts-ubi10`, `12.3.4-ubi`, `12.3-ubi`, `12-ubi`, `lts-ubi`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/12.3-ubi/Dockerfile)
 
--	[`11.8.6-noble`, `11.8-noble`, `11-noble`, `lts-noble`, `11.8.6`, `11.8`, `11`, `lts`](https://github.com/MariaDB/mariadb-docker/blob/66972bc2e0c6fd33dcd5d98de0653c5696a1166e/11.8/Dockerfile)
+-	[`12.3.4-noble`, `12.3-noble`, `12-noble`, `lts-noble`, `12.3.4`, `12.3`, `12`, `lts`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/12.3/Dockerfile)
 
--	[`11.4.10-ubi9`, `11.4-ubi9`, `11.4.10-ubi`, `11.4-ubi`](https://github.com/MariaDB/mariadb-docker/blob/fff6ab37913bbbe25bfc6c6ea6f095e4ad7a039c/11.4-ubi/Dockerfile)
+-	[`11.8.10-ubi9`, `11.8-ubi9`, `11-ubi9`, `11.8.10-ubi`, `11.8-ubi`, `11-ubi`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/11.8-ubi/Dockerfile)
 
--	[`11.4.10-noble`, `11.4-noble`, `11.4.10`, `11.4`](https://github.com/MariaDB/mariadb-docker/blob/66972bc2e0c6fd33dcd5d98de0653c5696a1166e/11.4/Dockerfile)
+-	[`11.8.10-noble`, `11.8-noble`, `11-noble`, `11.8.10`, `11.8`, `11`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/11.8/Dockerfile)
 
--	[`10.11.16-ubi9`, `10.11-ubi9`, `10-ubi9`, `10.11.16-ubi`, `10.11-ubi`, `10-ubi`](https://github.com/MariaDB/mariadb-docker/blob/fff6ab37913bbbe25bfc6c6ea6f095e4ad7a039c/10.11-ubi/Dockerfile)
+-	[`11.4.14-ubi9`, `11.4-ubi9`, `11.4.14-ubi`, `11.4-ubi`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/11.4-ubi/Dockerfile)
 
--	[`10.11.16-jammy`, `10.11-jammy`, `10-jammy`, `10.11.16`, `10.11`, `10`](https://github.com/MariaDB/mariadb-docker/blob/66972bc2e0c6fd33dcd5d98de0653c5696a1166e/10.11/Dockerfile)
+-	[`11.4.14-noble`, `11.4-noble`, `11.4.14`, `11.4`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/11.4/Dockerfile)
 
--	[`10.6.25-ubi9`, `10.6-ubi9`, `10.6.25-ubi`, `10.6-ubi`](https://github.com/MariaDB/mariadb-docker/blob/fff6ab37913bbbe25bfc6c6ea6f095e4ad7a039c/10.6-ubi/Dockerfile)
+-	[`10.11.20-ubi9`, `10.11-ubi9`, `10-ubi9`, `10.11.20-ubi`, `10.11-ubi`, `10-ubi`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/10.11-ubi/Dockerfile)
 
--	[`10.6.25-jammy`, `10.6-jammy`, `10.6.25`, `10.6`](https://github.com/MariaDB/mariadb-docker/blob/66972bc2e0c6fd33dcd5d98de0653c5696a1166e/10.6/Dockerfile)
+-	[`10.11.20-noble`, `10.11-noble`](https://github.com/MariaDB/mariadb-docker/blob/4f0372371b26cc2ffebf86b4c082806122b19329/10.11-noble/Dockerfile)
+
+-	[`10.11.20-jammy`, `10.11-jammy`, `10-jammy`, `10.11.20`, `10.11`, `10`](https://github.com/MariaDB/mariadb-docker/blob/611d3f9542fb72c990ade3d07117053a021f6f34/10.11/Dockerfile)
 
 # Quick reference (cont.)
 
@@ -75,11 +77,21 @@ MariaDB Server is one of the most popular database servers in the world. It's ma
 
 The intent is also to maintain high compatibility with MySQL, ensuring a library binary equivalency and exact matching with MySQL APIs and commands. MariaDB developers continue to develop new features and improve performance to better serve its users.
 
-![logo](https://raw.githubusercontent.com/docker-library/docs/554e4b9aaac2e266b9ab31e9a312cb6f96d69286/mariadb/logo.png)
+![logo](https://raw.githubusercontent.com/docker-library/docs/9e912c22763d8a9e31a369ecb2e21b21264494e1/mariadb/logo.svg?sanitize=true)
 
 # How to use this image
 
 The mariadb has a number of tags, and of note is `latest`, as the latest stable version, and `lts`, as the last long term support release.
+
+Image architecture requirements:
+
+| MariaDB version  | Base       | Release   | amd64 / x86-64                                                                                                                                                              | aarch64 / arm64                                                                                                                                                             | ppc64le                                                                                                                                                                  | s390x                                                                                                                                                                 |
+|------------------|------------|----------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **10.6 / 10.11** | Ubuntu LTS | **22.04** | [x86-64 baseline](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                     | [ARMv8-A](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                             | [POWER9+](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                          | [z13+](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                          |
+| **11.4 - 12.3**  | Ubuntu LTS | **24.04** | [x86-64 baseline](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                     | [ARMv8-A](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                             | [POWER9+](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                          | [z13+](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                          |
+| **13.0+**        | Ubuntu LTS | **26.04** | [x86-64 baseline](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                     | [ARMv8-A](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                             | [POWER9+](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                          | [z15+](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/supported-architectures/)                                                                          |
+| **10.6 - 11.8**  | RHEL / UBI |     **9** | [x86-64-v2](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/considerations_in_adopting_rhel_9/ref_architectures_considerations-in-adopting-rhel-9) | [ARMv8.0-A](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/considerations_in_adopting_rhel_9/ref_architectures_considerations-in-adopting-rhel-9) | [POWER9](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/considerations_in_adopting_rhel_9/ref_architectures_considerations-in-adopting-rhel-9) | [z14](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/considerations_in_adopting_rhel_9/ref_architectures_considerations-in-adopting-rhel-9) |
+| **12.3+**        | RHEL / UBI |    **10** | [x86-64-v3](https://access.redhat.com/solutions/7066628)                                                                                                                    | [ARMv8.0-A](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/10.0_release_notes/architectures)                                                     | [POWER10+](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/10.1_release_notes/architectures)                                                   | [z15+](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/10.1_release_notes/architectures)                                                    |
 
 ## Running the container
 
@@ -121,6 +133,10 @@ Example `compose.yaml` for `mariadb`:
 
 ```yaml
 # Use root/example as user/password credentials
+# WARNING: for local testing only. As written, Adminer is published on port 8080 on
+# every interface and the root password is "example", so anyone who can reach this
+# host on port 8080 can log in to the database as root. Change the password and
+# publish the port on localhost only (127.0.0.1:8080:8080) otherwise.
 
 services:
 
@@ -178,35 +194,35 @@ $ docker run -it --rm mariadb mariadb --host <server container IP> --user exampl
 That will give you a standard MariaDB prompt. You can test it with:
 
 ```console
-MariaDB [(none)]> \s
+MariaDB [test]> \s
 --------------
-client/mariadb  Ver 15.1 Distrib 10.6.16-MariaDB, for Linux (x86_64) using  EditLine wrapper
+mariadb from 12.3.3-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper
 
-Connection id:		20
+Connection id:		5
 Current database:	test
-Current user:		example-user@bark
-SSL:			Not in use
+Current user:		example-user@10.89.0.5
+SSL:			Cipher in use is TLS_AES_256_GCM_SHA384, cert is OK
 Current pager:		stdout
 Using outfile:		''
 Using delimiter:	;
 Server:			MariaDB
-Server version:		10.6.16-MariaDB Source distribution
+Server version:		12.3.3-MariaDB-ubu2404 mariadb.org binary distribution
 Protocol version:	10
-Connection:		192.168.178.73 via TCP/IP
-Server characterset:	latin1
-Db     characterset:	latin1
-Client characterset:	utf8mb3
-Conn.  characterset:	utf8mb3
+Connection:		m via TCP/IP
+Server characterset:	utf8mb4
+Db     characterset:	utf8mb4
+Client characterset:	utf8mb4
+Conn.  characterset:	utf8mb4
 TCP port:		3306
-Uptime:			6 min 4 sec
+Uptime:			3 min 7 sec
 
-Threads: 1  Questions: 32  Slow queries: 0  Opens: 20  Open tables: 13  Queries per second avg: 0.087
+Threads: 1  Questions: 12  Slow queries: 0  Opens: 17  Open tables: 10  Queries per second avg: 0.064
 --------------
 ```
 
 ... which will give you the version and connection information. You can then use `exit` to leave the MariaDB command line client and the client container.
 
-More information about the MariaDB command-line client can be found in the [MariaDB Knowledge Base : MariaDB Command Line Client](https://mariadb.com/kb/en/mariadb-command-line-client/).
+More information about the MariaDB command-line client can be found in the [MariaDB Documentation : MariaDB Command Line Client](https://mariadb.com/docs/server/clients-and-utilities/mariadb-client/mariadb-command-line-client).
 
 ## Container shell access
 
@@ -246,7 +262,7 @@ These disable the authentication of `user@hostname` users. To re-enable the `ski
 To view the resulting configuration of your `mariadb` container:
 
 ```console
-$ docker run --name some-mariadb -v /my/custom:/etc/mysql/conf.d --rm mariadb:latest my_print_defaults --mysqld
+$ docker run --name some-mariadb -v /my/custom:/etc/mysql/conf.d --rm mariadb:latest my_print_defaults --mariadbd
 ```
 
 ### Configuration without a `cnf` file
@@ -260,7 +276,7 @@ $ docker run --name some-mariadb -e MARIADB_ROOT_PASSWORD=my-secret-pw -d mariad
 If you would like to see a complete list of available options, just run:
 
 ```console
-$ docker run -it --rm mariadb:latest --verbose --help
+$ docker run --rm mariadb:latest --verbose --help
 ```
 
 ## Environment Variables
@@ -313,7 +329,7 @@ If there is no database initialized when the container starts, then a default da
 
 ## Health/Liveness/Readiness Checking
 
-See [the "Official Images" FAQ](https://github.com/docker-library/faq#healthcheck) for why there is no default `HEALTHCHECK` directive. However, you can use the `healthcheck.sh` script to choose from a (non-exhaustive) list of tests to check for whatever you consider health/liveness/readiness. Refer to the [MariaDB Knowledge Base : Using Healthcheck.sh](https://mariadb.com/kb/en/using-healthcheck-sh-script/) to learn about how to use it and which exact tests are provided.
+See [the "Official Images" FAQ](https://github.com/docker-library/faq#healthcheck) for why there is no default `HEALTHCHECK` directive. However, you can use the `healthcheck.sh` script to choose from a (non-exhaustive) list of tests to check for whatever you consider health/liveness/readiness. Refer to the [MariaDB Documentation : Using Healthcheck.sh](https://mariadb.com/docs/server/server-management/automated-mariadb-deployment-and-administration/docker-and-mariadb/using-healthcheck-sh) to learn about how to use it and which exact tests are provided.
 
 ## Usage against an existing database
 
@@ -321,20 +337,19 @@ If you start your `mariadb` container instance with a data directory that alread
 
 ## Backups and Restores
 
-Backing up and restoring databases is important in containers too. The documentation on how to do this can be found on the [MariaDB Knowledge Base : Container Backup and Restoration](https://mariadb.com/kb/en/backups-and-restoration/).
+Backing up and restoring databases is important in containers too. The documentation on how to do this can be found on the [MariaDB Documentation : Container Backup and Restoration](https://mariadb.com/docs/server/server-management/automated-mariadb-deployment-and-administration/docker-and-mariadb/container-backup-and-restoration).
 
 ## Frequently Asked Questions / How to reset root and user passwords
 
-This is documented on [MariaDB Knowledge Base : Frequenty Asked Questions of Docker Official Image](https://mariadb.com/kb/en/frequenty-asked-questions-of-docker-official-image/#how-to-reset-passwords).
+This is documented on [MariaDB Documentation : Frequenty Asked Questions of Docker Official Image](https://mariadb.com/docs/server/server-management/automated-mariadb-deployment-and-administration/docker-and-mariadb/docker-official-image-frequently-asked-questions#how-to-reset-passwords).
 
 ## How to install MariaDB plugins
 
-This is documented on [MariaDB Knowledge Base : Adding Plugins to the Docker Official Image](https://mariadb.com/kb/en/adding-plugins-to-the-mariadb-docker-official-image/).
+This is documented on [MariaDB Documentation : Adding Plugins to the Docker Official Image](https://mariadb.com/docs/server/server-management/automated-mariadb-deployment-and-administration/docker-and-mariadb/adding-plugins-to-the-mariadb-docker-official-image).
 
 # Related Images
 
 -	[MariaDB MaxScale](https://hub.docker.com/r/mariadb/maxscale/tags)
--	[MariaDB ColumnStore](https://hub.docker.com/r/mariadb/columnstore/tags)
 
 # Compose File Examples
 

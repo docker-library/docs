@@ -24,14 +24,14 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2.9.7`, `2.9`, `2`, `latest`](https://github.com/composer/docker/blob/87286c1d448a5e39551354771ddf0c7db252cc01/latest/Dockerfile)
+-	[`2.11.3`, `2.11`, `2`, `latest`](https://github.com/composer/docker/blob/02e6f05ae4effb867a27ea968f667c613f610249/latest/Dockerfile)
 
--	[`2.2.27`, `2.2`](https://github.com/composer/docker/blob/27baac864c3316f44b2097acb1454f335e182cac/2.2/Dockerfile)
+-	[`2.2.33`, `2.2`](https://github.com/composer/docker/blob/9cef0c3853edf48b4ec63494766bd591c0333273/2.2/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/composer/docker/issues](https://github.com/composer/docker/issues?q=)
+	[https://github.com/composer/docker/issues](https://github.com/composer/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/composer/), [`arm32v6`](https://hub.docker.com/r/arm32v6/composer/), [`arm32v7`](https://hub.docker.com/r/arm32v7/composer/), [`arm64v8`](https://hub.docker.com/r/arm64v8/composer/), [`i386`](https://hub.docker.com/r/i386/composer/), [`ppc64le`](https://hub.docker.com/r/ppc64le/composer/), [`riscv64`](https://hub.docker.com/r/riscv64/composer/), [`s390x`](https://hub.docker.com/r/s390x/composer/)

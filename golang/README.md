@@ -28,91 +28,91 @@ WARNING:
 
 ## Simple Tags
 
--	[`1.26.3-trixie`, `1.26-trixie`, `1-trixie`, `trixie`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/trixie/Dockerfile)
+-	[`1.27.5-trixie`, `1.27-trixie`, `1-trixie`, `trixie`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/trixie/Dockerfile)
 
--	[`1.26.3-bookworm`, `1.26-bookworm`, `1-bookworm`, `bookworm`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/bookworm/Dockerfile)
+-	[`1.27.5-bookworm`, `1.27-bookworm`, `1-bookworm`, `bookworm`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/bookworm/Dockerfile)
 
--	[`1.26.3-alpine3.23`, `1.26-alpine3.23`, `1-alpine3.23`, `alpine3.23`, `1.26.3-alpine`, `1.26-alpine`, `1-alpine`, `alpine`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/alpine3.23/Dockerfile)
+-	[`1.27.5-alpine3.25`, `1.27-alpine3.25`, `1-alpine3.25`, `alpine3.25`, `1.27.5-alpine`, `1.27-alpine`, `1-alpine`, `alpine`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/alpine3.25/Dockerfile)
 
--	[`1.26.3-alpine3.22`, `1.26-alpine3.22`, `1-alpine3.22`, `alpine3.22`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/alpine3.22/Dockerfile)
+-	[`1.27.5-alpine3.24`, `1.27-alpine3.24`, `1-alpine3.24`, `alpine3.24`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/alpine3.24/Dockerfile)
 
--	[`1.26.3-windowsservercore-ltsc2025`, `1.26-windowsservercore-ltsc2025`, `1-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`1.27.5-windowsservercore-ltsc2025`, `1.27-windowsservercore-ltsc2025`, `1-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`1.26.3-windowsservercore-ltsc2022`, `1.26-windowsservercore-ltsc2022`, `1-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`1.27.5-windowsservercore-ltsc2022`, `1.27-windowsservercore-ltsc2022`, `1-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`1.26.3-nanoserver-ltsc2025`, `1.26-nanoserver-ltsc2025`, `1-nanoserver-ltsc2025`, `nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`1.27.5-nanoserver-ltsc2025`, `1.27-nanoserver-ltsc2025`, `1-nanoserver-ltsc2025`, `nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`1.26.3-nanoserver-ltsc2022`, `1.26-nanoserver-ltsc2022`, `1-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`1.27.5-nanoserver-ltsc2022`, `1.27-nanoserver-ltsc2022`, `1-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`1.25.10-trixie`, `1.25-trixie`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/trixie/Dockerfile)
+-	[`1.26.12-trixie`, `1.26-trixie`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/trixie/Dockerfile)
 
--	[`1.25.10-bookworm`, `1.25-bookworm`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/bookworm/Dockerfile)
+-	[`1.26.12-bookworm`, `1.26-bookworm`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/bookworm/Dockerfile)
 
--	[`1.25.10-alpine3.23`, `1.25-alpine3.23`, `1.25.10-alpine`, `1.25-alpine`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/alpine3.23/Dockerfile)
+-	[`1.26.12-alpine3.25`, `1.26-alpine3.25`, `1.26.12-alpine`, `1.26-alpine`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/alpine3.25/Dockerfile)
 
--	[`1.25.10-alpine3.22`, `1.25-alpine3.22`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/alpine3.22/Dockerfile)
+-	[`1.26.12-alpine3.24`, `1.26-alpine3.24`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/alpine3.24/Dockerfile)
 
--	[`1.25.10-windowsservercore-ltsc2025`, `1.25-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`1.26.12-windowsservercore-ltsc2025`, `1.26-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`1.25.10-windowsservercore-ltsc2022`, `1.25-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`1.26.12-windowsservercore-ltsc2022`, `1.26-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`1.25.10-nanoserver-ltsc2025`, `1.25-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`1.26.12-nanoserver-ltsc2025`, `1.26-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`1.25.10-nanoserver-ltsc2022`, `1.25-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`1.26.12-nanoserver-ltsc2022`, `1.26-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`tip-20260503-trixie`, `tip-trixie`](https://github.com/docker-library/golang/blob/2865a21dd7cdffd1241458cf9316e91b684eb9a1/tip/trixie/Dockerfile)
+-	[`tip-20261206-trixie`, `tip-trixie`](https://github.com/docker-library/golang/blob/52f3fcb39f98af7e1689b0b034d350f3d10a2030/tip/trixie/Dockerfile)
 
--	[`tip-20260503-bookworm`, `tip-bookworm`](https://github.com/docker-library/golang/blob/2865a21dd7cdffd1241458cf9316e91b684eb9a1/tip/bookworm/Dockerfile)
+-	[`tip-20261206-bookworm`, `tip-bookworm`](https://github.com/docker-library/golang/blob/52f3fcb39f98af7e1689b0b034d350f3d10a2030/tip/bookworm/Dockerfile)
 
--	[`tip-20260503-alpine3.23`, `tip-alpine3.23`, `tip-20260503-alpine`, `tip-alpine`](https://github.com/docker-library/golang/blob/2865a21dd7cdffd1241458cf9316e91b684eb9a1/tip/alpine3.23/Dockerfile)
+-	[`tip-20261206-alpine3.25`, `tip-alpine3.25`, `tip-20261206-alpine`, `tip-alpine`](https://github.com/docker-library/golang/blob/52f3fcb39f98af7e1689b0b034d350f3d10a2030/tip/alpine3.25/Dockerfile)
 
--	[`tip-20260503-alpine3.22`, `tip-alpine3.22`](https://github.com/docker-library/golang/blob/2865a21dd7cdffd1241458cf9316e91b684eb9a1/tip/alpine3.22/Dockerfile)
+-	[`tip-20261206-alpine3.24`, `tip-alpine3.24`](https://github.com/docker-library/golang/blob/52f3fcb39f98af7e1689b0b034d350f3d10a2030/tip/alpine3.24/Dockerfile)
 
 ## Shared Tags
 
--	`1.26.3`, `1.26`, `1`, `latest`:
+-	`1.27.5`, `1.27`, `1`, `latest`:
 
-	-	[`1.26.3-trixie`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/trixie/Dockerfile)
-	-	[`1.26.3-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`1.26.3-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`1.27.5-trixie`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/trixie/Dockerfile)
+	-	[`1.27.5-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`1.27.5-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`1.26.3-windowsservercore`, `1.26-windowsservercore`, `1-windowsservercore`, `windowsservercore`:
+-	`1.27.5-windowsservercore`, `1.27-windowsservercore`, `1-windowsservercore`, `windowsservercore`:
 
-	-	[`1.26.3-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`1.26.3-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`1.27.5-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`1.27.5-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`1.26.3-nanoserver`, `1.26-nanoserver`, `1-nanoserver`, `nanoserver`:
+-	`1.27.5-nanoserver`, `1.27-nanoserver`, `1-nanoserver`, `nanoserver`:
 
-	-	[`1.26.3-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/nanoserver-ltsc2025/Dockerfile)
-	-	[`1.26.3-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/1740b669ce4a1d3962efa071979a503dc72ac601/1.26/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`1.27.5-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`1.27.5-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/windows/nanoserver-ltsc2022/Dockerfile)
 
--	`1.25.10`, `1.25`:
+-	`1.26.12`, `1.26`:
 
-	-	[`1.25.10-trixie`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/trixie/Dockerfile)
-	-	[`1.25.10-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`1.25.10-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`1.26.12-trixie`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/trixie/Dockerfile)
+	-	[`1.26.12-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`1.26.12-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`1.25.10-windowsservercore`, `1.25-windowsservercore`:
+-	`1.26.12-windowsservercore`, `1.26-windowsservercore`:
 
-	-	[`1.25.10-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`1.25.10-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`1.26.12-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`1.26.12-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`1.25.10-nanoserver`, `1.25-nanoserver`:
+-	`1.26.12-nanoserver`, `1.26-nanoserver`:
 
-	-	[`1.25.10-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/nanoserver-ltsc2025/Dockerfile)
-	-	[`1.25.10-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/078e0ff62fd3ac83e3dd666125efcf09884b9321/1.25/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`1.26.12-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`1.26.12-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/nanoserver-ltsc2022/Dockerfile)
 
--	`tip-20260503`, `tip`:
+-	`tip-20261206`, `tip`:
 
-	-	[`tip-20260503-trixie`](https://github.com/docker-library/golang/blob/2865a21dd7cdffd1241458cf9316e91b684eb9a1/tip/trixie/Dockerfile)
+	-	[`tip-20261206-trixie`](https://github.com/docker-library/golang/blob/52f3fcb39f98af7e1689b0b034d350f3d10a2030/tip/trixie/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/golang/issues](https://github.com/docker-library/golang/issues?q=)
+	[https://github.com/docker-library/golang/issues](https://github.com/docker-library/golang/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
-	[`amd64`](https://hub.docker.com/r/amd64/golang/), [`arm32v6`](https://hub.docker.com/r/arm32v6/golang/), [`arm32v7`](https://hub.docker.com/r/arm32v7/golang/), [`arm64v8`](https://hub.docker.com/r/arm64v8/golang/), [`i386`](https://hub.docker.com/r/i386/golang/), [`mips64le`](https://hub.docker.com/r/mips64le/golang/), [`ppc64le`](https://hub.docker.com/r/ppc64le/golang/), [`riscv64`](https://hub.docker.com/r/riscv64/golang/), [`s390x`](https://hub.docker.com/r/s390x/golang/), [`windows-amd64`](https://hub.docker.com/r/winamd64/golang/)
+	[`amd64`](https://hub.docker.com/r/amd64/golang/), [`arm32v6`](https://hub.docker.com/r/arm32v6/golang/), [`arm32v7`](https://hub.docker.com/r/arm32v7/golang/), [`arm64v8`](https://hub.docker.com/r/arm64v8/golang/), [`i386`](https://hub.docker.com/r/i386/golang/), [`ppc64le`](https://hub.docker.com/r/ppc64le/golang/), [`riscv64`](https://hub.docker.com/r/riscv64/golang/), [`s390x`](https://hub.docker.com/r/s390x/golang/), [`windows-amd64`](https://hub.docker.com/r/winamd64/golang/)
 
 -	**Published image artifact details**:  
 	[repo-info repo's `repos/golang/` directory](https://github.com/docker-library/repo-info/blob/master/repos/golang) ([history](https://github.com/docker-library/repo-info/commits/master/repos/golang))  
@@ -142,7 +142,7 @@ Go (a.k.a., Golang) is a programming language first developed at Google. It is a
 The most straightforward way to use this image is to use a Go container as both the build and runtime environment. In your `Dockerfile`, writing something along the lines of the following will compile and run your project (assuming it uses `go.mod` for dependency management):
 
 ```dockerfile
-FROM golang:1.26
+FROM golang:1.27
 
 WORKDIR /usr/src/app
 
@@ -168,13 +168,13 @@ $ docker run -it --rm --name my-running-app my-golang-app
 There may be occasions where it is not appropriate to run your app inside a container. To compile, but not run your app inside the Docker instance, you can write something like:
 
 ```console
-$ docker run --rm -v "$PWD":/usr/src/myapp -w /usr/src/myapp golang:1.26 go build -v
+$ docker run --rm -v "$PWD":/usr/src/myapp -w /usr/src/myapp golang:1.27 go build -v
 ```
 
 This will add your current directory as a volume to the container, set the working directory to the volume, and run the command `go build` which will tell go to compile the project in the working directory and output the executable to `myapp`. Alternatively, if you have a `Makefile`, you can run the `make` command inside your container.
 
 ```console
-$ docker run --rm -v "$PWD":/usr/src/myapp -w /usr/src/myapp golang:1.26 make
+$ docker run --rm -v "$PWD":/usr/src/myapp -w /usr/src/myapp golang:1.27 make
 ```
 
 ## Cross-compile your app inside the Docker container
@@ -182,13 +182,13 @@ $ docker run --rm -v "$PWD":/usr/src/myapp -w /usr/src/myapp golang:1.26 make
 If you need to compile your application for a platform other than `linux/amd64` (such as `windows/386`):
 
 ```console
-$ docker run --rm -v "$PWD":/usr/src/myapp -w /usr/src/myapp -e GOOS=windows -e GOARCH=386 golang:1.26 go build -v
+$ docker run --rm -v "$PWD":/usr/src/myapp -w /usr/src/myapp -e GOOS=windows -e GOARCH=386 golang:1.27 go build -v
 ```
 
 Alternatively, you can build for multiple platforms at once:
 
 ```console
-$ docker run --rm -it -v "$PWD":/usr/src/myapp -w /usr/src/myapp golang:1.26 bash
+$ docker run --rm -it -v "$PWD":/usr/src/myapp -w /usr/src/myapp golang:1.27 bash
 $ for GOOS in darwin linux; do
 >   for GOARCH in 386 amd64; do
 >     export GOOS GOARCH

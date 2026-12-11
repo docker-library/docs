@@ -24,14 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.8.6`, `3.8`, `3.8.6-jre-17`, `3.8-jre-17`](https://github.com/31z4/zookeeper-docker/blob/52a83649bc332b3324e0f0ecd96a1c88b2793022/3.8.6/Dockerfile)
+-	[`3.8.8`, `3.8`, `3.8.8-jre-17`, `3.8-jre-17`](https://github.com/31z4/zookeeper-docker/blob/8b5c6485a961db956c6da7840028fc5faa355a41/3.8.8/Dockerfile)
 
--	[`3.9.5`, `3.9`, `3.9.5-jre-17`, `3.9-jre-17`, `latest`](https://github.com/31z4/zookeeper-docker/blob/3f6430f695fceae0858824d716654c7e2b38bad3/3.9.5/Dockerfile)
+-	[`3.9.7`, `3.9`, `3.9.7-jre-17`, `3.9-jre-17`](https://github.com/31z4/zookeeper-docker/blob/8b5c6485a961db956c6da7840028fc5faa355a41/3.9.7/Dockerfile)
+
+-	[`3.10.0`, `3.10`, `3.10.0-jre-17`, `3.10-jre-17`, `latest`](https://github.com/31z4/zookeeper-docker/blob/e97d499bf8bedb76456613275033bc7439873308/3.10.0/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/31z4/zookeeper-docker/issues](https://github.com/31z4/zookeeper-docker/issues?q=)
+	[https://github.com/31z4/zookeeper-docker/issues](https://github.com/31z4/zookeeper-docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/zookeeper/), [`arm64v8`](https://hub.docker.com/r/arm64v8/zookeeper/), [`ppc64le`](https://hub.docker.com/r/ppc64le/zookeeper/), [`s390x`](https://hub.docker.com/r/s390x/zookeeper/)

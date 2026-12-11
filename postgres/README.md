@@ -24,53 +24,53 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`18.3`, `18`, `latest`, `18.3-trixie`, `18-trixie`, `trixie`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/18/trixie/Dockerfile)
+-	[`19.0`, `19`, `latest`, `19.0-trixie`, `19-trixie`, `trixie`](https://github.com/docker-library/postgres/blob/431640c75318610961eabb6417cd3ea8140c643f/19/trixie/Dockerfile)
 
--	[`18.3-bookworm`, `18-bookworm`, `bookworm`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/18/bookworm/Dockerfile)
+-	[`19.0-bookworm`, `19-bookworm`, `bookworm`](https://github.com/docker-library/postgres/blob/431640c75318610961eabb6417cd3ea8140c643f/19/bookworm/Dockerfile)
 
--	[`18.3-alpine3.23`, `18-alpine3.23`, `alpine3.23`, `18.3-alpine`, `18-alpine`, `alpine`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/18/alpine3.23/Dockerfile)
+-	[`19.0-alpine3.25`, `19-alpine3.25`, `alpine3.25`, `19.0-alpine`, `19-alpine`, `alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/19/alpine3.25/Dockerfile)
 
--	[`18.3-alpine3.22`, `18-alpine3.22`, `alpine3.22`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/18/alpine3.22/Dockerfile)
+-	[`19.0-alpine3.24`, `19-alpine3.24`, `alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/19/alpine3.24/Dockerfile)
 
--	[`17.9`, `17`, `17.9-trixie`, `17-trixie`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/17/trixie/Dockerfile)
+-	[`18.7`, `18`, `18.7-trixie`, `18-trixie`](https://github.com/docker-library/postgres/blob/31f4af9d429410ba4ad1f6e394daecd9ae7edfa7/18/trixie/Dockerfile)
 
--	[`17.9-bookworm`, `17-bookworm`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/17/bookworm/Dockerfile)
+-	[`18.7-bookworm`, `18-bookworm`](https://github.com/docker-library/postgres/blob/31f4af9d429410ba4ad1f6e394daecd9ae7edfa7/18/bookworm/Dockerfile)
 
--	[`17.9-alpine3.23`, `17-alpine3.23`, `17.9-alpine`, `17-alpine`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/17/alpine3.23/Dockerfile)
+-	[`18.7-alpine3.25`, `18-alpine3.25`, `18.7-alpine`, `18-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/18/alpine3.25/Dockerfile)
 
--	[`17.9-alpine3.22`, `17-alpine3.22`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/17/alpine3.22/Dockerfile)
+-	[`18.7-alpine3.24`, `18-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/18/alpine3.24/Dockerfile)
 
--	[`16.13`, `16`, `16.13-trixie`, `16-trixie`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/16/trixie/Dockerfile)
+-	[`17.12`, `17`, `17.12-trixie`, `17-trixie`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/17/trixie/Dockerfile)
 
--	[`16.13-bookworm`, `16-bookworm`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/16/bookworm/Dockerfile)
+-	[`17.12-bookworm`, `17-bookworm`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/17/bookworm/Dockerfile)
 
--	[`16.13-alpine3.23`, `16-alpine3.23`, `16.13-alpine`, `16-alpine`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/16/alpine3.23/Dockerfile)
+-	[`17.12-alpine3.25`, `17-alpine3.25`, `17.12-alpine`, `17-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/17/alpine3.25/Dockerfile)
 
--	[`16.13-alpine3.22`, `16-alpine3.22`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/16/alpine3.22/Dockerfile)
+-	[`17.12-alpine3.24`, `17-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/17/alpine3.24/Dockerfile)
 
--	[`15.17`, `15`, `15.17-trixie`, `15-trixie`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/15/trixie/Dockerfile)
+-	[`16.16`, `16`, `16.16-trixie`, `16-trixie`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/16/trixie/Dockerfile)
 
--	[`15.17-bookworm`, `15-bookworm`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/15/bookworm/Dockerfile)
+-	[`16.16-bookworm`, `16-bookworm`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/16/bookworm/Dockerfile)
 
--	[`15.17-alpine3.23`, `15-alpine3.23`, `15.17-alpine`, `15-alpine`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/15/alpine3.23/Dockerfile)
+-	[`16.16-alpine3.25`, `16-alpine3.25`, `16.16-alpine`, `16-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/16/alpine3.25/Dockerfile)
 
--	[`15.17-alpine3.22`, `15-alpine3.22`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/15/alpine3.22/Dockerfile)
+-	[`16.16-alpine3.24`, `16-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/16/alpine3.24/Dockerfile)
 
--	[`14.22`, `14`, `14.22-trixie`, `14-trixie`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/14/trixie/Dockerfile)
+-	[`15.20`, `15`, `15.20-trixie`, `15-trixie`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/15/trixie/Dockerfile)
 
--	[`14.22-bookworm`, `14-bookworm`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/14/bookworm/Dockerfile)
+-	[`15.20-bookworm`, `15-bookworm`](https://github.com/docker-library/postgres/blob/ac9627dcf544a8454f212a12ddeebfcdc0803d3e/15/bookworm/Dockerfile)
 
--	[`14.22-alpine3.23`, `14-alpine3.23`, `14.22-alpine`, `14-alpine`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/14/alpine3.23/Dockerfile)
+-	[`15.20-alpine3.25`, `15-alpine3.25`, `15.20-alpine`, `15-alpine`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/15/alpine3.25/Dockerfile)
 
--	[`14.22-alpine3.22`, `14-alpine3.22`](https://github.com/docker-library/postgres/blob/3b6b5fca9ca40c84b77540fc605ea8e8353b13b2/14/alpine3.22/Dockerfile)
+-	[`15.20-alpine3.24`, `15-alpine3.24`](https://github.com/docker-library/postgres/blob/d01214e73b32f5c9795c54fc70ee169fbb9ea03d/15/alpine3.24/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/postgres/issues](https://github.com/docker-library/postgres/issues?q=)
+	[https://github.com/docker-library/postgres/issues](https://github.com/docker-library/postgres/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
-	[`amd64`](https://hub.docker.com/r/amd64/postgres/), [`arm32v5`](https://hub.docker.com/r/arm32v5/postgres/), [`arm32v6`](https://hub.docker.com/r/arm32v6/postgres/), [`arm32v7`](https://hub.docker.com/r/arm32v7/postgres/), [`arm64v8`](https://hub.docker.com/r/arm64v8/postgres/), [`i386`](https://hub.docker.com/r/i386/postgres/), [`mips64le`](https://hub.docker.com/r/mips64le/postgres/), [`ppc64le`](https://hub.docker.com/r/ppc64le/postgres/), [`riscv64`](https://hub.docker.com/r/riscv64/postgres/), [`s390x`](https://hub.docker.com/r/s390x/postgres/)
+	[`amd64`](https://hub.docker.com/r/amd64/postgres/), [`arm32v5`](https://hub.docker.com/r/arm32v5/postgres/), [`arm32v6`](https://hub.docker.com/r/arm32v6/postgres/), [`arm32v7`](https://hub.docker.com/r/arm32v7/postgres/), [`arm64v8`](https://hub.docker.com/r/arm64v8/postgres/), [`i386`](https://hub.docker.com/r/i386/postgres/), [`ppc64le`](https://hub.docker.com/r/ppc64le/postgres/), [`riscv64`](https://hub.docker.com/r/riscv64/postgres/), [`s390x`](https://hub.docker.com/r/s390x/postgres/)
 
 -	**Published image artifact details**:  
 	[repo-info repo's `repos/postgres/` directory](https://github.com/docker-library/repo-info/blob/master/repos/postgres) ([history](https://github.com/docker-library/repo-info/commits/master/repos/postgres))  
@@ -127,6 +127,10 @@ Example `compose.yaml` for `postgres`:
 
 ```yaml
 # Use postgres/example user/password credentials
+# WARNING: for local testing only. As written, Adminer is published on port 8080 on
+# every interface and the database password is "example", so anyone who can reach
+# this host on port 8080 can log in to the database as its superuser. Change the
+# password and publish the port on localhost only (127.0.0.1:8080:8080) otherwise.
 
 services:
 
@@ -169,7 +173,7 @@ This environment variable is required for you to use the PostgreSQL image. It mu
 
 **Note 1:** The PostgreSQL image sets up `trust` authentication locally so you may notice a password is not required when connecting from `localhost` (inside the same container). However, a password will be required if connecting from a different host/container.
 
-**Note 2:** This variable defines the superuser password in the PostgreSQL instance, as set by the `initdb` script during initial container startup. It has no effect on the `PGPASSWORD` environment variable that may be used by the `psql` client at runtime, as described at [https://www.postgresql.org/docs/14/libpq-envars.html](https://www.postgresql.org/docs/14/libpq-envars.html). `PGPASSWORD`, if used, will be specified as a separate environment variable.
+**Note 2:** This variable defines the superuser password in the PostgreSQL instance, as set by the `initdb` script during initial container startup. It has no effect on the `PGPASSWORD` environment variable that may be used by the `psql` client at runtime, as described at [https://www.postgresql.org/docs/18/libpq-envars.html](https://www.postgresql.org/docs/18/libpq-envars.html). `PGPASSWORD`, if used, will be specified as a separate environment variable.
 
 ### `POSTGRES_USER`
 

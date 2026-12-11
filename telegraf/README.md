@@ -24,22 +24,24 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.36`, `1.36.4`](https://github.com/influxdata/influxdata-docker/blob/b4a8f55d08b5360dad0c315211468045fd6a0fae/telegraf/1.36/Dockerfile)
+-	[`1.38`, `1.38.4`](https://github.com/influxdata/influxdata-docker/blob/2c1cbf719472aa46f4b2a430949564b73c184dec/telegraf/1.38/Dockerfile)
 
--	[`1.36-alpine`, `1.36.4-alpine`](https://github.com/influxdata/influxdata-docker/blob/b4a8f55d08b5360dad0c315211468045fd6a0fae/telegraf/1.36/alpine/Dockerfile)
+-	[`1.38-alpine`, `1.38.4-alpine`](https://github.com/influxdata/influxdata-docker/blob/2c1cbf719472aa46f4b2a430949564b73c184dec/telegraf/1.38/alpine/Dockerfile)
 
--	[`1.37`, `1.37.3`](https://github.com/influxdata/influxdata-docker/blob/b4a8f55d08b5360dad0c315211468045fd6a0fae/telegraf/1.37/Dockerfile)
+-	[`1.39`, `1.39.3`](https://github.com/influxdata/influxdata-docker/blob/2c1cbf719472aa46f4b2a430949564b73c184dec/telegraf/1.39/Dockerfile)
 
--	[`1.37-alpine`, `1.37.3-alpine`](https://github.com/influxdata/influxdata-docker/blob/b4a8f55d08b5360dad0c315211468045fd6a0fae/telegraf/1.37/alpine/Dockerfile)
+-	[`1.39-alpine`, `1.39.3-alpine`](https://github.com/influxdata/influxdata-docker/blob/2c1cbf719472aa46f4b2a430949564b73c184dec/telegraf/1.39/alpine/Dockerfile)
 
--	[`1.38`, `1.38.3`, `latest`](https://github.com/influxdata/influxdata-docker/blob/b4a8f55d08b5360dad0c315211468045fd6a0fae/telegraf/1.38/Dockerfile)
+-	[`1.40`, `1.40.4`, `latest`](https://github.com/influxdata/influxdata-docker/blob/2c1cbf719472aa46f4b2a430949564b73c184dec/telegraf/1.40/Dockerfile)
 
--	[`1.38-alpine`, `1.38.3-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/b4a8f55d08b5360dad0c315211468045fd6a0fae/telegraf/1.38/alpine/Dockerfile)
+-	[`1.40-alpine`, `1.40.4-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/2c1cbf719472aa46f4b2a430949564b73c184dec/telegraf/1.40/alpine/Dockerfile)
+
+-	[`1.40-scratch`, `1.40.4-scratch`, `scratch`](https://github.com/influxdata/influxdata-docker/blob/2c1cbf719472aa46f4b2a430949564b73c184dec/telegraf/1.40/scratch/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/influxdata/influxdata-docker/issues](https://github.com/influxdata/influxdata-docker/issues?q=)
+	[https://github.com/influxdata/influxdata-docker/issues](https://github.com/influxdata/influxdata-docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/telegraf/), [`arm32v7`](https://hub.docker.com/r/arm32v7/telegraf/), [`arm64v8`](https://hub.docker.com/r/arm64v8/telegraf/)

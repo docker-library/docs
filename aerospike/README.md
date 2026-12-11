@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`ee-8.1.2.1`, `ee-8.1.2.1_1`](https://github.com/aerospike/aerospike-server.docker/blob/aec0c99077f83d63733665e153487edfa6c0d033/releases/8.1/enterprise/ubuntu24.04/Dockerfile)
+-	[`ee-8.2.0.2`, `ee-8.2.0.2_1`](https://github.com/aerospike/aerospike-server.docker/blob/7ee829115e0ded23860675a4b690ae90255c4a8e/releases/8.2/enterprise/ubuntu24.04/Dockerfile)
 
--	[`ce-8.1.2.1`, `ce-8.1.2.1_1`](https://github.com/aerospike/aerospike-server.docker/blob/aec0c99077f83d63733665e153487edfa6c0d033/releases/8.1/community/ubuntu24.04/Dockerfile)
+-	[`ce-8.2.0.2`, `ce-8.2.0.2_1`](https://github.com/aerospike/aerospike-server.docker/blob/7ee829115e0ded23860675a4b690ae90255c4a8e/releases/8.2/community/ubuntu24.04/Dockerfile)
 
 # Quick reference (cont.)
 

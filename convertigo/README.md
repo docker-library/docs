@@ -24,14 +24,12 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.4.2`, `8.4`, `latest`](https://github.com/convertigo/convertigo/blob/e858e10da3fcec033c75fdfeca963613e0504ebb/docker/default/Dockerfile)
-
--	[`8.3.13`, `8.3`](https://github.com/convertigo/convertigo/blob/b2d70389f013d3ccb4e50e4388f2a0603015768f/docker/default/Dockerfile)
+-	[`8.4.8`, `8.4`, `latest`](https://github.com/convertigo/convertigo/blob/71c99d2c6d2dcf7f622875f08e348cf3c7b19208/docker/default/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/convertigo/docker/issues](https://github.com/convertigo/docker/issues?q=)
+	[https://github.com/convertigo/docker/issues](https://github.com/convertigo/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/convertigo/), [`arm64v8`](https://hub.docker.com/r/arm64v8/convertigo/)
@@ -75,21 +73,65 @@ You can access the Server admin console on `http://[dockerhost]:28080/convertigo
 
 The Server can also be accessed by HTTPS on `https://[dockerhost]:28443/convertigo` if SSL is configured (see the **HTTPS** section below).
 
-## Link Convertigo to a CouchDB database for FullSync (Convertigo EE only)
+## Production deployment
 
-Convertigo FullSync module uses Apache CouchDB 3.2.2 as NoSQL repository. You can use the **[couchdb](https://hub.docker.com/_/couchdb/)** docker image and link to it convertigo this way
+Before exposing the server to end users, change the default administration credentials and review the [Production deployment recommendations](https://doc.convertigo.com/documentation/latest/operating-guide/production-deployment-recommendations/) in the Operating Guide. The guide covers HTTPS termination and HSTS at the reverse proxy or load balancer, restrictions on administration and optional API discovery, explicit CORS origins (`PUBLIC_DOMAINS`), error-response details, product-version disclosure and project files protected with `.httpignore` (8.4.4+). These are settings to choose for your deployment, not changes to the image defaults.
 
-Launch CouchDB container and name it 'fullsync'
+## Connect Convertigo to a CouchDB database for FullSync (Convertigo EE only)
+
+Convertigo FullSync uses Apache CouchDB 3.5 as its NoSQL repository.
+
+For modern Docker setups, prefer one of these approaches:
+
+-	another container on the same Docker network
+-	a service running directly on the Docker host
+
+### CouchDB running on the Docker host
+
+With Docker Desktop, `host.docker.internal` is available by default:
 
 ```console
-$ docker run -d --name fullsync couchdb:3.2.2
+$ docker run -d --name C8O \
+    -e JAVA_OPTS="-Dconvertigo.engine.fullsync.couch.url=http://host.docker.internal:5984" \
+    -p 28080:28080 convertigo
 ```
 
-Then launch Convertigo and link it to the running 'fullsync' container. Convertigo Low Code sever will automatically use it as its fullsync repository.
+On Docker Engine for Linux, add:
 
 ```console
-$ docker run -d --name C8O --link fullsync:couchdb -p 28080:28080 convertigo
+--add-host host.docker.internal:host-gateway
 ```
+
+Example:
+
+```console
+$ docker run -d --name C8O \
+    --add-host host.docker.internal:host-gateway \
+    -e JAVA_OPTS="-Dconvertigo.engine.fullsync.couch.url=http://host.docker.internal:5984" \
+    -p 28080:28080 convertigo
+```
+
+### CouchDB running in another container
+
+Create a user-defined Docker network and run both containers on it:
+
+```console
+$ docker network create c8o-net
+```
+
+```console
+$ docker run -d --name fullsync --network c8o-net couchdb:3.5
+```
+
+```console
+$ docker run -d --name C8O --network c8o-net \
+    -e JAVA_OPTS="-Dconvertigo.engine.fullsync.couch.url=http://fullsync:5984" \
+    -p 28080:28080 convertigo
+```
+
+The legacy `--link` option may still work, but it is no longer the recommended Docker approach.
+
+For compatibility with existing deployments, the image also detects a resolvable host named `couchdb` at startup and configures it as `http://couchdb:5984`. Prefer an explicit `JAVA_OPTS` setting and a user-defined network for new deployments.
 
 ## Use embedded PouchDB as FullSync engine (not for production)
 
@@ -101,39 +143,124 @@ It can be enabled directly at startup:
 $ docker run -d --name C8O -e JAVA_OPTS="-Dconvertigo.engine.fullsync.pouchdb=true" -p 28080:28080 convertigo
 ```
 
-## Link Convertigo Low Code Server to a Billing & Analytics database
+## Connect Convertigo Low Code Server to a Billing & Analytics database
 
 ### MySQL
 
-MySQL is the recommended database for holding Convertigo Low Code server analytics. You can use this command to run convertigo and link it to a running MySQL container. Change `[mysql-container]` to the container name, and `[username for the c8oAnalytics db]`, `[password for specified db user]` with the values for your MySQL configuration.
+MySQL is the recommended database for holding Convertigo analytics data.
+
+If the database runs on the Docker host, use `host.docker.internal`:
 
 ```console
-$ docker run -d --name C8O --link [mysql-container]:mysql -p 28080:28080                             \
-    -e JAVA_OPTS="-Dconvertigo.engine.billing.enabled=true                                           \ 
-            -Dconvertigo.engine.billing.persistence.jdbc.username=[username for the c8oAnalytics db] \
-            -Dconvertigo.engine.billing.persistence.jdbc.password=[password for specified db user]   \
-            -Dconvertigo.engine.billing.persistence.jdbc.url=jdbc:mysql://mysql:3306/c8oAnalytics"   \
-convertigo
+$ docker run -d --name C8O \
+    --add-host host.docker.internal:host-gateway \
+    -e JAVA_OPTS="-Dconvertigo.engine.billing.enabled=true \
+                  -Dconvertigo.engine.billing.persistence.jdbc.username=[username for the c8oAnalytics db] \
+                  -Dconvertigo.engine.billing.persistence.jdbc.password=[password for specified db user] \
+                  -Dconvertigo.engine.billing.persistence.jdbc.url=jdbc:mysql://host.docker.internal:3306/c8oAnalytics" \
+    -p 28080:28080 convertigo
 ```
+
+If the database runs in another container, connect both containers to the same user-defined Docker network and use the container name in the JDBC URL.
 
 ## Where is Convertigo Low Code server storing deployed projects
 
 Projects are deployed in the Convertigo workspace, a simple file system directory. You can map the docker container **/workspace** to your physical system by using:
 
 ```console
-$ docker run --name C8O -v $(pwd):/workspace -d -p 28080:28080 convertigo
+$ docker run --name C8O -v $PWD:/workspace -d -p 28080:28080 convertigo
 ```
 
 You can share the same workspace by all Convertigo containers. In this case, when you deploy a project on a Convertigo container, it will be seen by others. This is the best way to build multi-instance load balanced Convertigo server farms.
 
 **Be sure to have a really fast file sharing between instances !!! We have experienced that Azure File Share is not fast enough**
 
-To avoid log and cache mixing, you have to add 2 variables for instance specific paths:
+Shared-workspace deployments can also propagate a subset of administration changes at runtime without restarting every instance. This synchronization is disabled by default and must only be enabled when all instances really share the same Convertigo workspace (for example via NFS or another RWX volume).
+
+Enable it with:
+
+```console
+-Dconvertigo.engine.session.shared_workspace.sync.enabled=true
+```
+
+Current runtime synchronization scope:
+
+-	project deploy / import URL / delete
+-	global symbols
+-	`engine.properties` runtime replay, including logger levels
+-	users / roles definitions (`user_roles.db`) for future logins
+-	cache configure / cache clear
+
+This shared-workspace sync does **not** cover separate workspaces per pod, Redis-specific notifications, certificates, scheduler, or broader clustered admin forwarding.
+
+The shared workspace is intended for projects, configuration, and runtime sync markers. Logs and file cache must not be shared between instances.
+
+For plain Docker multi-instance setups sharing the same `/workspace` mount, use instance-specific paths:
 
 ```console
 -Dconvertigo.engine.cache_manager.filecache.directory=/workspace/cache/[instance name]
--Dconvertigo.engine.log4j.appender.CemsAppender.File=/workspace/logs/[instance name]/engine.log
+-Dlog.directory=/workspace/logs/[instance name]
 ```
+
+For Kubernetes and Helm deployments, prefer pod-local paths such as `/tmp/convertigo-cache` and `/tmp/convertigo-logs` instead of shared-workspace subdirectories.
+
+Recommended multi-instance example:
+
+```console
+$ docker run --name C8O1 -v /my-shared-workspace:/workspace -d -p 28081:28080 \
+    -e JAVA_OPTS="-Dconvertigo.engine.session.shared_workspace.sync.enabled=true \
+                  -Dconvertigo.engine.cache_manager.filecache.directory=/workspace/cache/server1 \
+                  -Dlog.directory=/workspace/logs/server1" \
+    convertigo
+```
+
+```console
+$ docker run --name C8O2 -v /my-shared-workspace:/workspace -d -p 28082:28080 \
+    -e JAVA_OPTS="-Dconvertigo.engine.session.shared_workspace.sync.enabled=true \
+                  -Dconvertigo.engine.cache_manager.filecache.directory=/workspace/cache/server2 \
+                  -Dlog.directory=/workspace/logs/server2" \
+    convertigo
+```
+
+## Add custom Java libraries or classes
+
+At each container start, the image copies the contents of these workspace directories into the Convertigo web application before Tomcat starts:
+
+-	`/workspace/lib/` to `WEB-INF/lib/` for JAR files, their dependencies and native libraries
+-	`/workspace/classes/` to `WEB-INF/classes/` for compiled classes and resources
+
+`WEB-INF/lib/` is also added to the JVM native library path, so a native library dropped in `/workspace/lib/` is found without extra configuration. This is the place for the libraries the server itself loads and cannot ship, such as the official JDBC driver of the database cache (`ojdbc.jar`, `mysql-connector.jar` or `db2jcc.jar`, replacing the placeholder of the same name) or the SAP Java Connector (`sapjco3.jar`, kept under this exact name, with its `libsapjco3.so`). A library used only by the projects (SQL connectors) belongs to `/workspace/libs/` instead; a `README.md` in each of these workspace directories gives the details.
+
+The directory structure is preserved and overlays the files provided by the image; it does not remove existing web-application files. For classes, keep the package directory structure below `/workspace/classes/` (for example, `com/example/MyClass.class`). Restart or recreate the container after adding or updating these files. To remove an injected file, remove it from the workspace and recreate the container, since a restart does not delete files already copied into the web application.
+
+For example, prepare a workspace and mount it into the container:
+
+```console
+$ mkdir -p workspace/lib workspace/classes/com/example
+$ cp my-driver.jar workspace/lib/
+$ cp build/classes/java/main/com/example/MyClass.class workspace/classes/com/example/
+$ docker run --name C8O -v "$PWD/workspace:/workspace" -d -p 28080:28080 convertigo
+```
+
+This is also useful when iterating on a custom Java extension without building a derived Convertigo image. Ensure that the mounted workspace is writable by the container at startup.
+
+## Trust custom certificate authorities
+
+The image is based on the Eclipse Temurin JDK image, which ships an entrypoint able to add certificate authorities to the JVM truststore. It is opt-in: set the `USE_SYSTEM_CA_CERTS` environment variable and mount the certificates, in PEM format with a `.crt` extension, in the `/certificates` directory. A file may contain several certificates.
+
+```console
+$ mkdir -p custom-ca
+$ cp company-root-ca.crt custom-ca/
+$ cp partner-intermediate-ca.crt custom-ca/
+$ docker run --name C8O \
+    -e USE_SYSTEM_CA_CERTS=1 \
+    -v "$PWD/custom-ca:/certificates:ro" \
+    -d -p 28080:28080 convertigo
+```
+
+At startup, the certificates are imported into a copy of the JDK truststore (the JDK installation is not modified, so this also works with an arbitrary non-root user) and the JVM is configured to use that copy through `JAVA_TOOL_OPTIONS`. The system certificate authorities of the image are imported as well. When the container runs as `root`, the certificates are also added to the system trust store, so command-line tools such as `curl` trust them too. In Kubernetes, mount a ConfigMap or Secret read-only at `/certificates`. The truststore is rebuilt at every container start: restart or recreate the container after adding, replacing or removing a certificate. The JVM reports the truststore it uses with a `Picked up JAVA_TOOL_OPTIONS` line at startup.
+
+This mechanism is documented by the [Eclipse Temurin image](https://hub.docker.com/_/eclipse-temurin) and is meant for the common case of a private or corporate certificate authority, typically behind a proxy performing TLS inspection. Users who need full control can provide their own complete JVM truststore through the standard Java configuration instead, for example `-e JAVA_OPTS="-Djavax.net.ssl.trustStore=/path/to/truststore -Djavax.net.ssl.trustStorePassword=..."`: options given in `JAVA_OPTS` take precedence over `JAVA_TOOL_OPTIONS`.
 
 ## Make image with pre-deployed projects
 
@@ -174,6 +301,8 @@ You can change the default administration account :
 $ docker run -d --name C8O -e CONVERTIGO_ADMIN_USER=administrator -e CONVERTIGO_ADMIN_PASSWORD=s3cret -p 28080:28080 convertigo
 ```
 
+These variables are startup conveniences. If `/workspace/configuration/engine.properties` already defines `admin.username` or `admin.password`, the matching environment variable is ignored to preserve the persisted configuration.
+
 ### `CONVERTIGO_ANONYMOUS_DASHBOARD` Environment variable
 
 You can allow anonymous access to `/convertigo/dashboard/` by setting:
@@ -181,6 +310,18 @@ You can allow anonymous access to `/convertigo/dashboard/` by setting:
 ```console
 $ docker run -d --name C8O -e CONVERTIGO_ANONYMOUS_DASHBOARD=true -p 28080:28080 convertigo
 ```
+
+If `/workspace/configuration/engine.properties` already defines `anonymous.dashboard`, `CONVERTIGO_ANONYMOUS_DASHBOARD` is ignored.
+
+### `PUBLIC_DOMAINS` Environment variable
+
+For production CORS configuration, you can replace the default `cors.policy = =Origin` behavior with an explicit list of public origins:
+
+```console
+$ docker run -d --name C8O -e PUBLIC_DOMAINS="https://app.example.com#https://admin.example.com" -p 28080:28080 convertigo
+```
+
+Values must match the full browser `Origin` header, including scheme and optional port. Multiple origins are separated with `#`. If `/workspace/configuration/engine.properties` already defines `cors.policy`, `PUBLIC_DOMAINS` is ignored. Use `JAVA_OPTS=-Dconvertigo.engine.cors.policy=...` only when you need an explicit JVM-level override.
 
 ## HTTPS / SSL Configuration
 
@@ -239,7 +380,7 @@ $ docker run -d --name C8O -v <my empty SSL folder>:/ssl -e SSL_SELFSIGNED=mycom
 
 ## `JAVA_OPTS` Environment variable
 
-Convertigo is based on a **Java** process with some defaults **JVM** options. You can override our defaults **JVM** options with you own.
+Convertigo is based on a **Java** process with default **JVM** options. You can add your own JVM options with this variable; the image keeps its required runtime options.
 
 Add any **Java JVM** options such as -D[something] :
 
@@ -256,14 +397,24 @@ Convertigo generates many logs in a **engine.log** file that can be consulted vi
 Log file still exists until you add the `LOG_FILE=false` environment variable :
 
 ```console
-    docker run -d --name C8O -e LOG_STDOUT=true -e LOG_FILE=false -p 28080:28080 convertigo
+$ docker run -d --name C8O -e LOG_STDOUT=true -e LOG_FILE=false -p 28080:28080 convertigo
 ```
+
+Add `LOG_STDOUT_FORMAT=json` to write one JSON object per line on the standard output, with the time, the level, the logger, the thread, the message, the stack trace and the contextual parameters (project, sequence, transaction, user, client IP...) as separate fields, or `LOG_STDOUT_FORMAT=json-ecs` for the same lines with the field names of the Elastic Common Schema (`@timestamp`, `log.level`, `error.stack_trace`, `user.name`, `convertigo.project`...). The **engine.log** file keeps its text format:
+
+```console
+$ docker run -d --name C8O -e LOG_STDOUT=true -e LOG_STDOUT_FORMAT=json -p 28080:28080 convertigo
+```
+
+To ship these logs to a log platform (Elasticsearch / Kibana, Graylog, IBM Cloud Logs...), let the collector of your infrastructure read the container's standard output: the log format, the multi-line rule and a Fluent Bit example are described in the [Centralize the logs](https://doc.convertigo.com/documentation/latest/operating-guide/production-deployment-recommendations/#centralize-the-logs) section of the Operating Guide.
 
 ## `JXMX` Environment variable
 
-Convertigo tries to allocate this amount of memory in the container and will automatically reduce it until the value is compatible for the Docker memory constraints. Once the best value found, it is used as `-Xmx=${JXMX}m` parameter for the JVM.
+Set `JXMX` to define the JVM heap size in MiB. The image then adds `-Xms128m -Xmx=${JXMX}m` to the JVM options. Make sure the container memory limit leaves room for memory outside the Java heap.
 
-The default `JXMX` value is `2048` and can be defined :
+When `JXMX` is not set, the image uses `-XX:MaxRAMPercentage=80` instead.
+
+For example:
 
 ```console
 $ docker run -d --name C8O -e JXMX="4096" -p 28080:28080 convertigo
@@ -330,8 +481,10 @@ Convertigo operates using the JVM (Java Virtual Machine). To enable remote debug
 The default `ENABLE_JDWP_DEBUG` value is **false** and can be defined this way:
 
 ```console
-$ docker run -d –name C8O -e ENABLE_JDWP_DEBUG=true -p 28080:28080 convertigo
+$ docker run -d --name C8O -e ENABLE_JDWP_DEBUG=true -p 28080:28080 -p 8000:8000 convertigo
 ```
+
+Do not expose port 8000 outside a trusted development network.
 
 ## Pre configurated `docker compose` stack
 

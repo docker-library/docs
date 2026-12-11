@@ -24,18 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.9.1-ubuntu`, `3.9-ubuntu`, `3.9.1`, `3.9`, `3`, `latest`, `ubuntu`](https://github.com/Kong/docker-kong/blob/af96ffd89b75f2e7a68cb90d0a3c4b4cd30d53fc/ubuntu/Dockerfile)
+-	[`3.9.5-ubuntu`, `3.9-ubuntu`, `3.9.5`, `3.9`, `3`, `latest`, `ubuntu`](https://github.com/Kong/docker-kong/blob/79c4f5b728bb04f102984b9568b051301f7f04dd/ubuntu/Dockerfile)
 
 -	[`3.8.0-ubuntu`, `3.8-ubuntu`, `3.8.0`, `3.8`](https://github.com/Kong/docker-kong/blob/1f5199f7da45c17f4344b811397e89899a160040/ubuntu/Dockerfile)
 
 -	[`3.4.2-ubuntu`, `3.4-ubuntu`, `3.4.2`, `3.4`](https://github.com/Kong/docker-kong/blob/e07de903edf213445a0540172d51529ac344b448/ubuntu/Dockerfile)
 
--	[`2.8.5-ubuntu`, `2.8-ubuntu`](https://github.com/Kong/docker-kong/blob/cdf93ae2106f998a2245a3eee6814b1ae68781af/ubuntu/Dockerfile)
-
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/kong/kong/issues](https://github.com/kong/kong/issues?q=)
+	[https://github.com/kong/kong/issues](https://github.com/kong/kong/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/kong/), [`arm64v8`](https://hub.docker.com/r/arm64v8/kong/)

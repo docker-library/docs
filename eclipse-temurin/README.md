@@ -28,463 +28,463 @@ WARNING:
 
 ## Simple Tags
 
--	[`8u482-b08-jdk-alpine-3.23`, `8-jdk-alpine-3.23`, `8-alpine-3.23`, `8u482-b08-jdk-alpine`, `8-jdk-alpine`, `8-alpine`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/alpine/3.23/Dockerfile)
+-	[`8u514-b01-jdk-alpine-3.24`, `8-jdk-alpine-3.24`, `8-alpine-3.24`, `8u514-b01-jdk-alpine`, `8-jdk-alpine`, `8-alpine`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/alpine/3.24/Dockerfile)
 
--	[`8u482-b08-jdk-alpine-3.22`, `8-jdk-alpine-3.22`, `8-alpine-3.22`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/alpine/3.22/Dockerfile)
+-	[`8u514-b01-jdk-alpine-3.23`, `8-jdk-alpine-3.23`, `8-alpine-3.23`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/alpine/3.23/Dockerfile)
 
--	[`8u482-b08-jdk-alpine-3.21`, `8-jdk-alpine-3.21`, `8-alpine-3.21`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/alpine/3.21/Dockerfile)
+-	[`8u514-b01-jdk-alpine-3.22`, `8-jdk-alpine-3.22`, `8-alpine-3.22`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/alpine/3.22/Dockerfile)
 
--	[`8u482-b08-jdk-noble`, `8-jdk-noble`, `8-noble`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/ubuntu/noble/Dockerfile)
+-	[`8u514-b01-jdk-resolute`, `8-jdk-resolute`, `8-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/ubuntu/resolute/Dockerfile)
 
--	[`8u482-b08-jdk-jammy`, `8-jdk-jammy`, `8-jammy`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/ubuntu/jammy/Dockerfile)
+-	[`8u514-b01-jdk-noble`, `8-jdk-noble`, `8-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/ubuntu/noble/Dockerfile)
 
--	[`8u482-b08-jdk-ubi10-minimal`, `8-jdk-ubi10-minimal`, `8-ubi10-minimal`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/ubi/ubi10-minimal/Dockerfile)
+-	[`8u514-b01-jdk-jammy`, `8-jdk-jammy`, `8-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/ubuntu/jammy/Dockerfile)
 
--	[`8u482-b08-jdk-ubi9-minimal`, `8-jdk-ubi9-minimal`, `8-ubi9-minimal`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/ubi/ubi9-minimal/Dockerfile)
+-	[`8u514-b01-jdk-ubi10-minimal`, `8-jdk-ubi10-minimal`, `8-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/ubi/ubi10-minimal/Dockerfile)
 
--	[`8u482-b08-jdk-windowsservercore-ltsc2022`, `8-jdk-windowsservercore-ltsc2022`, `8-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`8u514-b01-jdk-ubi9-minimal`, `8-jdk-ubi9-minimal`, `8-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/ubi/ubi9-minimal/Dockerfile)
 
--	[`8u482-b08-jdk-nanoserver-ltsc2022`, `8-jdk-nanoserver-ltsc2022`, `8-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`8u514-b01-jdk-windowsservercore-ltsc2022`, `8-jdk-windowsservercore-ltsc2022`, `8-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`8u482-b08-jdk-windowsservercore-ltsc2025`, `8-jdk-windowsservercore-ltsc2025`, `8-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`8u514-b01-jdk-nanoserver-ltsc2022`, `8-jdk-nanoserver-ltsc2022`, `8-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`8u482-b08-jdk-nanoserver-ltsc2025`, `8-jdk-nanoserver-ltsc2025`, `8-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`8u514-b01-jdk-windowsservercore-ltsc2025`, `8-jdk-windowsservercore-ltsc2025`, `8-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`8u482-b08-jre-alpine-3.23`, `8-jre-alpine-3.23`, `8u482-b08-jre-alpine`, `8-jre-alpine`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/alpine/3.23/Dockerfile)
+-	[`8u514-b01-jdk-nanoserver-ltsc2025`, `8-jdk-nanoserver-ltsc2025`, `8-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`8u482-b08-jre-alpine-3.22`, `8-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/alpine/3.22/Dockerfile)
+-	[`8u514-b01-jre-alpine-3.24`, `8-jre-alpine-3.24`, `8u514-b01-jre-alpine`, `8-jre-alpine`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/alpine/3.24/Dockerfile)
 
--	[`8u482-b08-jre-alpine-3.21`, `8-jre-alpine-3.21`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/alpine/3.21/Dockerfile)
+-	[`8u514-b01-jre-alpine-3.23`, `8-jre-alpine-3.23`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/alpine/3.23/Dockerfile)
 
--	[`8u482-b08-jre-noble`, `8-jre-noble`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/ubuntu/noble/Dockerfile)
+-	[`8u514-b01-jre-alpine-3.22`, `8-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/alpine/3.22/Dockerfile)
 
--	[`8u482-b08-jre-jammy`, `8-jre-jammy`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/ubuntu/jammy/Dockerfile)
+-	[`8u514-b01-jre-resolute`, `8-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/ubuntu/resolute/Dockerfile)
 
--	[`8u482-b08-jre-ubi10-minimal`, `8-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/ubi/ubi10-minimal/Dockerfile)
+-	[`8u514-b01-jre-noble`, `8-jre-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/ubuntu/noble/Dockerfile)
 
--	[`8u482-b08-jre-ubi9-minimal`, `8-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/ubi/ubi9-minimal/Dockerfile)
+-	[`8u514-b01-jre-jammy`, `8-jre-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/ubuntu/jammy/Dockerfile)
 
--	[`8u482-b08-jre-windowsservercore-ltsc2022`, `8-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`8u514-b01-jre-ubi10-minimal`, `8-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/ubi/ubi10-minimal/Dockerfile)
 
--	[`8u482-b08-jre-nanoserver-ltsc2022`, `8-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`8u514-b01-jre-ubi9-minimal`, `8-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/ubi/ubi9-minimal/Dockerfile)
 
--	[`8u482-b08-jre-windowsservercore-ltsc2025`, `8-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`8u514-b01-jre-windowsservercore-ltsc2022`, `8-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`8u482-b08-jre-nanoserver-ltsc2025`, `8-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`8u514-b01-jre-nanoserver-ltsc2022`, `8-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`11.0.31_11-jdk-alpine-3.23`, `11-jdk-alpine-3.23`, `11-alpine-3.23`, `11.0.31_11-jdk-alpine`, `11-jdk-alpine`, `11-alpine`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/alpine/3.23/Dockerfile)
+-	[`8u514-b01-jre-windowsservercore-ltsc2025`, `8-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`11.0.31_11-jdk-alpine-3.22`, `11-jdk-alpine-3.22`, `11-alpine-3.22`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/alpine/3.22/Dockerfile)
+-	[`8u514-b01-jre-nanoserver-ltsc2025`, `8-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`11.0.31_11-jdk-alpine-3.21`, `11-jdk-alpine-3.21`, `11-alpine-3.21`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/alpine/3.21/Dockerfile)
+-	[`11.0.33.1_1-jdk-alpine-3.24`, `11-jdk-alpine-3.24`, `11-alpine-3.24`, `11.0.33.1_1-jdk-alpine`, `11-jdk-alpine`, `11-alpine`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/alpine/3.24/Dockerfile)
 
--	[`11.0.31_11-jdk-resolute`, `11-jdk-resolute`, `11-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/11/jdk/ubuntu/resolute/Dockerfile)
+-	[`11.0.33.1_1-jdk-alpine-3.23`, `11-jdk-alpine-3.23`, `11-alpine-3.23`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/alpine/3.23/Dockerfile)
 
--	[`11.0.31_11-jdk-noble`, `11-jdk-noble`, `11-noble`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/ubuntu/noble/Dockerfile)
+-	[`11.0.33.1_1-jdk-alpine-3.22`, `11-jdk-alpine-3.22`, `11-alpine-3.22`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/alpine/3.22/Dockerfile)
 
--	[`11.0.31_11-jdk-jammy`, `11-jdk-jammy`, `11-jammy`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/ubuntu/jammy/Dockerfile)
+-	[`11.0.33.1_1-jdk-resolute`, `11-jdk-resolute`, `11-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/ubuntu/resolute/Dockerfile)
 
--	[`11.0.31_11-jdk-ubi10-minimal`, `11-jdk-ubi10-minimal`, `11-ubi10-minimal`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/ubi/ubi10-minimal/Dockerfile)
+-	[`11.0.33.1_1-jdk-noble`, `11-jdk-noble`, `11-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/ubuntu/noble/Dockerfile)
 
--	[`11.0.31_11-jdk-ubi9-minimal`, `11-jdk-ubi9-minimal`, `11-ubi9-minimal`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/ubi/ubi9-minimal/Dockerfile)
+-	[`11.0.33.1_1-jdk-jammy`, `11-jdk-jammy`, `11-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/ubuntu/jammy/Dockerfile)
 
--	[`11.0.31_11-jdk-windowsservercore-ltsc2022`, `11-jdk-windowsservercore-ltsc2022`, `11-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`11.0.33.1_1-jdk-ubi10-minimal`, `11-jdk-ubi10-minimal`, `11-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/ubi/ubi10-minimal/Dockerfile)
 
--	[`11.0.31_11-jdk-nanoserver-ltsc2022`, `11-jdk-nanoserver-ltsc2022`, `11-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`11.0.33.1_1-jdk-ubi9-minimal`, `11-jdk-ubi9-minimal`, `11-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/ubi/ubi9-minimal/Dockerfile)
 
--	[`11.0.31_11-jdk-windowsservercore-ltsc2025`, `11-jdk-windowsservercore-ltsc2025`, `11-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`11.0.33.1_1-jdk-windowsservercore-ltsc2022`, `11-jdk-windowsservercore-ltsc2022`, `11-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`11.0.31_11-jdk-nanoserver-ltsc2025`, `11-jdk-nanoserver-ltsc2025`, `11-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`11.0.33.1_1-jdk-nanoserver-ltsc2022`, `11-jdk-nanoserver-ltsc2022`, `11-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`11.0.31_11-jre-alpine-3.23`, `11-jre-alpine-3.23`, `11.0.31_11-jre-alpine`, `11-jre-alpine`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/alpine/3.23/Dockerfile)
+-	[`11.0.33.1_1-jdk-windowsservercore-ltsc2025`, `11-jdk-windowsservercore-ltsc2025`, `11-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`11.0.31_11-jre-alpine-3.22`, `11-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/alpine/3.22/Dockerfile)
+-	[`11.0.33.1_1-jdk-nanoserver-ltsc2025`, `11-jdk-nanoserver-ltsc2025`, `11-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`11.0.31_11-jre-alpine-3.21`, `11-jre-alpine-3.21`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/alpine/3.21/Dockerfile)
+-	[`11.0.33.1_1-jre-alpine-3.24`, `11-jre-alpine-3.24`, `11.0.33.1_1-jre-alpine`, `11-jre-alpine`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/alpine/3.24/Dockerfile)
 
--	[`11.0.31_11-jre-resolute`, `11-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/11/jre/ubuntu/resolute/Dockerfile)
+-	[`11.0.33.1_1-jre-alpine-3.23`, `11-jre-alpine-3.23`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/alpine/3.23/Dockerfile)
 
--	[`11.0.31_11-jre-noble`, `11-jre-noble`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/ubuntu/noble/Dockerfile)
+-	[`11.0.33.1_1-jre-alpine-3.22`, `11-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/alpine/3.22/Dockerfile)
 
--	[`11.0.31_11-jre-jammy`, `11-jre-jammy`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/ubuntu/jammy/Dockerfile)
+-	[`11.0.33.1_1-jre-resolute`, `11-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/ubuntu/resolute/Dockerfile)
 
--	[`11.0.31_11-jre-ubi10-minimal`, `11-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/ubi/ubi10-minimal/Dockerfile)
+-	[`11.0.33.1_1-jre-noble`, `11-jre-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/ubuntu/noble/Dockerfile)
 
--	[`11.0.31_11-jre-ubi9-minimal`, `11-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/ubi/ubi9-minimal/Dockerfile)
+-	[`11.0.33.1_1-jre-jammy`, `11-jre-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/ubuntu/jammy/Dockerfile)
 
--	[`11.0.31_11-jre-windowsservercore-ltsc2022`, `11-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`11.0.33.1_1-jre-ubi10-minimal`, `11-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/ubi/ubi10-minimal/Dockerfile)
 
--	[`11.0.31_11-jre-nanoserver-ltsc2022`, `11-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`11.0.33.1_1-jre-ubi9-minimal`, `11-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/ubi/ubi9-minimal/Dockerfile)
 
--	[`11.0.31_11-jre-windowsservercore-ltsc2025`, `11-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`11.0.33.1_1-jre-windowsservercore-ltsc2022`, `11-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`11.0.31_11-jre-nanoserver-ltsc2025`, `11-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`11.0.33.1_1-jre-nanoserver-ltsc2022`, `11-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`17.0.19_10-jdk-alpine-3.23`, `17-jdk-alpine-3.23`, `17-alpine-3.23`, `17.0.19_10-jdk-alpine`, `17-jdk-alpine`, `17-alpine`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/alpine/3.23/Dockerfile)
+-	[`11.0.33.1_1-jre-windowsservercore-ltsc2025`, `11-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`17.0.19_10-jdk-alpine-3.22`, `17-jdk-alpine-3.22`, `17-alpine-3.22`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/alpine/3.22/Dockerfile)
+-	[`11.0.33.1_1-jre-nanoserver-ltsc2025`, `11-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`17.0.19_10-jdk-alpine-3.21`, `17-jdk-alpine-3.21`, `17-alpine-3.21`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/alpine/3.21/Dockerfile)
+-	[`17.0.21.1_2-jdk-alpine-3.24`, `17-jdk-alpine-3.24`, `17-alpine-3.24`, `17.0.21.1_2-jdk-alpine`, `17-jdk-alpine`, `17-alpine`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/alpine/3.24/Dockerfile)
 
--	[`17.0.19_10-jdk-resolute`, `17-jdk-resolute`, `17-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/ubuntu/resolute/Dockerfile)
+-	[`17.0.21.1_2-jdk-alpine-3.23`, `17-jdk-alpine-3.23`, `17-alpine-3.23`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/alpine/3.23/Dockerfile)
 
--	[`17.0.19_10-jdk-noble`, `17-jdk-noble`, `17-noble`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/ubuntu/noble/Dockerfile)
+-	[`17.0.21.1_2-jdk-alpine-3.22`, `17-jdk-alpine-3.22`, `17-alpine-3.22`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/alpine/3.22/Dockerfile)
 
--	[`17.0.19_10-jdk-jammy`, `17-jdk-jammy`, `17-jammy`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/ubuntu/jammy/Dockerfile)
+-	[`17.0.21.1_2-jdk-resolute`, `17-jdk-resolute`, `17-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jdk/ubuntu/resolute/Dockerfile)
 
--	[`17.0.19_10-jdk-ubi10-minimal`, `17-jdk-ubi10-minimal`, `17-ubi10-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/ubi/ubi10-minimal/Dockerfile)
+-	[`17.0.21.1_2-jdk-noble`, `17-jdk-noble`, `17-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jdk/ubuntu/noble/Dockerfile)
 
--	[`17.0.19_10-jdk-ubi9-minimal`, `17-jdk-ubi9-minimal`, `17-ubi9-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/ubi/ubi9-minimal/Dockerfile)
+-	[`17.0.21.1_2-jdk-jammy`, `17-jdk-jammy`, `17-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jdk/ubuntu/jammy/Dockerfile)
 
--	[`17.0.19_10-jdk-windowsservercore-ltsc2022`, `17-jdk-windowsservercore-ltsc2022`, `17-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`17.0.21.1_2-jdk-ubi10-minimal`, `17-jdk-ubi10-minimal`, `17-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jdk/ubi/ubi10-minimal/Dockerfile)
 
--	[`17.0.19_10-jdk-nanoserver-ltsc2022`, `17-jdk-nanoserver-ltsc2022`, `17-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`17.0.21.1_2-jdk-ubi9-minimal`, `17-jdk-ubi9-minimal`, `17-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jdk/ubi/ubi9-minimal/Dockerfile)
 
--	[`17.0.19_10-jdk-windowsservercore-ltsc2025`, `17-jdk-windowsservercore-ltsc2025`, `17-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`17.0.21.1_2-jdk-windowsservercore-ltsc2022`, `17-jdk-windowsservercore-ltsc2022`, `17-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`17.0.19_10-jdk-nanoserver-ltsc2025`, `17-jdk-nanoserver-ltsc2025`, `17-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`17.0.21.1_2-jdk-nanoserver-ltsc2022`, `17-jdk-nanoserver-ltsc2022`, `17-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`17.0.19_10-jre-alpine-3.23`, `17-jre-alpine-3.23`, `17.0.19_10-jre-alpine`, `17-jre-alpine`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/alpine/3.23/Dockerfile)
+-	[`17.0.21.1_2-jdk-windowsservercore-ltsc2025`, `17-jdk-windowsservercore-ltsc2025`, `17-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`17.0.19_10-jre-alpine-3.22`, `17-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/alpine/3.22/Dockerfile)
+-	[`17.0.21.1_2-jdk-nanoserver-ltsc2025`, `17-jdk-nanoserver-ltsc2025`, `17-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`17.0.19_10-jre-alpine-3.21`, `17-jre-alpine-3.21`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/alpine/3.21/Dockerfile)
+-	[`17.0.21.1_2-jre-alpine-3.24`, `17-jre-alpine-3.24`, `17.0.21.1_2-jre-alpine`, `17-jre-alpine`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/alpine/3.24/Dockerfile)
 
--	[`17.0.19_10-jre-resolute`, `17-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/ubuntu/resolute/Dockerfile)
+-	[`17.0.21.1_2-jre-alpine-3.23`, `17-jre-alpine-3.23`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/alpine/3.23/Dockerfile)
 
--	[`17.0.19_10-jre-noble`, `17-jre-noble`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/ubuntu/noble/Dockerfile)
+-	[`17.0.21.1_2-jre-alpine-3.22`, `17-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/alpine/3.22/Dockerfile)
 
--	[`17.0.19_10-jre-jammy`, `17-jre-jammy`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/ubuntu/jammy/Dockerfile)
+-	[`17.0.21.1_2-jre-resolute`, `17-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jre/ubuntu/resolute/Dockerfile)
 
--	[`17.0.19_10-jre-ubi10-minimal`, `17-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/ubi/ubi10-minimal/Dockerfile)
+-	[`17.0.21.1_2-jre-noble`, `17-jre-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jre/ubuntu/noble/Dockerfile)
 
--	[`17.0.19_10-jre-ubi9-minimal`, `17-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/ubi/ubi9-minimal/Dockerfile)
+-	[`17.0.21.1_2-jre-jammy`, `17-jre-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jre/ubuntu/jammy/Dockerfile)
 
--	[`17.0.19_10-jre-windowsservercore-ltsc2022`, `17-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`17.0.21.1_2-jre-ubi10-minimal`, `17-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jre/ubi/ubi10-minimal/Dockerfile)
 
--	[`17.0.19_10-jre-nanoserver-ltsc2022`, `17-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`17.0.21.1_2-jre-ubi9-minimal`, `17-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jre/ubi/ubi9-minimal/Dockerfile)
 
--	[`17.0.19_10-jre-windowsservercore-ltsc2025`, `17-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`17.0.21.1_2-jre-windowsservercore-ltsc2022`, `17-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`17.0.19_10-jre-nanoserver-ltsc2025`, `17-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`17.0.21.1_2-jre-nanoserver-ltsc2022`, `17-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`21.0.11_10-jdk-alpine-3.23`, `21-jdk-alpine-3.23`, `21-alpine-3.23`, `21.0.11_10-jdk-alpine`, `21-jdk-alpine`, `21-alpine`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/alpine/3.23/Dockerfile)
+-	[`17.0.21.1_2-jre-windowsservercore-ltsc2025`, `17-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`21.0.11_10-jdk-alpine-3.22`, `21-jdk-alpine-3.22`, `21-alpine-3.22`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/alpine/3.22/Dockerfile)
+-	[`17.0.21.1_2-jre-nanoserver-ltsc2025`, `17-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`21.0.11_10-jdk-alpine-3.21`, `21-jdk-alpine-3.21`, `21-alpine-3.21`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/alpine/3.21/Dockerfile)
+-	[`21.0.13.1_2-jdk-alpine-3.24`, `21-jdk-alpine-3.24`, `21-alpine-3.24`, `21.0.13.1_2-jdk-alpine`, `21-jdk-alpine`, `21-alpine`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/alpine/3.24/Dockerfile)
 
--	[`21.0.11_10-jdk-resolute`, `21-jdk-resolute`, `21-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/ubuntu/resolute/Dockerfile)
+-	[`21.0.13.1_2-jdk-alpine-3.23`, `21-jdk-alpine-3.23`, `21-alpine-3.23`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/alpine/3.23/Dockerfile)
 
--	[`21.0.11_10-jdk-noble`, `21-jdk-noble`, `21-noble`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/ubuntu/noble/Dockerfile)
+-	[`21.0.13.1_2-jdk-alpine-3.22`, `21-jdk-alpine-3.22`, `21-alpine-3.22`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/alpine/3.22/Dockerfile)
 
--	[`21.0.11_10-jdk-jammy`, `21-jdk-jammy`, `21-jammy`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/ubuntu/jammy/Dockerfile)
+-	[`21.0.13.1_2-jdk-resolute`, `21-jdk-resolute`, `21-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jdk/ubuntu/resolute/Dockerfile)
 
--	[`21.0.11_10-jdk-ubi10-minimal`, `21-jdk-ubi10-minimal`, `21-ubi10-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/ubi/ubi10-minimal/Dockerfile)
+-	[`21.0.13.1_2-jdk-noble`, `21-jdk-noble`, `21-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jdk/ubuntu/noble/Dockerfile)
 
--	[`21.0.11_10-jdk-ubi9-minimal`, `21-jdk-ubi9-minimal`, `21-ubi9-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/ubi/ubi9-minimal/Dockerfile)
+-	[`21.0.13.1_2-jdk-jammy`, `21-jdk-jammy`, `21-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jdk/ubuntu/jammy/Dockerfile)
 
--	[`21.0.11_10-jdk-windowsservercore-ltsc2022`, `21-jdk-windowsservercore-ltsc2022`, `21-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`21.0.13.1_2-jdk-ubi10-minimal`, `21-jdk-ubi10-minimal`, `21-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jdk/ubi/ubi10-minimal/Dockerfile)
 
--	[`21.0.11_10-jdk-nanoserver-ltsc2022`, `21-jdk-nanoserver-ltsc2022`, `21-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`21.0.13.1_2-jdk-ubi9-minimal`, `21-jdk-ubi9-minimal`, `21-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jdk/ubi/ubi9-minimal/Dockerfile)
 
--	[`21.0.11_10-jdk-windowsservercore-ltsc2025`, `21-jdk-windowsservercore-ltsc2025`, `21-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`21.0.13.1_2-jdk-windowsservercore-ltsc2022`, `21-jdk-windowsservercore-ltsc2022`, `21-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`21.0.11_10-jdk-nanoserver-ltsc2025`, `21-jdk-nanoserver-ltsc2025`, `21-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`21.0.13.1_2-jdk-nanoserver-ltsc2022`, `21-jdk-nanoserver-ltsc2022`, `21-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`21.0.11_10-jre-alpine-3.23`, `21-jre-alpine-3.23`, `21.0.11_10-jre-alpine`, `21-jre-alpine`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/alpine/3.23/Dockerfile)
+-	[`21.0.13.1_2-jdk-windowsservercore-ltsc2025`, `21-jdk-windowsservercore-ltsc2025`, `21-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`21.0.11_10-jre-alpine-3.22`, `21-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/alpine/3.22/Dockerfile)
+-	[`21.0.13.1_2-jdk-nanoserver-ltsc2025`, `21-jdk-nanoserver-ltsc2025`, `21-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`21.0.11_10-jre-alpine-3.21`, `21-jre-alpine-3.21`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/alpine/3.21/Dockerfile)
+-	[`21.0.13.1_2-jre-alpine-3.24`, `21-jre-alpine-3.24`, `21.0.13.1_2-jre-alpine`, `21-jre-alpine`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/alpine/3.24/Dockerfile)
 
--	[`21.0.11_10-jre-resolute`, `21-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/ubuntu/resolute/Dockerfile)
+-	[`21.0.13.1_2-jre-alpine-3.23`, `21-jre-alpine-3.23`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/alpine/3.23/Dockerfile)
 
--	[`21.0.11_10-jre-noble`, `21-jre-noble`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/ubuntu/noble/Dockerfile)
+-	[`21.0.13.1_2-jre-alpine-3.22`, `21-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/alpine/3.22/Dockerfile)
 
--	[`21.0.11_10-jre-jammy`, `21-jre-jammy`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/ubuntu/jammy/Dockerfile)
+-	[`21.0.13.1_2-jre-resolute`, `21-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jre/ubuntu/resolute/Dockerfile)
 
--	[`21.0.11_10-jre-ubi10-minimal`, `21-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/ubi/ubi10-minimal/Dockerfile)
+-	[`21.0.13.1_2-jre-noble`, `21-jre-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jre/ubuntu/noble/Dockerfile)
 
--	[`21.0.11_10-jre-ubi9-minimal`, `21-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/ubi/ubi9-minimal/Dockerfile)
+-	[`21.0.13.1_2-jre-jammy`, `21-jre-jammy`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jre/ubuntu/jammy/Dockerfile)
 
--	[`21.0.11_10-jre-windowsservercore-ltsc2022`, `21-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`21.0.13.1_2-jre-ubi10-minimal`, `21-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jre/ubi/ubi10-minimal/Dockerfile)
 
--	[`21.0.11_10-jre-nanoserver-ltsc2022`, `21-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`21.0.13.1_2-jre-ubi9-minimal`, `21-jre-ubi9-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jre/ubi/ubi9-minimal/Dockerfile)
 
--	[`21.0.11_10-jre-windowsservercore-ltsc2025`, `21-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`21.0.13.1_2-jre-windowsservercore-ltsc2022`, `21-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`21.0.11_10-jre-nanoserver-ltsc2025`, `21-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`21.0.13.1_2-jre-nanoserver-ltsc2022`, `21-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`25.0.3_9-jdk-alpine-3.23`, `25-jdk-alpine-3.23`, `25-alpine-3.23`, `25.0.3_9-jdk-alpine`, `25-jdk-alpine`, `25-alpine`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/alpine/3.23/Dockerfile)
+-	[`21.0.13.1_2-jre-windowsservercore-ltsc2025`, `21-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`25.0.3_9-jdk-alpine-3.22`, `25-jdk-alpine-3.22`, `25-alpine-3.22`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/alpine/3.22/Dockerfile)
+-	[`21.0.13.1_2-jre-nanoserver-ltsc2025`, `21-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`25.0.3_9-jdk-alpine-3.21`, `25-jdk-alpine-3.21`, `25-alpine-3.21`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/alpine/3.21/Dockerfile)
+-	[`25.0.5.1_2-jdk-alpine-3.24`, `25-jdk-alpine-3.24`, `25-alpine-3.24`, `25.0.5.1_2-jdk-alpine`, `25-jdk-alpine`, `25-alpine`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/alpine/3.24/Dockerfile)
 
--	[`25.0.3_9-jdk-resolute`, `25-jdk-resolute`, `25-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/25/jdk/ubuntu/resolute/Dockerfile)
+-	[`25.0.5.1_2-jdk-alpine-3.23`, `25-jdk-alpine-3.23`, `25-alpine-3.23`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/alpine/3.23/Dockerfile)
 
--	[`25.0.3_9-jdk-noble`, `25-jdk-noble`, `25-noble`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/ubuntu/noble/Dockerfile)
+-	[`25.0.5.1_2-jdk-alpine-3.22`, `25-jdk-alpine-3.22`, `25-alpine-3.22`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/alpine/3.22/Dockerfile)
 
--	[`25.0.3_9-jdk-jammy`, `25-jdk-jammy`, `25-jammy`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/ubuntu/jammy/Dockerfile)
+-	[`25.0.5.1_2-jdk-resolute`, `25-jdk-resolute`, `25-resolute`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/ubuntu/resolute/Dockerfile)
 
--	[`25.0.3_9-jdk-ubi10-minimal`, `25-jdk-ubi10-minimal`, `25-ubi10-minimal`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/ubi/ubi10-minimal/Dockerfile)
+-	[`25.0.5.1_2-jdk-noble`, `25-jdk-noble`, `25-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/25/jdk/ubuntu/noble/Dockerfile)
 
--	[`25.0.3_9-jdk-windowsservercore-ltsc2022`, `25-jdk-windowsservercore-ltsc2022`, `25-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`25.0.5.1_2-jdk-jammy`, `25-jdk-jammy`, `25-jammy`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/ubuntu/jammy/Dockerfile)
 
--	[`25.0.3_9-jdk-nanoserver-ltsc2022`, `25-jdk-nanoserver-ltsc2022`, `25-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`25.0.5.1_2-jdk-ubi10-minimal`, `25-jdk-ubi10-minimal`, `25-ubi10-minimal`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/ubi/ubi10-minimal/Dockerfile)
 
--	[`25.0.3_9-jdk-windowsservercore-ltsc2025`, `25-jdk-windowsservercore-ltsc2025`, `25-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`25.0.5.1_2-jdk-windowsservercore-ltsc2022`, `25-jdk-windowsservercore-ltsc2022`, `25-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`25.0.3_9-jdk-nanoserver-ltsc2025`, `25-jdk-nanoserver-ltsc2025`, `25-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`25.0.5.1_2-jdk-nanoserver-ltsc2022`, `25-jdk-nanoserver-ltsc2022`, `25-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`25.0.3_9-jre-alpine-3.23`, `25-jre-alpine-3.23`, `25.0.3_9-jre-alpine`, `25-jre-alpine`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/alpine/3.23/Dockerfile)
+-	[`25.0.5.1_2-jdk-windowsservercore-ltsc2025`, `25-jdk-windowsservercore-ltsc2025`, `25-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`25.0.3_9-jre-alpine-3.22`, `25-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/alpine/3.22/Dockerfile)
+-	[`25.0.5.1_2-jdk-nanoserver-ltsc2025`, `25-jdk-nanoserver-ltsc2025`, `25-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`25.0.3_9-jre-alpine-3.21`, `25-jre-alpine-3.21`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/alpine/3.21/Dockerfile)
+-	[`25.0.5.1_2-jre-alpine-3.24`, `25-jre-alpine-3.24`, `25.0.5.1_2-jre-alpine`, `25-jre-alpine`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/alpine/3.24/Dockerfile)
 
--	[`25.0.3_9-jre-resolute`, `25-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/25/jre/ubuntu/resolute/Dockerfile)
+-	[`25.0.5.1_2-jre-alpine-3.23`, `25-jre-alpine-3.23`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/alpine/3.23/Dockerfile)
 
--	[`25.0.3_9-jre-noble`, `25-jre-noble`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/ubuntu/noble/Dockerfile)
+-	[`25.0.5.1_2-jre-alpine-3.22`, `25-jre-alpine-3.22`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/alpine/3.22/Dockerfile)
 
--	[`25.0.3_9-jre-jammy`, `25-jre-jammy`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/ubuntu/jammy/Dockerfile)
+-	[`25.0.5.1_2-jre-resolute`, `25-jre-resolute`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/ubuntu/resolute/Dockerfile)
 
--	[`25.0.3_9-jre-ubi10-minimal`, `25-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/ubi/ubi10-minimal/Dockerfile)
+-	[`25.0.5.1_2-jre-noble`, `25-jre-noble`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/25/jre/ubuntu/noble/Dockerfile)
 
--	[`25.0.3_9-jre-windowsservercore-ltsc2022`, `25-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`25.0.5.1_2-jre-jammy`, `25-jre-jammy`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/ubuntu/jammy/Dockerfile)
 
--	[`25.0.3_9-jre-nanoserver-ltsc2022`, `25-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`25.0.5.1_2-jre-ubi10-minimal`, `25-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/ubi/ubi10-minimal/Dockerfile)
 
--	[`25.0.3_9-jre-windowsservercore-ltsc2025`, `25-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`25.0.5.1_2-jre-windowsservercore-ltsc2022`, `25-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`25.0.3_9-jre-nanoserver-ltsc2025`, `25-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`25.0.5.1_2-jre-nanoserver-ltsc2022`, `25-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`26_35-jdk-alpine-3.23`, `26-jdk-alpine-3.23`, `26-alpine-3.23`, `26_35-jdk-alpine`, `26-jdk-alpine`, `26-alpine`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/alpine/3.23/Dockerfile)
+-	[`25.0.5.1_2-jre-windowsservercore-ltsc2025`, `25-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`26_35-jdk-noble`, `26-jdk-noble`, `26-noble`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/ubuntu/noble/Dockerfile)
+-	[`25.0.5.1_2-jre-nanoserver-ltsc2025`, `25-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`26_35-jdk-jammy`, `26-jdk-jammy`, `26-jammy`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/ubuntu/jammy/Dockerfile)
+-	[`27.0.1.1_4-jdk-alpine-3.24`, `27-jdk-alpine-3.24`, `27-alpine-3.24`, `27.0.1.1_4-jdk-alpine`, `27-jdk-alpine`, `27-alpine`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/alpine/3.24/Dockerfile)
 
--	[`26_35-jdk-ubi10-minimal`, `26-jdk-ubi10-minimal`, `26-ubi10-minimal`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/ubi/ubi10-minimal/Dockerfile)
+-	[`27.0.1.1_4-jdk-resolute`, `27-jdk-resolute`, `27-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/ubuntu/resolute/Dockerfile)
 
--	[`26_35-jdk-windowsservercore-ltsc2022`, `26-jdk-windowsservercore-ltsc2022`, `26-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`27.0.1.1_4-jdk-ubi10-minimal`, `27-jdk-ubi10-minimal`, `27-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/ubi/ubi10-minimal/Dockerfile)
 
--	[`26_35-jdk-nanoserver-ltsc2022`, `26-jdk-nanoserver-ltsc2022`, `26-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`27.0.1.1_4-jdk-windowsservercore-ltsc2022`, `27-jdk-windowsservercore-ltsc2022`, `27-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`26_35-jdk-windowsservercore-ltsc2025`, `26-jdk-windowsservercore-ltsc2025`, `26-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`27.0.1.1_4-jdk-nanoserver-ltsc2022`, `27-jdk-nanoserver-ltsc2022`, `27-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`26_35-jdk-nanoserver-ltsc2025`, `26-jdk-nanoserver-ltsc2025`, `26-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`27.0.1.1_4-jdk-windowsservercore-ltsc2025`, `27-jdk-windowsservercore-ltsc2025`, `27-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`26_35-jre-alpine-3.23`, `26-jre-alpine-3.23`, `26_35-jre-alpine`, `26-jre-alpine`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/alpine/3.23/Dockerfile)
+-	[`27.0.1.1_4-jdk-nanoserver-ltsc2025`, `27-jdk-nanoserver-ltsc2025`, `27-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`26_35-jre-noble`, `26-jre-noble`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/ubuntu/noble/Dockerfile)
+-	[`27.0.1.1_4-jre-alpine-3.24`, `27-jre-alpine-3.24`, `27.0.1.1_4-jre-alpine`, `27-jre-alpine`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/alpine/3.24/Dockerfile)
 
--	[`26_35-jre-jammy`, `26-jre-jammy`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/ubuntu/jammy/Dockerfile)
+-	[`27.0.1.1_4-jre-resolute`, `27-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/ubuntu/resolute/Dockerfile)
 
--	[`26_35-jre-ubi10-minimal`, `26-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/ubi/ubi10-minimal/Dockerfile)
+-	[`27.0.1.1_4-jre-ubi10-minimal`, `27-jre-ubi10-minimal`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/ubi/ubi10-minimal/Dockerfile)
 
--	[`26_35-jre-windowsservercore-ltsc2022`, `26-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`27.0.1.1_4-jre-windowsservercore-ltsc2022`, `27-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`26_35-jre-nanoserver-ltsc2022`, `26-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`27.0.1.1_4-jre-nanoserver-ltsc2022`, `27-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`26_35-jre-windowsservercore-ltsc2025`, `26-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`27.0.1.1_4-jre-windowsservercore-ltsc2025`, `27-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`26_35-jre-nanoserver-ltsc2025`, `26-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`27.0.1.1_4-jre-nanoserver-ltsc2025`, `27-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
 ## Shared Tags
 
--	`8u482-b08-jdk`, `8-jdk`, `8`:
+-	`8u514-b01-jdk`, `8-jdk`, `8`:
 
-	-	[`8u482-b08-jdk-noble`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/ubuntu/noble/Dockerfile)
-	-	[`8u482-b08-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`8u482-b08-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8u514-b01-jdk-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/ubuntu/resolute/Dockerfile)
+	-	[`8u514-b01-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8u514-b01-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`8u482-b08-jdk-windowsservercore`, `8-jdk-windowsservercore`, `8-windowsservercore`:
+-	`8u514-b01-jdk-windowsservercore`, `8-jdk-windowsservercore`, `8-windowsservercore`:
 
-	-	[`8u482-b08-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`8u482-b08-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8u514-b01-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8u514-b01-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`8u482-b08-jdk-nanoserver`, `8-jdk-nanoserver`, `8-nanoserver`:
+-	`8u514-b01-jdk-nanoserver`, `8-jdk-nanoserver`, `8-nanoserver`:
 
-	-	[`8u482-b08-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`8u482-b08-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`8u514-b01-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`8u514-b01-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`8u482-b08-jre`, `8-jre`:
+-	`8u514-b01-jre`, `8-jre`:
 
-	-	[`8u482-b08-jre-noble`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/ubuntu/noble/Dockerfile)
-	-	[`8u482-b08-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`8u482-b08-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8u514-b01-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/ubuntu/resolute/Dockerfile)
+	-	[`8u514-b01-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8u514-b01-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`8u482-b08-jre-windowsservercore`, `8-jre-windowsservercore`:
+-	`8u514-b01-jre-windowsservercore`, `8-jre-windowsservercore`:
 
-	-	[`8u482-b08-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`8u482-b08-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8u514-b01-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8u514-b01-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`8u482-b08-jre-nanoserver`, `8-jre-nanoserver`:
+-	`8u514-b01-jre-nanoserver`, `8-jre-nanoserver`:
 
-	-	[`8u482-b08-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`8u482-b08-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/a475d69551c1fa735bb4bd1570b7c908691525b2/8/jre/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`8u514-b01-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`8u514-b01-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/8/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`11.0.31_11-jdk`, `11-jdk`, `11`:
+-	`11.0.33.1_1-jdk`, `11-jdk`, `11`:
 
-	-	[`11.0.31_11-jdk-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/11/jdk/ubuntu/resolute/Dockerfile)
-	-	[`11.0.31_11-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`11.0.31_11-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`11.0.33.1_1-jdk-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/ubuntu/resolute/Dockerfile)
+	-	[`11.0.33.1_1-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`11.0.33.1_1-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`11.0.31_11-jdk-windowsservercore`, `11-jdk-windowsservercore`, `11-windowsservercore`:
+-	`11.0.33.1_1-jdk-windowsservercore`, `11-jdk-windowsservercore`, `11-windowsservercore`:
 
-	-	[`11.0.31_11-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`11.0.31_11-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`11.0.33.1_1-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`11.0.33.1_1-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`11.0.31_11-jdk-nanoserver`, `11-jdk-nanoserver`, `11-nanoserver`:
+-	`11.0.33.1_1-jdk-nanoserver`, `11-jdk-nanoserver`, `11-nanoserver`:
 
-	-	[`11.0.31_11-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`11.0.31_11-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`11.0.33.1_1-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`11.0.33.1_1-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`11.0.31_11-jre`, `11-jre`:
+-	`11.0.33.1_1-jre`, `11-jre`:
 
-	-	[`11.0.31_11-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/11/jre/ubuntu/resolute/Dockerfile)
-	-	[`11.0.31_11-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`11.0.31_11-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`11.0.33.1_1-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/ubuntu/resolute/Dockerfile)
+	-	[`11.0.33.1_1-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`11.0.33.1_1-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`11.0.31_11-jre-windowsservercore`, `11-jre-windowsservercore`:
+-	`11.0.33.1_1-jre-windowsservercore`, `11-jre-windowsservercore`:
 
-	-	[`11.0.31_11-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`11.0.31_11-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`11.0.33.1_1-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`11.0.33.1_1-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`11.0.31_11-jre-nanoserver`, `11-jre-nanoserver`:
+-	`11.0.33.1_1-jre-nanoserver`, `11-jre-nanoserver`:
 
-	-	[`11.0.31_11-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`11.0.31_11-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/d16e9c8fa81e491677d171f7cb80cd8f19d7c499/11/jre/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`11.0.33.1_1-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`11.0.33.1_1-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/11/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`17.0.19_10-jdk`, `17-jdk`, `17`:
+-	`17.0.21.1_2-jdk`, `17-jdk`, `17`:
 
-	-	[`17.0.19_10-jdk-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/ubuntu/resolute/Dockerfile)
-	-	[`17.0.19_10-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`17.0.19_10-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`17.0.21.1_2-jdk-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jdk/ubuntu/resolute/Dockerfile)
+	-	[`17.0.21.1_2-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`17.0.21.1_2-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`17.0.19_10-jdk-windowsservercore`, `17-jdk-windowsservercore`, `17-windowsservercore`:
+-	`17.0.21.1_2-jdk-windowsservercore`, `17-jdk-windowsservercore`, `17-windowsservercore`:
 
-	-	[`17.0.19_10-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`17.0.19_10-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`17.0.21.1_2-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`17.0.21.1_2-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`17.0.19_10-jdk-nanoserver`, `17-jdk-nanoserver`, `17-nanoserver`:
+-	`17.0.21.1_2-jdk-nanoserver`, `17-jdk-nanoserver`, `17-nanoserver`:
 
-	-	[`17.0.19_10-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`17.0.19_10-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`17.0.21.1_2-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`17.0.21.1_2-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`17.0.19_10-jre`, `17-jre`:
+-	`17.0.21.1_2-jre`, `17-jre`:
 
-	-	[`17.0.19_10-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/ubuntu/resolute/Dockerfile)
-	-	[`17.0.19_10-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`17.0.19_10-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`17.0.21.1_2-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/17/jre/ubuntu/resolute/Dockerfile)
+	-	[`17.0.21.1_2-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`17.0.21.1_2-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`17.0.19_10-jre-windowsservercore`, `17-jre-windowsservercore`:
+-	`17.0.21.1_2-jre-windowsservercore`, `17-jre-windowsservercore`:
 
-	-	[`17.0.19_10-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`17.0.19_10-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`17.0.21.1_2-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`17.0.21.1_2-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`17.0.19_10-jre-nanoserver`, `17-jre-nanoserver`:
+-	`17.0.21.1_2-jre-nanoserver`, `17-jre-nanoserver`:
 
-	-	[`17.0.19_10-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`17.0.19_10-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/17/jre/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`17.0.21.1_2-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`17.0.21.1_2-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/17/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`21.0.11_10-jdk`, `21-jdk`, `21`:
+-	`21.0.13.1_2-jdk`, `21-jdk`, `21`:
 
-	-	[`21.0.11_10-jdk-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/ubuntu/resolute/Dockerfile)
-	-	[`21.0.11_10-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`21.0.11_10-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`21.0.13.1_2-jdk-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jdk/ubuntu/resolute/Dockerfile)
+	-	[`21.0.13.1_2-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`21.0.13.1_2-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`21.0.11_10-jdk-windowsservercore`, `21-jdk-windowsservercore`, `21-windowsservercore`:
+-	`21.0.13.1_2-jdk-windowsservercore`, `21-jdk-windowsservercore`, `21-windowsservercore`:
 
-	-	[`21.0.11_10-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`21.0.11_10-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`21.0.13.1_2-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`21.0.13.1_2-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`21.0.11_10-jdk-nanoserver`, `21-jdk-nanoserver`, `21-nanoserver`:
+-	`21.0.13.1_2-jdk-nanoserver`, `21-jdk-nanoserver`, `21-nanoserver`:
 
-	-	[`21.0.11_10-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`21.0.11_10-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`21.0.13.1_2-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`21.0.13.1_2-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`21.0.11_10-jre`, `21-jre`:
+-	`21.0.13.1_2-jre`, `21-jre`:
 
-	-	[`21.0.11_10-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/ubuntu/resolute/Dockerfile)
-	-	[`21.0.11_10-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`21.0.11_10-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`21.0.13.1_2-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/21/jre/ubuntu/resolute/Dockerfile)
+	-	[`21.0.13.1_2-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`21.0.13.1_2-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`21.0.11_10-jre-windowsservercore`, `21-jre-windowsservercore`:
+-	`21.0.13.1_2-jre-windowsservercore`, `21-jre-windowsservercore`:
 
-	-	[`21.0.11_10-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`21.0.11_10-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`21.0.13.1_2-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`21.0.13.1_2-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`21.0.11_10-jre-nanoserver`, `21-jre-nanoserver`:
+-	`21.0.13.1_2-jre-nanoserver`, `21-jre-nanoserver`:
 
-	-	[`21.0.11_10-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`21.0.11_10-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/21/jre/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`21.0.13.1_2-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`21.0.13.1_2-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/21/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`25.0.3_9-jdk`, `25-jdk`, `25`, `latest`:
+-	`25.0.5.1_2-jdk`, `25-jdk`, `25`, `latest`:
 
-	-	[`25.0.3_9-jdk-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/25/jdk/ubuntu/resolute/Dockerfile)
-	-	[`25.0.3_9-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`25.0.3_9-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`25.0.5.1_2-jdk-resolute`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/ubuntu/resolute/Dockerfile)
+	-	[`25.0.5.1_2-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`25.0.5.1_2-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`25.0.3_9-jdk-windowsservercore`, `25-jdk-windowsservercore`, `25-windowsservercore`:
+-	`25.0.5.1_2-jdk-windowsservercore`, `25-jdk-windowsservercore`, `25-windowsservercore`:
 
-	-	[`25.0.3_9-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`25.0.3_9-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`25.0.5.1_2-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`25.0.5.1_2-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`25.0.3_9-jdk-nanoserver`, `25-jdk-nanoserver`, `25-nanoserver`:
+-	`25.0.5.1_2-jdk-nanoserver`, `25-jdk-nanoserver`, `25-nanoserver`:
 
-	-	[`25.0.3_9-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`25.0.3_9-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`25.0.5.1_2-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`25.0.5.1_2-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`25.0.3_9-jre`, `25-jre`:
+-	`25.0.5.1_2-jre`, `25-jre`:
 
-	-	[`25.0.3_9-jre-resolute`](https://github.com/adoptium/containers/blob/df6138afaf1b564116e895b0acd51d70e11cd996/25/jre/ubuntu/resolute/Dockerfile)
-	-	[`25.0.3_9-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`25.0.3_9-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`25.0.5.1_2-jre-resolute`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/ubuntu/resolute/Dockerfile)
+	-	[`25.0.5.1_2-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`25.0.5.1_2-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`25.0.3_9-jre-windowsservercore`, `25-jre-windowsservercore`:
+-	`25.0.5.1_2-jre-windowsservercore`, `25-jre-windowsservercore`:
 
-	-	[`25.0.3_9-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`25.0.3_9-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`25.0.5.1_2-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`25.0.5.1_2-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`25.0.3_9-jre-nanoserver`, `25-jre-nanoserver`:
+-	`25.0.5.1_2-jre-nanoserver`, `25-jre-nanoserver`:
 
-	-	[`25.0.3_9-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`25.0.3_9-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/f39414c99e9d615874425d0937d692fed533dfb2/25/jre/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`25.0.5.1_2-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`25.0.5.1_2-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/717fd25f8e0008b474f813353a9608ff01ad64ea/25/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`26_35-jdk`, `26-jdk`, `26`:
+-	`27.0.1.1_4-jdk`, `27-jdk`, `27`:
 
-	-	[`26_35-jdk-noble`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/ubuntu/noble/Dockerfile)
-	-	[`26_35-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`26_35-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`27.0.1.1_4-jdk-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/ubuntu/resolute/Dockerfile)
+	-	[`27.0.1.1_4-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`27.0.1.1_4-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`26_35-jdk-windowsservercore`, `26-jdk-windowsservercore`, `26-windowsservercore`:
+-	`27.0.1.1_4-jdk-windowsservercore`, `27-jdk-windowsservercore`, `27-windowsservercore`:
 
-	-	[`26_35-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`26_35-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`27.0.1.1_4-jdk-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`27.0.1.1_4-jdk-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`26_35-jdk-nanoserver`, `26-jdk-nanoserver`, `26-nanoserver`:
+-	`27.0.1.1_4-jdk-nanoserver`, `27-jdk-nanoserver`, `27-nanoserver`:
 
-	-	[`26_35-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`26_35-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jdk/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`27.0.1.1_4-jdk-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`27.0.1.1_4-jdk-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jdk/windows/nanoserver-ltsc2025/Dockerfile)
 
--	`26_35-jre`, `26-jre`:
+-	`27.0.1.1_4-jre`, `27-jre`:
 
-	-	[`26_35-jre-noble`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/ubuntu/noble/Dockerfile)
-	-	[`26_35-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`26_35-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`27.0.1.1_4-jre-resolute`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/ubuntu/resolute/Dockerfile)
+	-	[`27.0.1.1_4-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`27.0.1.1_4-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`26_35-jre-windowsservercore`, `26-jre-windowsservercore`:
+-	`27.0.1.1_4-jre-windowsservercore`, `27-jre-windowsservercore`:
 
-	-	[`26_35-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/windowsservercore-ltsc2022/Dockerfile)
-	-	[`26_35-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`27.0.1.1_4-jre-windowsservercore-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`27.0.1.1_4-jre-windowsservercore-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	`26_35-jre-nanoserver`, `26-jre-nanoserver`:
+-	`27.0.1.1_4-jre-nanoserver`, `27-jre-nanoserver`:
 
-	-	[`26_35-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/nanoserver-ltsc2022/Dockerfile)
-	-	[`26_35-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/9a0bc99321adb79d6f3fc6a1655ed8656a9b5ddd/26/jre/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`27.0.1.1_4-jre-nanoserver-ltsc2022`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`27.0.1.1_4-jre-nanoserver-ltsc2025`](https://github.com/adoptium/containers/blob/096c19a394b8260a6e096b2a5766adbb13ed4ce1/27/jre/windows/nanoserver-ltsc2025/Dockerfile)
 
 # Quick reference (cont.)
 

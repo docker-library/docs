@@ -24,16 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.10.3-apache`, `1.10-apache`, `1-apache`, `apache`, `1.10.3`, `1.10`, `1`, `latest`](https://github.com/YOURLS/containers/blob/1839562c06c847bc7931bd8b9387881b3d52841b/apache/Dockerfile)
+-	[`1.10.6-apache`, `1.10-apache`, `1-apache`, `apache`, `1.10.6`, `1.10`, `1`, `latest`](https://github.com/YOURLS/containers/blob/a2895c8b7080d785ae59761d489aafebaf50cebe/apache/Dockerfile)
 
--	[`1.10.3-fpm`, `1.10-fpm`, `1-fpm`, `fpm`](https://github.com/YOURLS/containers/blob/1839562c06c847bc7931bd8b9387881b3d52841b/fpm/Dockerfile)
+-	[`1.10.6-fpm`, `1.10-fpm`, `1-fpm`, `fpm`](https://github.com/YOURLS/containers/blob/a2895c8b7080d785ae59761d489aafebaf50cebe/fpm/Dockerfile)
 
--	[`1.10.3-fpm-alpine`, `1.10-fpm-alpine`, `1-fpm-alpine`, `fpm-alpine`](https://github.com/YOURLS/containers/blob/1839562c06c847bc7931bd8b9387881b3d52841b/fpm-alpine/Dockerfile)
+-	[`1.10.6-fpm-alpine`, `1.10-fpm-alpine`, `1-fpm-alpine`, `fpm-alpine`](https://github.com/YOURLS/containers/blob/a2895c8b7080d785ae59761d489aafebaf50cebe/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/YOURLS/containers/issues](https://github.com/YOURLS/containers/issues?q=)
+	[https://github.com/YOURLS/containers/issues](https://github.com/YOURLS/containers/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/yourls/), [`arm32v5`](https://hub.docker.com/r/arm32v5/yourls/), [`arm32v6`](https://hub.docker.com/r/arm32v6/yourls/), [`arm32v7`](https://hub.docker.com/r/arm32v7/yourls/), [`arm64v8`](https://hub.docker.com/r/arm64v8/yourls/), [`i386`](https://hub.docker.com/r/i386/yourls/), [`ppc64le`](https://hub.docker.com/r/ppc64le/yourls/), [`riscv64`](https://hub.docker.com/r/riscv64/yourls/), [`s390x`](https://hub.docker.com/r/s390x/yourls/)

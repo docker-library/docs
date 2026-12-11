@@ -24,32 +24,32 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`10`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/10/Dockerfile)
+-	[`10`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/10/Dockerfile)
 
--	[`10-slim`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/10-slim/Dockerfile)
+-	[`10-slim`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/10-slim/Dockerfile)
 
--	[`9`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/9/Dockerfile)
+-	[`9`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/9/Dockerfile)
 
--	[`9-slim`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/9-slim/Dockerfile)
+-	[`9-slim`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/9-slim/Dockerfile)
 
--	[`9-slim-fips`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/9-slim-fips/Dockerfile)
+-	[`9-slim-fips`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/9-slim-fips/Dockerfile)
 
--	[`8.10`, `8`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/8/Dockerfile)
+-	[`8.10`, `8`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/8/Dockerfile)
 
--	[`8-slim`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/8-slim/Dockerfile)
+-	[`8-slim`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/8-slim/Dockerfile)
 
--	[`8-slim-fips`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/8-slim-fips/Dockerfile)
+-	[`8-slim-fips`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/8-slim-fips/Dockerfile)
 
--	[`7.9`, `7`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/7/Dockerfile)
+-	[`7.9`, `7`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/7/Dockerfile)
 
--	[`7-slim`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/7-slim/Dockerfile)
+-	[`7-slim`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/7-slim/Dockerfile)
 
--	[`7-slim-fips`](https://github.com/oracle/container-images/blob/147ade51134f526c2ed0343eb3dcb41b28c4c660/7-slim-fips/Dockerfile)
+-	[`7-slim-fips`](https://github.com/oracle/container-images/blob/7b638f1233c5ab17ca080b371b1bb7803effd533/7-slim-fips/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/oracle/container-images/issues](https://github.com/oracle/container-images/issues?q=)
+	[https://github.com/oracle/container-images/issues](https://github.com/oracle/container-images/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/oraclelinux/), [`arm64v8`](https://hub.docker.com/r/arm64v8/oraclelinux/)

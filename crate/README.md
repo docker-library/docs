@@ -24,16 +24,18 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.2.7`, `6.2`, `latest`](https://github.com/crate/docker-crate/blob/f27e948396f45c8282c1ee97d5bcca54acdd7bdd/Dockerfile)
+-	[`6.5.2`, `6.5`, `latest`](https://github.com/crate/docker-crate/blob/ad986e5902d482b77a9ed6832c6e7b58cc12d680/Dockerfile)
 
--	[`6.1.4`, `6.1`](https://github.com/crate/docker-crate/blob/b9bfd41a1aceca6af3b0932e6184afcb5ef77bcb/Dockerfile)
+-	[`6.4.8`, `6.4`](https://github.com/crate/docker-crate/blob/3fc7f579635de721ed4c93e53a9cd0acf2b800ca/Dockerfile)
 
--	[`6.0.6`, `6.0`](https://github.com/crate/docker-crate/blob/c44a3d009598b3414bc5d4985ffdf3084766dd85/Dockerfile)
+-	[`6.3.8`, `6.3`](https://github.com/crate/docker-crate/blob/dc1e557ff3785e67532f7b0a802c0fa1187e22e4/Dockerfile)
+
+-	[`6.2.12`, `6.2`](https://github.com/crate/docker-crate/blob/90c073b8371bdc5ce75b768fc36d374e4b2d43ba/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/crate/docker-crate/issues](https://github.com/crate/docker-crate/issues?q=)
+	[https://github.com/crate/docker-crate/issues](https://github.com/crate/docker-crate/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/crate/), [`arm64v8`](https://hub.docker.com/r/arm64v8/crate/)

@@ -24,68 +24,66 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`12.1.9-jdk25-alpine`, `12.1-jdk25-alpine`, `12-jdk25-alpine`, `12.1.9-jdk25-alpine-eclipse-temurin`, `12.1-jdk25-alpine-eclipse-temurin`, `12-jdk25-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.1/jdk25-alpine/Dockerfile)
+-	[`12.1.16-jdk25-alpine`, `12.1-jdk25-alpine`, `12-jdk25-alpine`, `12.1.16-jdk25-alpine-eclipse-temurin`, `12.1-jdk25-alpine-eclipse-temurin`, `12-jdk25-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.1/jdk25-alpine/Dockerfile)
 
--	[`12.1.9`, `12.1`, `12`, `12.1.9-jdk25`, `12.1-jdk25`, `12-jdk25`, `12.1.9-eclipse-temurin`, `12.1-eclipse-temurin`, `12-eclipse-temurin`, `12.1.9-jdk25-eclipse-temurin`, `12.1-jdk25-eclipse-temurin`, `12-jdk25-eclipse-temurin`, `latest`, `jdk25`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.1/jdk25/Dockerfile)
+-	[`12.1.16`, `12.1`, `12`, `12.1.16-jdk25`, `12.1-jdk25`, `12-jdk25`, `12.1.16-eclipse-temurin`, `12.1-eclipse-temurin`, `12-eclipse-temurin`, `12.1.16-jdk25-eclipse-temurin`, `12.1-jdk25-eclipse-temurin`, `12-jdk25-eclipse-temurin`, `latest`, `jdk25`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.1/jdk25/Dockerfile)
 
--	[`12.1.9-jdk21-alpine`, `12.1-jdk21-alpine`, `12-jdk21-alpine`, `12.1.9-jdk21-alpine-eclipse-temurin`, `12.1-jdk21-alpine-eclipse-temurin`, `12-jdk21-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.1/jdk21-alpine/Dockerfile)
+-	[`12.1.16-jdk21-alpine`, `12.1-jdk21-alpine`, `12-jdk21-alpine`, `12.1.16-jdk21-alpine-eclipse-temurin`, `12.1-jdk21-alpine-eclipse-temurin`, `12-jdk21-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.1/jdk21-alpine/Dockerfile)
 
--	[`12.1.9-jdk21`, `12.1-jdk21`, `12-jdk21`, `12.1.9-jdk21-eclipse-temurin`, `12.1-jdk21-eclipse-temurin`, `12-jdk21-eclipse-temurin`, `jdk21`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.1/jdk21/Dockerfile)
+-	[`12.1.16-jdk21`, `12.1-jdk21`, `12-jdk21`, `12.1.16-jdk21-eclipse-temurin`, `12.1-jdk21-eclipse-temurin`, `12-jdk21-eclipse-temurin`, `jdk21`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.1/jdk21/Dockerfile)
 
--	[`12.1.9-jdk17-alpine`, `12.1-jdk17-alpine`, `12-jdk17-alpine`, `12.1.9-jdk17-alpine-eclipse-temurin`, `12.1-jdk17-alpine-eclipse-temurin`, `12-jdk17-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.1/jdk17-alpine/Dockerfile)
+-	[`12.1.16-jdk17-alpine`, `12.1-jdk17-alpine`, `12-jdk17-alpine`, `12.1.16-jdk17-alpine-eclipse-temurin`, `12.1-jdk17-alpine-eclipse-temurin`, `12-jdk17-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.1/jdk17-alpine/Dockerfile)
 
--	[`12.1.9-jdk17`, `12.1-jdk17`, `12-jdk17`, `12.1.9-jdk17-eclipse-temurin`, `12.1-jdk17-eclipse-temurin`, `12-jdk17-eclipse-temurin`, `jdk17`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.1/jdk17/Dockerfile)
+-	[`12.1.16-jdk17`, `12.1-jdk17`, `12-jdk17`, `12.1.16-jdk17-eclipse-temurin`, `12.1-jdk17-eclipse-temurin`, `12-jdk17-eclipse-temurin`, `jdk17`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.1/jdk17/Dockerfile)
 
--	[`12.0.35-jre21-alpine`, `12.0-jre21-alpine`, `12.0.35-jre21-alpine-eclipse-temurin`, `12.0-jre21-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jre21-alpine/Dockerfile)
+-	[`12.0.42-jre21-alpine`, `12.0-jre21-alpine`, `12.0.42-jre21-alpine-eclipse-temurin`, `12.0-jre21-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jre21-alpine/Dockerfile)
 
--	[`12.0.35-jre21`, `12.0-jre21`, `12.0.35-jre21-eclipse-temurin`, `12.0-jre21-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jre21/Dockerfile)
+-	[`12.0.42-jre21`, `12.0-jre21`, `12.0.42-jre21-eclipse-temurin`, `12.0-jre21-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jre21/Dockerfile)
 
--	[`12.0.35-jre17-alpine`, `12.0-jre17-alpine`, `12.0.35-jre17-alpine-eclipse-temurin`, `12.0-jre17-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jre17-alpine/Dockerfile)
+-	[`12.0.42-jre17-alpine`, `12.0-jre17-alpine`, `12.0.42-jre17-alpine-eclipse-temurin`, `12.0-jre17-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jre17-alpine/Dockerfile)
 
--	[`12.0.35-jre17`, `12.0-jre17`, `12.0.35-jre17-eclipse-temurin`, `12.0-jre17-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jre17/Dockerfile)
+-	[`12.0.42-jre17`, `12.0-jre17`, `12.0.42-jre17-eclipse-temurin`, `12.0-jre17-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jre17/Dockerfile)
 
--	[`12.0.35-jdk25-alpine`, `12.0-jdk25-alpine`, `12.0.35-jdk25-alpine-eclipse-temurin`, `12.0-jdk25-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jdk25-alpine/Dockerfile)
+-	[`12.0.42-jdk25-alpine`, `12.0-jdk25-alpine`, `12.0.42-jdk25-alpine-eclipse-temurin`, `12.0-jdk25-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jdk25-alpine/Dockerfile)
 
--	[`12.0.35`, `12.0`, `12.0.35-jdk25`, `12.0-jdk25`, `12.0.35-eclipse-temurin`, `12.0-eclipse-temurin`, `12.0.35-jdk25-eclipse-temurin`, `12.0-jdk25-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jdk25/Dockerfile)
+-	[`12.0.42`, `12.0`, `12.0.42-jdk25`, `12.0-jdk25`, `12.0.42-eclipse-temurin`, `12.0-eclipse-temurin`, `12.0.42-jdk25-eclipse-temurin`, `12.0-jdk25-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jdk25/Dockerfile)
 
--	[`12.0.35-jdk21-alpine`, `12.0-jdk21-alpine`, `12.0.35-jdk21-alpine-eclipse-temurin`, `12.0-jdk21-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jdk21-alpine/Dockerfile)
+-	[`12.0.42-jdk21-alpine`, `12.0-jdk21-alpine`, `12.0.42-jdk21-alpine-eclipse-temurin`, `12.0-jdk21-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jdk21-alpine/Dockerfile)
 
--	[`12.0.35-jdk21`, `12.0-jdk21`, `12.0.35-jdk21-eclipse-temurin`, `12.0-jdk21-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jdk21/Dockerfile)
+-	[`12.0.42-jdk21`, `12.0-jdk21`, `12.0.42-jdk21-eclipse-temurin`, `12.0-jdk21-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jdk21/Dockerfile)
 
--	[`12.0.35-jdk17-alpine`, `12.0-jdk17-alpine`, `12.0.35-jdk17-alpine-eclipse-temurin`, `12.0-jdk17-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jdk17-alpine/Dockerfile)
+-	[`12.0.42-jdk17-alpine`, `12.0-jdk17-alpine`, `12.0.42-jdk17-alpine-eclipse-temurin`, `12.0-jdk17-alpine-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jdk17-alpine/Dockerfile)
 
--	[`12.0.35-jdk17`, `12.0-jdk17`, `12.0.35-jdk17-eclipse-temurin`, `12.0-jdk17-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/eclipse-temurin/12.0/jdk17/Dockerfile)
+-	[`12.0.42-jdk17`, `12.0-jdk17`, `12.0.42-jdk17-eclipse-temurin`, `12.0-jdk17-eclipse-temurin`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/eclipse-temurin/12.0/jdk17/Dockerfile)
 
--	[`12.1.9-jdk25-alpine-amazoncorretto`, `12.1-jdk25-alpine-amazoncorretto`, `12-jdk25-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.1/jdk25-alpine/Dockerfile)
+-	[`12.1.16-jdk25-alpine-amazoncorretto`, `12.1-jdk25-alpine-amazoncorretto`, `12-jdk25-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.1/jdk25-alpine/Dockerfile)
 
--	[`12.1.9-amazoncorretto`, `12.1-amazoncorretto`, `12-amazoncorretto`, `12.1.9-jdk25-amazoncorretto`, `12.1-jdk25-amazoncorretto`, `12-jdk25-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.1/jdk25/Dockerfile)
+-	[`12.1.16-amazoncorretto`, `12.1.16-al2023-amazoncorretto`, `12.1-amazoncorretto`, `12.1-al2023-amazoncorretto`, `12-amazoncorretto`, `12-al2023-amazoncorretto`, `12.1.16-jdk25-amazoncorretto`, `12.1.16-jdk25-al2023-amazoncorretto`, `12.1-jdk25-amazoncorretto`, `12.1-jdk25-al2023-amazoncorretto`, `12-jdk25-amazoncorretto`, `12-jdk25-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.1/jdk25/Dockerfile)
 
--	[`12.1.9-jdk21-alpine-amazoncorretto`, `12.1-jdk21-alpine-amazoncorretto`, `12-jdk21-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.1/jdk21-alpine/Dockerfile)
+-	[`12.1.16-jdk21-alpine-amazoncorretto`, `12.1-jdk21-alpine-amazoncorretto`, `12-jdk21-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.1/jdk21-alpine/Dockerfile)
 
--	[`12.1.9-jdk21-amazoncorretto`, `12.1-jdk21-amazoncorretto`, `12-jdk21-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.1/jdk21/Dockerfile)
+-	[`12.1.16-jdk21-amazoncorretto`, `12.1.16-jdk21-al2023-amazoncorretto`, `12.1-jdk21-amazoncorretto`, `12.1-jdk21-al2023-amazoncorretto`, `12-jdk21-amazoncorretto`, `12-jdk21-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.1/jdk21/Dockerfile)
 
--	[`12.1.9-jdk17-alpine-amazoncorretto`, `12.1-jdk17-alpine-amazoncorretto`, `12-jdk17-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.1/jdk17-alpine/Dockerfile)
+-	[`12.1.16-jdk17-alpine-amazoncorretto`, `12.1-jdk17-alpine-amazoncorretto`, `12-jdk17-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.1/jdk17-alpine/Dockerfile)
 
--	[`12.1.9-jdk17-amazoncorretto`, `12.1-jdk17-amazoncorretto`, `12-jdk17-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.1/jdk17/Dockerfile)
+-	[`12.1.16-jdk17-amazoncorretto`, `12.1.16-jdk17-al2023-amazoncorretto`, `12.1-jdk17-amazoncorretto`, `12.1-jdk17-al2023-amazoncorretto`, `12-jdk17-amazoncorretto`, `12-jdk17-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.1/jdk17/Dockerfile)
 
--	[`12.0.35-jdk25-al2023-amazoncorretto`, `12.0-jdk25-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.0/jdk25-al2023/Dockerfile)
+-	[`12.0.42-jdk25-alpine-amazoncorretto`, `12.0-jdk25-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.0/jdk25-alpine/Dockerfile)
 
--	[`12.0.35-jdk21-alpine-amazoncorretto`, `12.0-jdk21-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.0/jdk21-alpine/Dockerfile)
+-	[`12.0.42-amazoncorretto`, `12.0.42-al2023-amazoncorretto`, `12.0-amazoncorretto`, `12.0-al2023-amazoncorretto`, `12.0.42-jdk25-amazoncorretto`, `12.0.42-jdk25-al2023-amazoncorretto`, `12.0-jdk25-amazoncorretto`, `12.0-jdk25-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.0/jdk25/Dockerfile)
 
--	[`12.0.35-jdk21-al2023-amazoncorretto`, `12.0-jdk21-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.0/jdk21-al2023/Dockerfile)
+-	[`12.0.42-jdk21-alpine-amazoncorretto`, `12.0-jdk21-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.0/jdk21-alpine/Dockerfile)
 
--	[`12.0.35-jdk21-amazoncorretto`, `12.0-jdk21-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.0/jdk21/Dockerfile)
+-	[`12.0.42-jdk21-amazoncorretto`, `12.0.42-jdk21-al2023-amazoncorretto`, `12.0-jdk21-amazoncorretto`, `12.0-jdk21-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.0/jdk21/Dockerfile)
 
--	[`12.0.35-jdk17-alpine-amazoncorretto`, `12.0-jdk17-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.0/jdk17-alpine/Dockerfile)
+-	[`12.0.42-jdk17-alpine-amazoncorretto`, `12.0-jdk17-alpine-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.0/jdk17-alpine/Dockerfile)
 
--	[`12.0.35-jdk17-al2023-amazoncorretto`, `12.0-jdk17-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.0/jdk17-al2023/Dockerfile)
-
--	[`12.0.35-jdk17-amazoncorretto`, `12.0-jdk17-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/f46a32758b05ec2869acfa3e76fb0dd44a8a343d/amazoncorretto/12.0/jdk17/Dockerfile)
+-	[`12.0.42-jdk17-amazoncorretto`, `12.0.42-jdk17-al2023-amazoncorretto`, `12.0-jdk17-amazoncorretto`, `12.0-jdk17-al2023-amazoncorretto`](https://github.com/eclipse/jetty.docker/blob/bd8a398625ca6b8dd142b66ac43650cce697fb59/amazoncorretto/12.0/jdk17/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/eclipse/jetty.docker/issues](https://github.com/eclipse/jetty.docker/issues?q=)
+	[https://github.com/eclipse/jetty.docker/issues](https://github.com/eclipse/jetty.docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/jetty/), [`arm64v8`](https://hub.docker.com/r/arm64v8/jetty/)

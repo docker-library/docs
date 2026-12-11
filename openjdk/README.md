@@ -42,48 +42,84 @@ The only tags which will continue to receive updates beyond July 2022 will be Ea
 
 ## Simple Tags
 
--	[`27-ea-20-jdk-oraclelinux10`, `27-ea-20-oraclelinux10`, `27-ea-jdk-oraclelinux10`, `27-ea-oraclelinux10`, `27-ea-20-jdk-oracle`, `27-ea-20-oracle`, `27-ea-jdk-oracle`, `27-ea-oracle`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/oraclelinux10/Dockerfile)
+-	[`28-ea-27-jdk-oraclelinux10`, `28-ea-27-oraclelinux10`, `28-ea-jdk-oraclelinux10`, `28-ea-oraclelinux10`, `28-ea-27-jdk-oracle`, `28-ea-27-oracle`, `28-ea-jdk-oracle`, `28-ea-oracle`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/oraclelinux10/Dockerfile)
 
--	[`27-ea-20-jdk-oraclelinux9`, `27-ea-20-oraclelinux9`, `27-ea-jdk-oraclelinux9`, `27-ea-oraclelinux9`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/oraclelinux9/Dockerfile)
+-	[`28-ea-27-jdk-oraclelinux9`, `28-ea-27-oraclelinux9`, `28-ea-jdk-oraclelinux9`, `28-ea-oraclelinux9`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/oraclelinux9/Dockerfile)
 
--	[`27-ea-20-jdk-trixie`, `27-ea-20-trixie`, `27-ea-jdk-trixie`, `27-ea-trixie`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/trixie/Dockerfile)
+-	[`28-ea-27-jdk-trixie`, `28-ea-27-trixie`, `28-ea-jdk-trixie`, `28-ea-trixie`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/trixie/Dockerfile)
 
--	[`27-ea-20-jdk-slim-trixie`, `27-ea-20-slim-trixie`, `27-ea-jdk-slim-trixie`, `27-ea-slim-trixie`, `27-ea-20-jdk-slim`, `27-ea-20-slim`, `27-ea-jdk-slim`, `27-ea-slim`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/slim-trixie/Dockerfile)
+-	[`28-ea-27-jdk-slim-trixie`, `28-ea-27-slim-trixie`, `28-ea-jdk-slim-trixie`, `28-ea-slim-trixie`, `28-ea-27-jdk-slim`, `28-ea-27-slim`, `28-ea-jdk-slim`, `28-ea-slim`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/slim-trixie/Dockerfile)
 
--	[`27-ea-20-jdk-bookworm`, `27-ea-20-bookworm`, `27-ea-jdk-bookworm`, `27-ea-bookworm`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/bookworm/Dockerfile)
+-	[`28-ea-27-jdk-bookworm`, `28-ea-27-bookworm`, `28-ea-jdk-bookworm`, `28-ea-bookworm`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/bookworm/Dockerfile)
 
--	[`27-ea-20-jdk-slim-bookworm`, `27-ea-20-slim-bookworm`, `27-ea-jdk-slim-bookworm`, `27-ea-slim-bookworm`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/slim-bookworm/Dockerfile)
+-	[`28-ea-27-jdk-slim-bookworm`, `28-ea-27-slim-bookworm`, `28-ea-jdk-slim-bookworm`, `28-ea-slim-bookworm`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/slim-bookworm/Dockerfile)
 
--	[`27-ea-20-jdk-windowsservercore-ltsc2025`, `27-ea-20-windowsservercore-ltsc2025`, `27-ea-jdk-windowsservercore-ltsc2025`, `27-ea-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`28-ea-27-jdk-windowsservercore-ltsc2025`, `28-ea-27-windowsservercore-ltsc2025`, `28-ea-jdk-windowsservercore-ltsc2025`, `28-ea-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`27-ea-20-jdk-windowsservercore-ltsc2022`, `27-ea-20-windowsservercore-ltsc2022`, `27-ea-jdk-windowsservercore-ltsc2022`, `27-ea-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`28-ea-27-jdk-windowsservercore-ltsc2022`, `28-ea-27-windowsservercore-ltsc2022`, `28-ea-jdk-windowsservercore-ltsc2022`, `28-ea-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`27-ea-20-jdk-nanoserver-ltsc2025`, `27-ea-20-nanoserver-ltsc2025`, `27-ea-jdk-nanoserver-ltsc2025`, `27-ea-nanoserver-ltsc2025`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`28-ea-27-jdk-nanoserver-ltsc2025`, `28-ea-27-nanoserver-ltsc2025`, `28-ea-jdk-nanoserver-ltsc2025`, `28-ea-nanoserver-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`27-ea-20-jdk-nanoserver-ltsc2022`, `27-ea-20-nanoserver-ltsc2022`, `27-ea-jdk-nanoserver-ltsc2022`, `27-ea-nanoserver-ltsc2022`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`28-ea-27-jdk-nanoserver-ltsc2022`, `28-ea-27-nanoserver-ltsc2022`, `28-ea-jdk-nanoserver-ltsc2022`, `28-ea-nanoserver-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/nanoserver-ltsc2022/Dockerfile)
+
+-	[`29-ea-1-jdk-oraclelinux10`, `29-ea-1-oraclelinux10`, `29-ea-jdk-oraclelinux10`, `29-ea-oraclelinux10`, `29-ea-1-jdk-oracle`, `29-ea-1-oracle`, `29-ea-jdk-oracle`, `29-ea-oracle`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/oraclelinux10/Dockerfile)
+
+-	[`29-ea-1-jdk-oraclelinux9`, `29-ea-1-oraclelinux9`, `29-ea-jdk-oraclelinux9`, `29-ea-oraclelinux9`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/oraclelinux9/Dockerfile)
+
+-	[`29-ea-1-jdk-trixie`, `29-ea-1-trixie`, `29-ea-jdk-trixie`, `29-ea-trixie`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/trixie/Dockerfile)
+
+-	[`29-ea-1-jdk-slim-trixie`, `29-ea-1-slim-trixie`, `29-ea-jdk-slim-trixie`, `29-ea-slim-trixie`, `29-ea-1-jdk-slim`, `29-ea-1-slim`, `29-ea-jdk-slim`, `29-ea-slim`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/slim-trixie/Dockerfile)
+
+-	[`29-ea-1-jdk-bookworm`, `29-ea-1-bookworm`, `29-ea-jdk-bookworm`, `29-ea-bookworm`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/bookworm/Dockerfile)
+
+-	[`29-ea-1-jdk-slim-bookworm`, `29-ea-1-slim-bookworm`, `29-ea-jdk-slim-bookworm`, `29-ea-slim-bookworm`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/slim-bookworm/Dockerfile)
+
+-	[`29-ea-1-jdk-windowsservercore-ltsc2025`, `29-ea-1-windowsservercore-ltsc2025`, `29-ea-jdk-windowsservercore-ltsc2025`, `29-ea-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/windowsservercore-ltsc2025/Dockerfile)
+
+-	[`29-ea-1-jdk-windowsservercore-ltsc2022`, `29-ea-1-windowsservercore-ltsc2022`, `29-ea-jdk-windowsservercore-ltsc2022`, `29-ea-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/windowsservercore-ltsc2022/Dockerfile)
+
+-	[`29-ea-1-jdk-nanoserver-ltsc2025`, `29-ea-1-nanoserver-ltsc2025`, `29-ea-jdk-nanoserver-ltsc2025`, `29-ea-nanoserver-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/nanoserver-ltsc2025/Dockerfile)
+
+-	[`29-ea-1-jdk-nanoserver-ltsc2022`, `29-ea-1-nanoserver-ltsc2022`, `29-ea-jdk-nanoserver-ltsc2022`, `29-ea-nanoserver-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/nanoserver-ltsc2022/Dockerfile)
 
 ## Shared Tags
 
--	`27-ea-20-jdk`, `27-ea-20`, `27-ea-jdk`, `27-ea`:
+-	`28-ea-27-jdk`, `28-ea-27`, `28-ea-jdk`, `28-ea`:
 
-	-	[`27-ea-20-jdk-oraclelinux10`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/oraclelinux10/Dockerfile)
-	-	[`27-ea-20-jdk-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`27-ea-20-jdk-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`28-ea-27-jdk-oraclelinux10`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/oraclelinux10/Dockerfile)
+	-	[`28-ea-27-jdk-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`28-ea-27-jdk-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`27-ea-20-jdk-windowsservercore`, `27-ea-20-windowsservercore`, `27-ea-jdk-windowsservercore`, `27-ea-windowsservercore`:
+-	`28-ea-27-jdk-windowsservercore`, `28-ea-27-windowsservercore`, `28-ea-jdk-windowsservercore`, `28-ea-windowsservercore`:
 
-	-	[`27-ea-20-jdk-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`27-ea-20-jdk-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`28-ea-27-jdk-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`28-ea-27-jdk-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`27-ea-20-jdk-nanoserver`, `27-ea-20-nanoserver`, `27-ea-jdk-nanoserver`, `27-ea-nanoserver`:
+-	`28-ea-27-jdk-nanoserver`, `28-ea-27-nanoserver`, `28-ea-jdk-nanoserver`, `28-ea-nanoserver`:
 
-	-	[`27-ea-20-jdk-nanoserver-ltsc2025`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/nanoserver-ltsc2025/Dockerfile)
-	-	[`27-ea-20-jdk-nanoserver-ltsc2022`](https://github.com/docker-library/openjdk/blob/45723c4ebd25a615ea347fef84290ed4a1a73bf3/27/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`28-ea-27-jdk-nanoserver-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`28-ea-27-jdk-nanoserver-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/28/windows/nanoserver-ltsc2022/Dockerfile)
+
+-	`29-ea-1-jdk`, `29-ea-1`, `29-ea-jdk`, `29-ea`:
+
+	-	[`29-ea-1-jdk-oraclelinux10`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/oraclelinux10/Dockerfile)
+	-	[`29-ea-1-jdk-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`29-ea-1-jdk-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/windowsservercore-ltsc2022/Dockerfile)
+
+-	`29-ea-1-jdk-windowsservercore`, `29-ea-1-windowsservercore`, `29-ea-jdk-windowsservercore`, `29-ea-windowsservercore`:
+
+	-	[`29-ea-1-jdk-windowsservercore-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`29-ea-1-jdk-windowsservercore-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/windowsservercore-ltsc2022/Dockerfile)
+
+-	`29-ea-1-jdk-nanoserver`, `29-ea-1-nanoserver`, `29-ea-jdk-nanoserver`, `29-ea-nanoserver`:
+
+	-	[`29-ea-1-jdk-nanoserver-ltsc2025`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`29-ea-1-jdk-nanoserver-ltsc2022`](https://github.com/docker-library/openjdk/blob/6c594560f9734ca82cd50013abe4f04291393539/29/windows/nanoserver-ltsc2022/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/openjdk/issues](https://github.com/docker-library/openjdk/issues?q=)
+	[https://github.com/docker-library/openjdk/issues](https://github.com/docker-library/openjdk/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/openjdk/), [`arm64v8`](https://hub.docker.com/r/arm64v8/openjdk/), [`windows-amd64`](https://hub.docker.com/r/winamd64/openjdk/)

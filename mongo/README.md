@@ -28,104 +28,104 @@ WARNING:
 
 ## Simple Tags
 
--	[`8.3.1-noble`, `8.3-noble`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/Dockerfile)
+-	[`9.0.9-resolute`, `9.0-resolute`, `9-resolute`, `resolute`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/Dockerfile)
 
--	[`8.3.1-windowsservercore-ltsc2025`, `8.3-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`9.0.9-windowsservercore-ltsc2025`, `9.0-windowsservercore-ltsc2025`, `9-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`8.3.1-windowsservercore-ltsc2022`, `8.3-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`9.0.9-windowsservercore-ltsc2022`, `9.0-windowsservercore-ltsc2022`, `9-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`8.3.1-nanoserver-ltsc2022`, `8.3-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`9.0.9-nanoserver-ltsc2022`, `9.0-nanoserver-ltsc2022`, `9-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`8.2.7-noble`, `8.2-noble`, `8-noble`, `noble`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/Dockerfile)
+-	[`8.3.18-noble`, `8.3-noble`, `8-noble`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/Dockerfile)
 
--	[`8.2.7-windowsservercore-ltsc2025`, `8.2-windowsservercore-ltsc2025`, `8-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`8.3.18-windowsservercore-ltsc2025`, `8.3-windowsservercore-ltsc2025`, `8-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`8.2.7-windowsservercore-ltsc2022`, `8.2-windowsservercore-ltsc2022`, `8-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`8.3.18-windowsservercore-ltsc2022`, `8.3-windowsservercore-ltsc2022`, `8-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`8.2.7-nanoserver-ltsc2022`, `8.2-nanoserver-ltsc2022`, `8-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`8.3.18-nanoserver-ltsc2022`, `8.3-nanoserver-ltsc2022`, `8-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`8.0.21-noble`, `8.0-noble`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/Dockerfile)
+-	[`8.0.40-noble`, `8.0-noble`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/Dockerfile)
 
--	[`8.0.21-windowsservercore-ltsc2025`, `8.0-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`8.0.40-windowsservercore-ltsc2025`, `8.0-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`8.0.21-windowsservercore-ltsc2022`, `8.0-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`8.0.40-windowsservercore-ltsc2022`, `8.0-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`8.0.21-nanoserver-ltsc2022`, `8.0-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`8.0.40-nanoserver-ltsc2022`, `8.0-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`7.0.32-jammy`, `7.0-jammy`, `7-jammy`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/Dockerfile)
+-	[`7.0.50-jammy`, `7.0-jammy`, `7-jammy`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/Dockerfile)
 
--	[`7.0.32-windowsservercore-ltsc2025`, `7.0-windowsservercore-ltsc2025`, `7-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`7.0.50-windowsservercore-ltsc2025`, `7.0-windowsservercore-ltsc2025`, `7-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`7.0.32-windowsservercore-ltsc2022`, `7.0-windowsservercore-ltsc2022`, `7-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`7.0.50-windowsservercore-ltsc2022`, `7.0-windowsservercore-ltsc2022`, `7-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	[`7.0.32-nanoserver-ltsc2022`, `7.0-nanoserver-ltsc2022`, `7-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`7.0.50-nanoserver-ltsc2022`, `7.0-nanoserver-ltsc2022`, `7-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/nanoserver-ltsc2022/Dockerfile)
 
 ## Shared Tags
 
--	`8.3.1`, `8.3`:
+-	`9.0.9`, `9.0`, `9`, `latest`:
 
-	-	[`8.3.1-noble`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/Dockerfile)
-	-	[`8.3.1-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`8.3.1-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`9.0.9-resolute`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/Dockerfile)
+	-	[`9.0.9-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`9.0.9-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`8.3.1-windowsservercore`, `8.3-windowsservercore`:
+-	`9.0.9-windowsservercore`, `9.0-windowsservercore`, `9-windowsservercore`, `windowsservercore`:
 
-	-	[`8.3.1-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`8.3.1-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`9.0.9-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`9.0.9-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`8.3.1-nanoserver`, `8.3-nanoserver`:
+-	`9.0.9-nanoserver`, `9.0-nanoserver`, `9-nanoserver`, `nanoserver`:
 
-	-	[`8.3.1-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/f9e0e782f5dd8bbd88d8be0e65ff226c898823c5/8.3/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`9.0.9-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/81c08853947d9521436f113008e72ae9d2a481e3/9.0/windows/nanoserver-ltsc2022/Dockerfile)
 
--	`8.2.7`, `8.2`, `8`, `latest`:
+-	`8.3.18`, `8.3`, `8`:
 
-	-	[`8.2.7-noble`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/Dockerfile)
-	-	[`8.2.7-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`8.2.7-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8.3.18-noble`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/Dockerfile)
+	-	[`8.3.18-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8.3.18-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`8.2.7-windowsservercore`, `8.2-windowsservercore`, `8-windowsservercore`, `windowsservercore`:
+-	`8.3.18-windowsservercore`, `8.3-windowsservercore`, `8-windowsservercore`:
 
-	-	[`8.2.7-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`8.2.7-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8.3.18-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8.3.18-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`8.2.7-nanoserver`, `8.2-nanoserver`, `8-nanoserver`, `nanoserver`:
+-	`8.3.18-nanoserver`, `8.3-nanoserver`, `8-nanoserver`:
 
-	-	[`8.2.7-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/270944368960098ac8fe09d7ff75720de529edec/8.2/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`8.3.18-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/5fa2789b1dd8a4ebbe01e8aa9098e0ba42509fe9/8.3/windows/nanoserver-ltsc2022/Dockerfile)
 
--	`8.0.21`, `8.0`:
+-	`8.0.40`, `8.0`:
 
-	-	[`8.0.21-noble`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/Dockerfile)
-	-	[`8.0.21-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`8.0.21-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8.0.40-noble`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/Dockerfile)
+	-	[`8.0.40-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8.0.40-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`8.0.21-windowsservercore`, `8.0-windowsservercore`:
+-	`8.0.40-windowsservercore`, `8.0-windowsservercore`:
 
-	-	[`8.0.21-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`8.0.21-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`8.0.40-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`8.0.40-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`8.0.21-nanoserver`, `8.0-nanoserver`:
+-	`8.0.40-nanoserver`, `8.0-nanoserver`:
 
-	-	[`8.0.21-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/5267b6538b1011d1c9353786b8d1b129f55b63ae/8.0/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`8.0.40-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/e97eef0baf2d5b98b54a1c3782fa9ef1fecce31b/8.0/windows/nanoserver-ltsc2022/Dockerfile)
 
--	`7.0.32`, `7.0`, `7`:
+-	`7.0.50`, `7.0`, `7`:
 
-	-	[`7.0.32-jammy`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/Dockerfile)
-	-	[`7.0.32-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`7.0.32-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`7.0.50-jammy`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/Dockerfile)
+	-	[`7.0.50-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`7.0.50-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`7.0.32-windowsservercore`, `7.0-windowsservercore`, `7-windowsservercore`:
+-	`7.0.50-windowsservercore`, `7.0-windowsservercore`, `7-windowsservercore`:
 
-	-	[`7.0.32-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`7.0.32-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`7.0.50-windowsservercore-ltsc2025`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`7.0.50-windowsservercore-ltsc2022`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`7.0.32-nanoserver`, `7.0-nanoserver`, `7-nanoserver`:
+-	`7.0.50-nanoserver`, `7.0-nanoserver`, `7-nanoserver`:
 
-	-	[`7.0.32-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/7321a4898917bfcaadc9dd725b88661c5f9ff025/7.0/windows/nanoserver-ltsc2022/Dockerfile)
+	-	[`7.0.50-nanoserver-ltsc2022`](https://github.com/docker-library/mongo/blob/7d258035e8249c24eb3d2d542020312e120d275c/7.0/windows/nanoserver-ltsc2022/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/mongo/issues](https://github.com/docker-library/mongo/issues?q=)
+	[https://github.com/docker-library/mongo/issues](https://github.com/docker-library/mongo/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/mongo/), [`arm64v8`](https://hub.docker.com/r/arm64v8/mongo/), [`windows-amd64`](https://hub.docker.com/r/winamd64/mongo/)
@@ -353,7 +353,7 @@ The `mongo` images come in many flavors, each designed for a specific use case.
 
 This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
 
-Some of these tags may have names like jammy or noble in them. These are the suite code names for releases of [Ubuntu](https://wiki.ubuntu.com/Releases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Ubuntu.
+Some of these tags may have names like jammy, noble, or resolute in them. These are the suite code names for releases of [Ubuntu](https://wiki.ubuntu.com/Releases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Ubuntu.
 
 ## `mongo:<version>-windowsservercore`
 

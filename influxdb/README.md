@@ -24,46 +24,62 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.12`, `1.12.4`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.12/Dockerfile)
+-	[`1.13`, `1.13.2`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.13/Dockerfile)
 
--	[`1.12-alpine`, `1.12.4-alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.12/alpine/Dockerfile)
+-	[`1.13-alpine`, `1.13.2-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.13/alpine/Dockerfile)
 
--	[`1.12-data`, `1.12.4-data`, `data`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.12/data/Dockerfile)
+-	[`1.13-data`, `1.13.2-data`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.13/data/Dockerfile)
 
--	[`1.12-data-alpine`, `1.12.4-data-alpine`, `data-alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.12/data/alpine/Dockerfile)
+-	[`1.13-data-alpine`, `1.13.2-data-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.13/data/alpine/Dockerfile)
 
--	[`1.12-meta`, `1.12.4-meta`, `meta`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.12/meta/Dockerfile)
+-	[`1.13-meta`, `1.13.2-meta`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.13/meta/Dockerfile)
 
--	[`1.12-meta-alpine`, `1.12.4-meta-alpine`, `meta-alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.12/meta/alpine/Dockerfile)
+-	[`1.13-meta-alpine`, `1.13.2-meta-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.13/meta/alpine/Dockerfile)
 
--	[`1.11`, `1.11.8`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.11/Dockerfile)
+-	[`1.12`, `1.12.4`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.12/Dockerfile)
 
--	[`1.11-alpine`, `1.11.8-alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.11/alpine/Dockerfile)
+-	[`1.12-alpine`, `1.12.4-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.12/alpine/Dockerfile)
 
--	[`1.11-data`, `1.11.9-data`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.11/data/Dockerfile)
+-	[`1.12-data`, `1.12.5-data`, `data`](https://github.com/influxdata/influxdata-docker/blob/11f8d2272acf3de3ad4558f74ebc0647b816bb7b/influxdb/1.12/data/Dockerfile)
 
--	[`1.11-data-alpine`, `1.11.9-data-alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.11/data/alpine/Dockerfile)
+-	[`1.12-data-alpine`, `1.12.5-data-alpine`, `data-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.12/data/alpine/Dockerfile)
 
--	[`1.11-meta`, `1.11.9-meta`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.11/meta/Dockerfile)
+-	[`1.12-meta`, `1.12.5-meta`, `meta`](https://github.com/influxdata/influxdata-docker/blob/11f8d2272acf3de3ad4558f74ebc0647b816bb7b/influxdb/1.12/meta/Dockerfile)
 
--	[`1.11-meta-alpine`, `1.11.9-meta-alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/1.11/meta/alpine/Dockerfile)
+-	[`1.12-meta-alpine`, `1.12.5-meta-alpine`, `meta-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.12/meta/alpine/Dockerfile)
 
--	[`2.8`, `2.8.0`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/2.8/Dockerfile)
+-	[`1.11`, `1.11.8`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.11/Dockerfile)
 
--	[`2.8-alpine`, `2.8.0-alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/2.8/alpine/Dockerfile)
+-	[`1.11-alpine`, `1.11.8-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.11/alpine/Dockerfile)
 
--	[`2`, `2.9`, `2.9.0`, `latest`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/2.9/Dockerfile)
+-	[`1.11-data`, `1.11.10-data`](https://github.com/influxdata/influxdata-docker/blob/432c80f99511255dfeaa47c4c3b01906d27b5325/influxdb/1.11/data/Dockerfile)
 
--	[`2-alpine`, `2.9-alpine`, `2.9.0-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/2.9/alpine/Dockerfile)
+-	[`1.11-data-alpine`, `1.11.10-data-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.11/data/alpine/Dockerfile)
 
--	[`3-core`, `3.9-core`, `3.9.2-core`, `core`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/3.9-core/Dockerfile)
+-	[`1.11-meta`, `1.11.10-meta`](https://github.com/influxdata/influxdata-docker/blob/432c80f99511255dfeaa47c4c3b01906d27b5325/influxdb/1.11/meta/Dockerfile)
 
--	[`3-enterprise`, `3.9-enterprise`, `3.9.2-enterprise`, `enterprise`](https://github.com/influxdata/influxdata-docker/blob/74f0633592894e9245520b947e1b89ccfaa14ced/influxdb/3.9-enterprise/Dockerfile)
+-	[`1.11-meta-alpine`, `1.11.10-meta-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/1.11/meta/alpine/Dockerfile)
+
+-	[`2.9`, `2.9.1`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/2.9/Dockerfile)
+
+-	[`2.9-alpine`, `2.9.1-alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/2.9/alpine/Dockerfile)
+
+-	[`2`, `2.10`, `2.10.3`, `latest`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/2.10/Dockerfile)
+
+-	[`2-alpine`, `2.10-alpine`, `2.10.3-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/2.10/alpine/Dockerfile)
+
+-	[`3.11-core`, `3.11.10-core`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/3.11-core/Dockerfile)
+
+-	[`3.11-enterprise`, `3.11.10-enterprise`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/3.11-enterprise/Dockerfile)
+
+-	[`3-core`, `3.12-core`, `3.12.3-core`, `core`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/3.12-core/Dockerfile)
+
+-	[`3-enterprise`, `3.12-enterprise`, `3.12.3-enterprise`, `enterprise`](https://github.com/influxdata/influxdata-docker/blob/43cac518e9d4fe488b10dd95fb06b28257fcbf3b/influxdb/3.12-enterprise/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/influxdata/influxdata-docker/issues](https://github.com/influxdata/influxdata-docker/issues?q=)
+	[https://github.com/influxdata/influxdata-docker/issues](https://github.com/influxdata/influxdata-docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/influxdb/), [`arm64v8`](https://hub.docker.com/r/arm64v8/influxdb/)
@@ -78,10 +94,6 @@ WARNING:
 
 -	**Source of this description**:  
 	[docs repo's `influxdb/` directory](https://github.com/docker-library/docs/tree/master/influxdb) ([history](https://github.com/docker-library/docs/commits/master/influxdb))
-
-# Notice
-
-On May 27, 2026, the latest tag for InfluxDB will point to InfluxDB 3 Core. To avoid unexpected upgrades, use specific version tags in your deployments.
 
 # What is InfluxDB?
 

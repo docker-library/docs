@@ -24,16 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`trixie`, `latest`, `2026.03-trixie`](https://github.com/rakudo/docker/blob/f9a08f038e93fd6285a1c9a90f4d43ec75ba8807/2026.03/trixie/Dockerfile)
+-	[`trixie`, `latest`, `2026.09-trixie`](https://github.com/rakudo/docker/blob/e6f172a9fb8769b7ec08ed8ec7451e632e719c08/2026.09/trixie/Dockerfile)
 
--	[`bookworm`, `2026.03-bookworm`](https://github.com/rakudo/docker/blob/f9a08f038e93fd6285a1c9a90f4d43ec75ba8807/2026.03/bookworm/Dockerfile)
+-	[`bookworm`, `2026.09-bookworm`](https://github.com/rakudo/docker/blob/e6f172a9fb8769b7ec08ed8ec7451e632e719c08/2026.09/bookworm/Dockerfile)
 
--	[`alpine`, `2026.03-alpine`](https://github.com/rakudo/docker/blob/f9a08f038e93fd6285a1c9a90f4d43ec75ba8807/2026.03/alpine/Dockerfile)
+-	[`alpine`, `2026.09-alpine`](https://github.com/rakudo/docker/blob/e6f172a9fb8769b7ec08ed8ec7451e632e719c08/2026.09/alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/Raku/docker/issues](https://github.com/Raku/docker/issues?q=)
+	[https://github.com/Raku/docker/issues](https://github.com/Raku/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/rakudo-star/), [`arm64v8`](https://hub.docker.com/r/arm64v8/rakudo-star/)

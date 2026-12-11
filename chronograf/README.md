@@ -24,26 +24,18 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.8`, `1.8.10`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.8/Dockerfile)
+-	[`1.10`, `1.10.9`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.10/Dockerfile)
 
--	[`1.8-alpine`, `1.8.10-alpine`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.8/alpine/Dockerfile)
+-	[`1.10-alpine`, `1.10.9-alpine`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.10/alpine/Dockerfile)
 
--	[`1.9`, `1.9.4`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.9/Dockerfile)
+-	[`1.11`, `1.11.9`, `latest`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.11/Dockerfile)
 
--	[`1.9-alpine`, `1.9.4-alpine`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.9/alpine/Dockerfile)
-
--	[`1.10`, `1.10.9`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.10/Dockerfile)
-
--	[`1.10-alpine`, `1.10.9-alpine`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.10/alpine/Dockerfile)
-
--	[`1.11`, `1.11.2`, `latest`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.11/Dockerfile)
-
--	[`1.11-alpine`, `1.11.2-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/aebad94b85965e3db09fe788e34789940b1afe78/chronograf/1.11/alpine/Dockerfile)
+-	[`1.11-alpine`, `1.11.9-alpine`, `alpine`](https://github.com/influxdata/influxdata-docker/blob/ed35c92fef6c5e6358dbea3bfccb8882a059162d/chronograf/1.11/alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/influxdata/influxdata-docker/issues](https://github.com/influxdata/influxdata-docker/issues?q=)
+	[https://github.com/influxdata/influxdata-docker/issues](https://github.com/influxdata/influxdata-docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/chronograf/), [`arm32v7`](https://hub.docker.com/r/arm32v7/chronograf/), [`arm64v8`](https://hub.docker.com/r/arm64v8/chronograf/)

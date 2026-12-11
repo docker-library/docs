@@ -24,14 +24,16 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`9.7.0`, `9.7`, `9`, `lts`, `latest`, `9.7.0-oraclelinux9`, `9.7-oraclelinux9`, `9-oraclelinux9`, `lts-oraclelinux9`, `oraclelinux9`, `9.7.0-oracle`, `9.7-oracle`, `9-oracle`, `lts-oracle`, `oracle`](https://github.com/docker-library/mysql/blob/f59266f3ec6f1ddfc66d1db613430d9dcc52419b/9.7/Dockerfile.oracle)
+-	[`26.10.0.1`, `26.10.0`, `26.10`, `26`, `innovation`, `latest`, `26.10.0.1-oraclelinux9`, `26.10.0-oraclelinux9`, `26.10-oraclelinux9`, `26-oraclelinux9`, `innovation-oraclelinux9`, `oraclelinux9`, `26.10.0.1-oracle`, `26.10.0-oracle`, `26.10-oracle`, `26-oracle`, `innovation-oracle`, `oracle`](https://github.com/docker-library/mysql/blob/144f16cd0e72046391dc2b72e7d71f8a2f26974a/innovation/Dockerfile.oracle)
 
--	[`8.4.9`, `8.4`, `8`, `8.4.9-oraclelinux9`, `8.4-oraclelinux9`, `8-oraclelinux9`, `8.4.9-oracle`, `8.4-oracle`, `8-oracle`](https://github.com/docker-library/mysql/blob/f59266f3ec6f1ddfc66d1db613430d9dcc52419b/8.4/Dockerfile.oracle)
+-	[`9.7.4.1`, `9.7.4`, `9.7`, `9`, `lts`, `9.7.4.1-oraclelinux9`, `9.7.4-oraclelinux9`, `9.7-oraclelinux9`, `9-oraclelinux9`, `lts-oraclelinux9`, `9.7.4.1-oracle`, `9.7.4-oracle`, `9.7-oracle`, `9-oracle`, `lts-oracle`](https://github.com/docker-library/mysql/blob/29b648c890ff14ad11697b077f44f2bd3e018ae4/9.7/Dockerfile.oracle)
+
+-	[`8.4.13.1`, `8.4.13`, `8.4`, `8`, `8.4.13.1-oraclelinux9`, `8.4.13-oraclelinux9`, `8.4-oraclelinux9`, `8-oraclelinux9`, `8.4.13.1-oracle`, `8.4.13-oracle`, `8.4-oracle`, `8-oracle`](https://github.com/docker-library/mysql/blob/b5f66ae30918ed92c170f6c9ba5dd662fccbe66c/8.4/Dockerfile.oracle)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/mysql/issues](https://github.com/docker-library/mysql/issues?q=)
+	[https://github.com/docker-library/mysql/issues](https://github.com/docker-library/mysql/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/mysql/), [`arm64v8`](https://hub.docker.com/r/arm64v8/mysql/)

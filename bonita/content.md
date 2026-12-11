@@ -1,8 +1,6 @@
 # What is Bonita?
 
-Bonita is an open-source business process management and workflow suite created in 2001. It was started in France National Institute for Research in Computer Science, and then had incubated several years inside the French computer science company Groupe Bull. Since 2009, the development of Bonita is supported by a company dedicated to this activity: Bonitasoft.
-
-> [wikipedia.org/wiki/Bonita_BPM](http://en.wikipedia.org/wiki/Bonita_BPM)
+Bonita is an open-source business process management and workflow suite created in 2001. It was started in France National Institute for Research in Computer Science, and then had incubated several years inside the French computer science company Groupe Bull. Since 2009, the development of Bonita is supported by a company dedicated to this activity: Ofelia, named Bonitasoft until May 2026.
 
 %%LOGO%%
 
@@ -14,7 +12,7 @@ Bonita is an open-source business process management and workflow suite created 
 $ docker run --name bonita -d -p 8080:8080 %%IMAGE%%
 ```
 
-This will start a container running [Bonita runtime](https://documentation.bonitasoft.com/bonita/latest/tomcat-bundle): a Tomcat bundle with Bonita Engine + Bonita Portal. With no environment variables specified, it's as if you have launched the bundle on your host using startup.{sh|bat} (with security hardening on REST and HTTP APIs, cf Security part). Bonita uses a H2 database here.
+This will start a container running [Bonita runtime](https://documentation.ofelia.com/bonita/latest/runtime/tomcat-bundle): a Tomcat bundle with Bonita Engine + Bonita Portal. With no environment variables specified, it's as if you have launched the bundle on your host using startup.{sh|bat} (with security hardening on REST and HTTP APIs, cf Security part). Bonita uses a H2 database here.
 
 You can access the Bonita Portal on http://localhost:8080/bonita and login using the default credentials: install / install
 
@@ -28,17 +26,19 @@ As PostgreSQL is the recommended database for qualification and production envir
 
 From Bonita 2022.1 onwards, the Bonita docker image does not include configuration scripts to automatically create databases and users anymore.
 
-Therefore, the PostgreSQL container needs to be configured to work with Bonita before starting the Bonita container. The configuration of a PostgreSQL database to work with Bonita is described in details in the [database configuration page](https://documentation.bonitasoft.com/bonita/latest/runtime/database-configuration#postgres_setup). + Alternatively, Bonita provides a preconfigured [PostgreSQL image](https://hub.docker.com/r/bonitasoft/bonita-postgres) on docker-hub. + You can run the image with the following command:
+Therefore, the PostgreSQL container needs to be configured to work with Bonita before starting the Bonita container. The configuration of a PostgreSQL database to work with Bonita is described in details in the [database configuration page](https://documentation.ofelia.com/bonita/latest/runtime/database-configuration#postgres_setup). + Alternatively, Bonita provides a preconfigured [PostgreSQL image](https://hub.docker.com/r/bonitasoft/bonita-postgres) on docker-hub. + You can run the image with the following command:
 
 ```bash
-docker run --name mydbpostgres -h <hostname> -d bonitasoft/bonita-postgres:16.4
+docker run --name mydbpostgres -h <hostname> -d bonitasoft/bonita-postgres:16.16
 ```
 
 This image is built from the following [GitHub repository](https://github.com/Bonitasoft-Community/bonita-database-docker/tree/main/postgres/16), which can be further adapted/customized to suit your needs.
 
 ## %%COMPOSE%%
 
-Run `docker compose up`, wait for it to initialize completely, and visit `http://localhost:8080` or `http://host-ip:8080` (as appropriate).
+Set `POSTGRES_PASSWORD`, `BONITA_DB_PASSWORD`, `BUSINESS_DATA_DB_PASSWORD`, `BONITA_RUNTIME_ADMIN_PASSWORD` and `PLATFORM_PASSWORD` (for example in a `.env` file next to `compose.yaml`; Compose refuses to start without them). Run `docker compose up`, wait for it to initialize completely, and visit `http://localhost:8080/bonita` or `http://host-ip:8080/bonita` (as appropriate); log in as `tech_user` with the `BONITA_RUNTIME_ADMIN_PASSWORD` you chose.
+
+`BONITA_DB_PASSWORD` and `BUSINESS_DATA_DB_PASSWORD` are the passwords of the `bonita` and `business_data` database roles: the `bonitasoft/bonita-postgres` image creates the roles with them, and the `bonita` container connects with them. The database port is deliberately not published: only the `bonita` container needs to reach the database.
 
 -	Replace `<hostname>` with the one used in the licence generation command
 -	leave double `$$` untouched
@@ -126,7 +126,7 @@ This optional environment variable is used to enable/disable the access to the [
 
 ### REMOTE_IP_VALVE_ENABLED
 
-This optional environment variable allows to activate/deactivate [reverse proxy redirection](https://documentation.bonitasoft.com/bonita/latest/runtime/reverse-proxy-configuration). Default value is `false`.
+This optional environment variable allows to activate/deactivate [reverse proxy redirection](https://documentation.ofelia.com/bonita/latest/runtime/reverse-proxy-configuration). Default value is `false`.
 
 ### ACCESSLOGS_STDOUT_ENABLED
 
@@ -176,7 +176,7 @@ These variables are used in conjunction to define how Bonita should access its d
 
 ### BIZ_DB_NAME, BIZ_DB_USER, BIZ_DB_PASS
 
-These variables are used in conjunction to define how Bonita should access the [Business Data](https://documentation.bonitasoft.com/bonita/latest/data/define-and-deploy-the-bdm) database.
+These variables are used in conjunction to define how Bonita should access the [Business Data](https://documentation.ofelia.com/bonita/latest/data/define-and-deploy-the-bdm) database.
 
 `BIZ_DB_NAME` default value is businessdb.
 
@@ -188,7 +188,7 @@ These variables are used in conjunction to define how Bonita should access the [
 
 **Since 2025.2-u3**
 
-This optional environment variable is used to enable/disable the [Java Security Policy](https://documentation.bonitasoft.com/bonita/latest/security/java-security-policy) (using ProGrade). The default value is *true*, which activates the security policy protecting against malicious Groovy script execution. Set to *false* to disable the security policy (not recommended).
+This optional environment variable is used to enable/disable the [Java Security Policy](https://documentation.ofelia.com/bonita/latest/security/java-security-policy) (using ProGrade). The default value is *true*, which activates the security policy protecting against malicious Groovy script execution. Set to *false* to disable the security policy (not recommended).
 
 ## Logger configuration
 
@@ -196,7 +196,7 @@ This optional environment variable is used to enable/disable the [Java Security 
 
 The logger can be configured by mounting a volume on folder `/opt/bonita/conf/logs` containing the configuration files.
 
-the volume must contain the 2 files [log4j2-loggers.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/10.4.5/tomcat-resources/tomcat-distrib-for-bonita/src/main/resources/tomcat/server/conf/log4j2-loggers.xml) and [log4j2-appenders.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/10.4.5/docker/files/log4j2/log4j2-appenders.xml)
+the volume must contain the 2 files [log4j2-loggers.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.5/tomcat-resources/tomcat-distrib-for-bonita/src/main/resources/tomcat/server/conf/log4j2-loggers.xml) and [log4j2-appenders.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.5/docker/files/log4j2/log4j2-appenders.xml)
 
 Any change made to one of this 2 files is automatically hot-reloaded and taken into account immediately.
 
@@ -206,9 +206,9 @@ This Docker image activates both static and dynamic authorization checks by defa
 
 -	REST API authorization
 
-	-	[Static authorization checking](https://documentation.bonitasoft.com/bonita/latest/rest-api-authorization#static_authorization)
+	-	[Static authorization checking](https://documentation.ofelia.com/bonita/latest/identity/rest-api-authorization#static_authorization)
 
--	[HTTP API](https://documentation.bonitasoft.com/bonita/latest/rest-api-authorization#_activating_and_deactivating_authorization)
+-	[HTTP API](https://documentation.ofelia.com/bonita/latest/identity/rest-api-authorization#_activating_and_deactivating_authorization)
 
 For specific needs you can override this behavior by setting HTTP_API to true:
 
@@ -218,7 +218,7 @@ $ docker run  -e HTTP_API=true -e HTTP_API_PASSWORD="My-Cust0m_S3cR3T" --name bo
 
 ## Update from an earlier version of Bonita
 
-For updating from a version before 7.10.0, please refer to the [documentation](https://documentation.bonitasoft.com/bonita/latest/version-update/update-with-migration-tool)
+For updating from a version before 7.10.0, please refer to the [documentation](https://documentation.ofelia.com/bonita/latest/version-update/update-with-migration-tool)
 
 -	Stop the container to perform a database backup
 
@@ -252,16 +252,16 @@ For updating from a version before 7.10.0, please refer to the [documentation](h
 	$ cat /tmp/bonitadb.sql | psql -U newbonitauser -h 172.17.0.26 newbonitadb
 	```
 
--	Retrieve the last update tool archive from https://www.bonitasoft.com/downloads
+-	Retrieve the last update tool archive from https://www.ofelia.com/downloads
 
 	```console
-	unzip bonita-update-tool-3.9.0.zip
+	unzip bonita-update-tool-3.10.1.zip
 	```
 
 -	Configure the update tool
 
 	```console
-	$ cd bonita-update-tool-3.9.0
+	$ cd bonita-update-tool-3.10.1
 	```
 
 	edit the update tool configuration file `Config.properties` to point towards the database.
@@ -290,7 +290,7 @@ For updating from a version before 7.10.0, please refer to the [documentation](h
 -	Launch the new container pointing towards the copy of the database.
 
 	```console
-	$ docker run --name=bonita --link mydbpostgres:postgres -e "DB_NAME=newbonitadb" -e "DB_USER=newbonitauser" -e "DB_PASS=newbonitapass" -d -p 8081:8080 %%IMAGE%%:2026.1-u0
+	$ docker run --name=bonita --link mydbpostgres:postgres -e "DB_NAME=newbonitadb" -e "DB_USER=newbonitauser" -e "DB_PASS=newbonitapass" -d -p 8081:8080 %%IMAGE%%:2026.2-u5
 	```
 
-For more details regarding Bonita update and for version before 7.10.0, see the [documentation](https://documentation.bonitasoft.com/bonita/latest/version-update/migrate-from-an-earlier-version-of-bonita).
+For more details regarding Bonita update and for version before 7.10.0, see the [documentation](https://documentation.ofelia.com/bonita/latest/version-update/update-overview).

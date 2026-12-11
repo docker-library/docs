@@ -24,26 +24,26 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`1.37.0-glibc`, `1.37-glibc`, `1-glibc`, `unstable-glibc`, `glibc`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest/glibc/amd64/index.json)
+-	[`1.38.0-glibc`, `1.38-glibc`, `1-glibc`, `unstable-glibc`, `glibc`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest/glibc/amd64/index.json)
 
--	[`1.37.0-uclibc`, `1.37-uclibc`, `1-uclibc`, `unstable-uclibc`, `uclibc`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest/uclibc/amd64/index.json)
+-	[`1.38.0-uclibc`, `1.38-uclibc`, `1-uclibc`, `unstable-uclibc`, `uclibc`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest/uclibc/amd64/index.json)
 
--	[`1.37.0-musl`, `1.37-musl`, `1-musl`, `unstable-musl`, `musl`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest/musl/amd64/index.json)
+-	[`1.38.0-musl`, `1.38-musl`, `1-musl`, `unstable-musl`, `musl`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest/musl/amd64/index.json)
 
--	[`1.37.0`, `1.37`, `1`, `unstable`, `latest`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest/glibc/amd64/index.json)
+-	[`1.38.0`, `1.38`, `1`, `unstable`, `latest`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest/glibc/amd64/index.json)
 
--	[`1.36.1-glibc`, `1.36-glibc`, `stable-glibc`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest-1/glibc/amd64/index.json)
+-	[`1.37.0-glibc`, `1.37-glibc`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest-1/glibc/amd64/index.json)
 
--	[`1.36.1-uclibc`, `1.36-uclibc`, `stable-uclibc`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest-1/uclibc/amd64/index.json)
+-	[`1.37.0-uclibc`, `1.37-uclibc`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest-1/uclibc/amd64/index.json)
 
--	[`1.36.1-musl`, `1.36-musl`, `stable-musl`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest-1/musl/amd64/index.json)
+-	[`1.37.0-musl`, `1.37-musl`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest-1/musl/amd64/index.json)
 
--	[`1.36.1`, `1.36`, `stable`](https://github.com/docker-library/busybox/blob/c1375496373e76f680b1ef5f713500e98921a45c/latest-1/glibc/amd64/index.json)
+-	[`1.37.0`, `1.37`](https://github.com/docker-library/busybox/blob/dec58942832433fa853dead124714cb80c730571/latest-1/glibc/amd64/index.json)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/busybox/issues](https://github.com/docker-library/busybox/issues?q=)
+	[https://github.com/docker-library/busybox/issues](https://github.com/docker-library/busybox/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/busybox/), [`arm32v5`](https://hub.docker.com/r/arm32v5/busybox/), [`arm32v6`](https://hub.docker.com/r/arm32v6/busybox/), [`arm32v7`](https://hub.docker.com/r/arm32v7/busybox/), [`arm64v8`](https://hub.docker.com/r/arm64v8/busybox/), [`i386`](https://hub.docker.com/r/i386/busybox/), [`ppc64le`](https://hub.docker.com/r/ppc64le/busybox/), [`riscv64`](https://hub.docker.com/r/riscv64/busybox/), [`s390x`](https://hub.docker.com/r/s390x/busybox/)

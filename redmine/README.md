@@ -24,29 +24,37 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.1.2`, `6.1`, `6`, `latest`, `6.1.2-trixie`, `6.1-trixie`, `6-trixie`, `trixie`](https://github.com/docker-library/redmine/blob/a7cc730bbb670118816f63a5db76f71326b97aea/6.1/trixie/Dockerfile)
+-	[`7.0.4`, `7.0`, `7`, `latest`, `7.0.4-trixie`, `7.0-trixie`, `7-trixie`, `trixie`](https://github.com/docker-library/redmine/blob/d378a4938101b1eca9bf8976e35d2c8c4ba1505b/7.0/trixie/Dockerfile)
 
--	[`6.1.2-bookworm`, `6.1-bookworm`, `6-bookworm`, `bookworm`](https://github.com/docker-library/redmine/blob/a7cc730bbb670118816f63a5db76f71326b97aea/6.1/bookworm/Dockerfile)
+-	[`7.0.4-bookworm`, `7.0-bookworm`, `7-bookworm`, `bookworm`](https://github.com/docker-library/redmine/blob/d378a4938101b1eca9bf8976e35d2c8c4ba1505b/7.0/bookworm/Dockerfile)
 
--	[`6.1.2-alpine3.23`, `6.1-alpine3.23`, `6-alpine3.23`, `alpine3.23`, `6.1.2-alpine`, `6.1-alpine`, `6-alpine`, `alpine`](https://github.com/docker-library/redmine/blob/a7cc730bbb670118816f63a5db76f71326b97aea/6.1/alpine3.23/Dockerfile)
+-	[`7.0.4-alpine3.25`, `7.0-alpine3.25`, `7-alpine3.25`, `alpine3.25`, `7.0.4-alpine`, `7.0-alpine`, `7-alpine`, `alpine`](https://github.com/docker-library/redmine/blob/8c67f7e15dbc355781c8f74530ade6ff2c15d91e/7.0/alpine3.25/Dockerfile)
 
--	[`6.1.2-alpine3.22`, `6.1-alpine3.22`, `6-alpine3.22`, `alpine3.22`](https://github.com/docker-library/redmine/blob/a7cc730bbb670118816f63a5db76f71326b97aea/6.1/alpine3.22/Dockerfile)
+-	[`7.0.4-alpine3.24`, `7.0-alpine3.24`, `7-alpine3.24`, `alpine3.24`](https://github.com/docker-library/redmine/blob/d378a4938101b1eca9bf8976e35d2c8c4ba1505b/7.0/alpine3.24/Dockerfile)
 
--	[`6.0.9`, `6.0`, `6.0.9-trixie`, `6.0-trixie`](https://github.com/docker-library/redmine/blob/d7dac9b6c9892c971da4dc1b09bf4c90fad8267c/6.0/trixie/Dockerfile)
+-	[`6.1.7`, `6.1`, `6`, `6.1.7-trixie`, `6.1-trixie`, `6-trixie`](https://github.com/docker-library/redmine/blob/c229a8c0288d216262008de9e8400b4ca38e02b3/6.1/trixie/Dockerfile)
 
--	[`6.0.9-bookworm`, `6.0-bookworm`](https://github.com/docker-library/redmine/blob/d7dac9b6c9892c971da4dc1b09bf4c90fad8267c/6.0/bookworm/Dockerfile)
+-	[`6.1.7-bookworm`, `6.1-bookworm`, `6-bookworm`](https://github.com/docker-library/redmine/blob/c229a8c0288d216262008de9e8400b4ca38e02b3/6.1/bookworm/Dockerfile)
 
--	[`6.0.9-alpine3.23`, `6.0-alpine3.23`, `6.0.9-alpine`, `6.0-alpine`](https://github.com/docker-library/redmine/blob/d7dac9b6c9892c971da4dc1b09bf4c90fad8267c/6.0/alpine3.23/Dockerfile)
+-	[`6.1.7-alpine3.25`, `6.1-alpine3.25`, `6-alpine3.25`, `6.1.7-alpine`, `6.1-alpine`, `6-alpine`](https://github.com/docker-library/redmine/blob/8c67f7e15dbc355781c8f74530ade6ff2c15d91e/6.1/alpine3.25/Dockerfile)
 
--	[`6.0.9-alpine3.22`, `6.0-alpine3.22`](https://github.com/docker-library/redmine/blob/d7dac9b6c9892c971da4dc1b09bf4c90fad8267c/6.0/alpine3.22/Dockerfile)
+-	[`6.1.7-alpine3.24`, `6.1-alpine3.24`, `6-alpine3.24`](https://github.com/docker-library/redmine/blob/c229a8c0288d216262008de9e8400b4ca38e02b3/6.1/alpine3.24/Dockerfile)
+
+-	[`6.0.13`, `6.0`, `6.0.13-trixie`, `6.0-trixie`](https://github.com/docker-library/redmine/blob/f83622dd79f04c45e12ae653c6661a36428e91b5/6.0/trixie/Dockerfile)
+
+-	[`6.0.13-bookworm`, `6.0-bookworm`](https://github.com/docker-library/redmine/blob/f83622dd79f04c45e12ae653c6661a36428e91b5/6.0/bookworm/Dockerfile)
+
+-	[`6.0.13-alpine3.25`, `6.0-alpine3.25`, `6.0.13-alpine`, `6.0-alpine`](https://github.com/docker-library/redmine/blob/8c67f7e15dbc355781c8f74530ade6ff2c15d91e/6.0/alpine3.25/Dockerfile)
+
+-	[`6.0.13-alpine3.24`, `6.0-alpine3.24`](https://github.com/docker-library/redmine/blob/f83622dd79f04c45e12ae653c6661a36428e91b5/6.0/alpine3.24/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/docker-library/redmine/issues](https://github.com/docker-library/redmine/issues?q=)
+	[https://github.com/docker-library/redmine/issues](https://github.com/docker-library/redmine/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
-	[`amd64`](https://hub.docker.com/r/amd64/redmine/), [`arm32v5`](https://hub.docker.com/r/arm32v5/redmine/), [`arm32v6`](https://hub.docker.com/r/arm32v6/redmine/), [`arm32v7`](https://hub.docker.com/r/arm32v7/redmine/), [`arm64v8`](https://hub.docker.com/r/arm64v8/redmine/), [`i386`](https://hub.docker.com/r/i386/redmine/), [`mips64le`](https://hub.docker.com/r/mips64le/redmine/), [`ppc64le`](https://hub.docker.com/r/ppc64le/redmine/), [`riscv64`](https://hub.docker.com/r/riscv64/redmine/), [`s390x`](https://hub.docker.com/r/s390x/redmine/)
+	[`amd64`](https://hub.docker.com/r/amd64/redmine/), [`arm32v5`](https://hub.docker.com/r/arm32v5/redmine/), [`arm32v6`](https://hub.docker.com/r/arm32v6/redmine/), [`arm32v7`](https://hub.docker.com/r/arm32v7/redmine/), [`arm64v8`](https://hub.docker.com/r/arm64v8/redmine/), [`i386`](https://hub.docker.com/r/i386/redmine/), [`ppc64le`](https://hub.docker.com/r/ppc64le/redmine/), [`riscv64`](https://hub.docker.com/r/riscv64/redmine/), [`s390x`](https://hub.docker.com/r/s390x/redmine/)
 
 -	**Published image artifact details**:  
 	[repo-info repo's `repos/redmine/` directory](https://github.com/docker-library/repo-info/blob/master/repos/redmine) ([history](https://github.com/docker-library/repo-info/commits/master/repos/redmine))  

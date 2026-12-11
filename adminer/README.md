@@ -24,18 +24,18 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`5.4.2`, `5`, `latest`, `5.4.2-standalone`, `5-standalone`, `standalone`](https://github.com/TimWolla/docker-adminer/blob/1c484a27a9cc34ad306dfd63856db49ad7cb4bbe/5/Dockerfile)
+-	[`6.3.2`, `6`, `latest`, `6.3.2-standalone`, `6-standalone`, `standalone`](https://github.com/TimWolla/docker-adminer/blob/272d10ed1d066e82e38ad642ffc4191f87363186/6/Dockerfile)
 
--	[`5.4.2-fastcgi`, `5-fastcgi`, `fastcgi`](https://github.com/TimWolla/docker-adminer/blob/1c484a27a9cc34ad306dfd63856db49ad7cb4bbe/5/fastcgi/Dockerfile)
+-	[`6.3.2-fastcgi`, `6-fastcgi`, `fastcgi`](https://github.com/TimWolla/docker-adminer/blob/272d10ed1d066e82e38ad642ffc4191f87363186/6/fastcgi/Dockerfile)
 
--	[`4.17.1`, `4`, `4.17.1-standalone`, `4-standalone`](https://github.com/TimWolla/docker-adminer/blob/0c0fd187e8646ad61fe592a80d66abec2c1dc951/4/Dockerfile)
+-	[`5.5.1`, `5`, `5.5.1-standalone`, `5-standalone`](https://github.com/TimWolla/docker-adminer/blob/5f14885ec2f8ad8b2a5b94b42017cced5cae3e45/5/Dockerfile)
 
--	[`4.17.1-fastcgi`, `4-fastcgi`](https://github.com/TimWolla/docker-adminer/blob/0c0fd187e8646ad61fe592a80d66abec2c1dc951/4/fastcgi/Dockerfile)
+-	[`5.5.1-fastcgi`, `5-fastcgi`](https://github.com/TimWolla/docker-adminer/blob/5f14885ec2f8ad8b2a5b94b42017cced5cae3e45/5/fastcgi/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/TimWolla/docker-adminer/issues](https://github.com/TimWolla/docker-adminer/issues?q=)
+	[https://github.com/TimWolla/docker-adminer/issues](https://github.com/TimWolla/docker-adminer/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/adminer/), [`arm32v6`](https://hub.docker.com/r/arm32v6/adminer/), [`arm32v7`](https://hub.docker.com/r/arm32v7/adminer/), [`arm64v8`](https://hub.docker.com/r/arm64v8/adminer/), [`i386`](https://hub.docker.com/r/i386/adminer/), [`ppc64le`](https://hub.docker.com/r/ppc64le/adminer/), [`riscv64`](https://hub.docker.com/r/riscv64/adminer/), [`s390x`](https://hub.docker.com/r/s390x/adminer/)
@@ -89,6 +89,10 @@ Example `compose.yaml` for `adminer`:
 
 ```yaml
 # Use root/example as user/password credentials
+# WARNING: for local testing only. As written, Adminer is published on port 8080 on
+# every interface and the root password is "example", so anyone who can reach this
+# host on port 8080 can log in to the database as root. Change the password and
+# publish the port on localhost only (127.0.0.1:8080:8080) otherwise.
 
 services:
 

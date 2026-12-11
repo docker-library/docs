@@ -24,69 +24,61 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`bookworm`, `bookworm-20260505`, `12.13`, `12`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/bookworm/oci/index.json)
+-	[`bookworm`, `bookworm-20261123`, `12.15`, `12`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/bookworm/oci/index.json)
 
--	[`bookworm-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/bookworm/backports/Dockerfile)
+-	[`bookworm-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/bookworm/backports/Dockerfile)
 
--	[`bookworm-slim`, `bookworm-20260505-slim`, `12.13-slim`, `12-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/bookworm/slim/oci/index.json)
+-	[`bookworm-slim`, `bookworm-20261123-slim`, `12.15-slim`, `12-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/bookworm/slim/oci/index.json)
 
--	[`bullseye`, `bullseye-20260505`, `11.11`, `11`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/bullseye/oci/index.json)
+-	[`experimental`, `experimental-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/experimental/Dockerfile)
 
--	[`bullseye-slim`, `bullseye-20260505-slim`, `11.11-slim`, `11-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/bullseye/slim/oci/index.json)
+-	[`forky`, `forky-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/forky/oci/index.json)
 
--	[`experimental`, `experimental-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/experimental/Dockerfile)
+-	[`forky-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/forky/backports/Dockerfile)
 
--	[`forky`, `forky-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/forky/oci/index.json)
+-	[`forky-slim`, `forky-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/forky/slim/oci/index.json)
 
--	[`forky-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/forky/backports/Dockerfile)
+-	[`oldstable`, `oldstable-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/oldstable/oci/index.json)
 
--	[`forky-slim`, `forky-20260505-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/forky/slim/oci/index.json)
+-	[`oldstable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/oldstable/backports/Dockerfile)
 
--	[`oldoldstable`, `oldoldstable-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/oldoldstable/oci/index.json)
+-	[`oldstable-slim`, `oldstable-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/oldstable/slim/oci/index.json)
 
--	[`oldoldstable-slim`, `oldoldstable-20260505-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/oldoldstable/slim/oci/index.json)
+-	[`rc-buggy`, `rc-buggy-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/rc-buggy/Dockerfile)
 
--	[`oldstable`, `oldstable-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/oldstable/oci/index.json)
+-	[`sid`, `sid-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/sid/oci/index.json)
 
--	[`oldstable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/oldstable/backports/Dockerfile)
+-	[`sid-slim`, `sid-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/sid/slim/oci/index.json)
 
--	[`oldstable-slim`, `oldstable-20260505-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/oldstable/slim/oci/index.json)
+-	[`stable`, `stable-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/stable/oci/index.json)
 
--	[`rc-buggy`, `rc-buggy-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/rc-buggy/Dockerfile)
+-	[`stable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/stable/backports/Dockerfile)
 
--	[`sid`, `sid-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/sid/oci/index.json)
+-	[`stable-slim`, `stable-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/stable/slim/oci/index.json)
 
--	[`sid-slim`, `sid-20260505-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/sid/slim/oci/index.json)
+-	[`testing`, `testing-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/testing/oci/index.json)
 
--	[`stable`, `stable-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/stable/oci/index.json)
+-	[`testing-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/testing/backports/Dockerfile)
 
--	[`stable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/stable/backports/Dockerfile)
+-	[`testing-slim`, `testing-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/testing/slim/oci/index.json)
 
--	[`stable-slim`, `stable-20260505-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/stable/slim/oci/index.json)
+-	[`trixie`, `trixie-20261123`, `13.8`, `13`, `latest`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/trixie/oci/index.json)
 
--	[`testing`, `testing-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/testing/oci/index.json)
+-	[`trixie-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/trixie/backports/Dockerfile)
 
--	[`testing-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/testing/backports/Dockerfile)
+-	[`trixie-slim`, `trixie-20261123-slim`, `13.8-slim`, `13-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/trixie/slim/oci/index.json)
 
--	[`testing-slim`, `testing-20260505-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/testing/slim/oci/index.json)
+-	[`unstable`, `unstable-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/unstable/oci/index.json)
 
--	[`trixie`, `trixie-20260505`, `13.4`, `13`, `latest`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/trixie/oci/index.json)
-
--	[`trixie-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/trixie/backports/Dockerfile)
-
--	[`trixie-slim`, `trixie-20260505-slim`, `13.4-slim`, `13-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/trixie/slim/oci/index.json)
-
--	[`unstable`, `unstable-20260505`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/unstable/oci/index.json)
-
--	[`unstable-slim`, `unstable-20260505-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/045e769be4f3861b4f891dfc07804412d9d3397f/unstable/slim/oci/index.json)
+-	[`unstable-slim`, `unstable-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/unstable/slim/oci/index.json)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/debuerreotype/docker-debian-artifacts/issues](https://github.com/debuerreotype/docker-debian-artifacts/issues?q=)
+	[https://github.com/debuerreotype/docker-debian-artifacts/issues](https://github.com/debuerreotype/docker-debian-artifacts/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
-	[`amd64`](https://hub.docker.com/r/amd64/debian/), [`arm32v5`](https://hub.docker.com/r/arm32v5/debian/), [`arm32v7`](https://hub.docker.com/r/arm32v7/debian/), [`arm64v8`](https://hub.docker.com/r/arm64v8/debian/), [`i386`](https://hub.docker.com/r/i386/debian/), [`mips64le`](https://hub.docker.com/r/mips64le/debian/), [`ppc64le`](https://hub.docker.com/r/ppc64le/debian/), [`riscv64`](https://hub.docker.com/r/riscv64/debian/), [`s390x`](https://hub.docker.com/r/s390x/debian/)
+	[`amd64`](https://hub.docker.com/r/amd64/debian/), [`arm32v5`](https://hub.docker.com/r/arm32v5/debian/), [`arm32v7`](https://hub.docker.com/r/arm32v7/debian/), [`arm64v8`](https://hub.docker.com/r/arm64v8/debian/), [`i386`](https://hub.docker.com/r/i386/debian/), [`ppc64le`](https://hub.docker.com/r/ppc64le/debian/), [`riscv64`](https://hub.docker.com/r/riscv64/debian/), [`s390x`](https://hub.docker.com/r/s390x/debian/)
 
 -	**Published image artifact details**:  
 	[repo-info repo's `repos/debian/` directory](https://github.com/docker-library/repo-info/blob/master/repos/debian) ([history](https://github.com/docker-library/repo-info/commits/master/repos/debian))  

@@ -24,12 +24,12 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.12`, `3.12.9.1`, `latest`](https://github.com/arangodb/arangodb-docker/blob/058bd4e50ca284c966c8bdb9ae8013e59d7646fe/alpine/3.12.9.1/Dockerfile)
+-	[`3.12`, `3.12.14`, `latest`](https://github.com/arangodb/arangodb-docker/blob/a8181d007b69baf39dac47de6cfe7b5be73bc81d/alpine/3.12.14/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/arangodb/arangodb-docker/issues](https://github.com/arangodb/arangodb-docker/issues?q=)
+	[https://github.com/arangodb/arangodb-docker/issues](https://github.com/arangodb/arangodb-docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/arangodb/), [`arm64v8`](https://hub.docker.com/r/arm64v8/arangodb/)

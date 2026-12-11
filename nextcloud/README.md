@@ -28,22 +28,34 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`32.0.9-apache`, `32.0-apache`, `32-apache`, `32.0.9`, `32.0`, `32`](https://github.com/nextcloud/docker/blob/f73ce56e0d64bf1ddea74cd60cb3914eeb808440/32/apache/Dockerfile)
+-	[`32.0.15-apache`, `32.0-apache`, `32-apache`, `32.0.15`, `32.0`, `32`](https://github.com/nextcloud/docker/blob/7e9e152f77372845195ed28dc65569df74f582ff/32/apache/Dockerfile)
 
--	[`32.0.9-fpm`, `32.0-fpm`, `32-fpm`](https://github.com/nextcloud/docker/blob/f73ce56e0d64bf1ddea74cd60cb3914eeb808440/32/fpm/Dockerfile)
+-	[`32.0.15-fpm`, `32.0-fpm`, `32-fpm`](https://github.com/nextcloud/docker/blob/7e9e152f77372845195ed28dc65569df74f582ff/32/fpm/Dockerfile)
 
--	[`32.0.9-fpm-alpine`, `32.0-fpm-alpine`, `32-fpm-alpine`](https://github.com/nextcloud/docker/blob/f73ce56e0d64bf1ddea74cd60cb3914eeb808440/32/fpm-alpine/Dockerfile)
+-	[`32.0.15-fpm-alpine`, `32.0-fpm-alpine`, `32-fpm-alpine`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/32/fpm-alpine/Dockerfile)
 
--	[`33.0.3-apache`, `33.0-apache`, `33-apache`, `apache`, `stable-apache`, `production-apache`, `33.0.3`, `33.0`, `33`, `latest`, `stable`, `production`](https://github.com/nextcloud/docker/blob/f73ce56e0d64bf1ddea74cd60cb3914eeb808440/33/apache/Dockerfile)
+-	[`33.0.12-apache`, `33.0-apache`, `33-apache`, `33.0.12`, `33.0`, `33`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/33/apache/Dockerfile)
 
--	[`33.0.3-fpm`, `33.0-fpm`, `33-fpm`, `fpm`, `stable-fpm`, `production-fpm`](https://github.com/nextcloud/docker/blob/f73ce56e0d64bf1ddea74cd60cb3914eeb808440/33/fpm/Dockerfile)
+-	[`33.0.12-fpm`, `33.0-fpm`, `33-fpm`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/33/fpm/Dockerfile)
 
--	[`33.0.3-fpm-alpine`, `33.0-fpm-alpine`, `33-fpm-alpine`, `fpm-alpine`, `stable-fpm-alpine`, `production-fpm-alpine`](https://github.com/nextcloud/docker/blob/f73ce56e0d64bf1ddea74cd60cb3914eeb808440/33/fpm-alpine/Dockerfile)
+-	[`33.0.12-fpm-alpine`, `33.0-fpm-alpine`, `33-fpm-alpine`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/33/fpm-alpine/Dockerfile)
+
+-	[`34.0.7-apache`, `34.0-apache`, `34-apache`, `34.0.7`, `34.0`, `34`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/34/apache/Dockerfile)
+
+-	[`34.0.7-fpm`, `34.0-fpm`, `34-fpm`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/34/fpm/Dockerfile)
+
+-	[`34.0.7-fpm-alpine`, `34.0-fpm-alpine`, `34-fpm-alpine`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/34/fpm-alpine/Dockerfile)
+
+-	[`35.0.4-apache`, `35.0-apache`, `35-apache`, `apache`, `stable-apache`, `production-apache`, `35.0.4`, `35.0`, `35`, `latest`, `stable`, `production`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/35/apache/Dockerfile)
+
+-	[`35.0.4-fpm`, `35.0-fpm`, `35-fpm`, `fpm`, `stable-fpm`, `production-fpm`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/35/fpm/Dockerfile)
+
+-	[`35.0.4-fpm-alpine`, `35.0-fpm-alpine`, `35-fpm-alpine`, `fpm-alpine`, `stable-fpm-alpine`, `production-fpm-alpine`](https://github.com/nextcloud/docker/blob/d4b0e03ac41ab20b301cbe0377d34333def83434/35/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
 -	**Where to file issues**:  
-	[https://github.com/nextcloud/docker/issues](https://github.com/nextcloud/docker/issues?q=)
+	[https://github.com/nextcloud/docker/issues](https://github.com/nextcloud/docker/issues?q=is:issue+is:pr)
 
 -	**Supported architectures**: ([more info](https://github.com/docker-library/official-images#architectures-other-than-amd64))  
 	[`amd64`](https://hub.docker.com/r/amd64/nextcloud/), [`arm32v5`](https://hub.docker.com/r/arm32v5/nextcloud/), [`arm32v6`](https://hub.docker.com/r/arm32v6/nextcloud/), [`arm32v7`](https://hub.docker.com/r/arm32v7/nextcloud/), [`arm64v8`](https://hub.docker.com/r/arm64v8/nextcloud/), [`i386`](https://hub.docker.com/r/i386/nextcloud/), [`ppc64le`](https://hub.docker.com/r/ppc64le/nextcloud/), [`riscv64`](https://hub.docker.com/r/riscv64/nextcloud/), [`s390x`](https://hub.docker.com/r/s390x/nextcloud/)
