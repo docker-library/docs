@@ -27,7 +27,7 @@
 
 ## Installation
 
-The official image defaults to PostgreSQL 19 (`paradedb:latest`). Use `paradedb:pg19` or `paradedb:pg18` to stay on a specific PostgreSQL major version.
+The official image runs PostgreSQL 19. Use `paradedb:latest` or pin the PostgreSQL major version with `paradedb:pg19`.
 
 To install ParadeDB locally in a fresh Docker container and drop straight into a `psql` session:
 
