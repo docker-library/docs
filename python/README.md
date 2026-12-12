@@ -32,9 +32,9 @@ WARNING:
 
 -	[`3.16.0a2-slim-trixie`, `3.16-rc-slim-trixie`, `3.16.0a2-slim`, `3.16-rc-slim`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/slim-trixie/Dockerfile)
 
--	[`3.16.0a2-alpine3.25`, `3.16-rc-alpine3.25`, `3.16.0a2-alpine`, `3.16-rc-alpine`](https://github.com/docker-library/python/blob/fe8f639a49fc86ff2976eabe836322d4c6ccc360/3.16-rc/alpine3.25/Dockerfile)
+-	[`3.16.0a2-alpine3.25`, `3.16-rc-alpine3.25`, `3.16.0a2-alpine`, `3.16-rc-alpine`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.16-rc/alpine3.25/Dockerfile)
 
--	[`3.16.0a2-alpine3.24`, `3.16-rc-alpine3.24`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/alpine3.24/Dockerfile)
+-	[`3.16.0a2-alpine3.24`, `3.16-rc-alpine3.24`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.16-rc/alpine3.24/Dockerfile)
 
 -	[`3.16.0a2-windowsservercore-ltsc2025`, `3.16-rc-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/windows/windowsservercore-ltsc2025/Dockerfile)
 
@@ -48,9 +48,9 @@ WARNING:
 
 -	[`3.15.3-slim-bookworm`, `3.15-slim-bookworm`, `3-slim-bookworm`, `slim-bookworm`](https://github.com/docker-library/python/blob/f1fcb08066ab2a5cddd2de42570e6e7d737d0488/3.15/slim-bookworm/Dockerfile)
 
--	[`3.15.3-alpine3.25`, `3.15-alpine3.25`, `3-alpine3.25`, `alpine3.25`, `3.15.3-alpine`, `3.15-alpine`, `3-alpine`, `alpine`](https://github.com/docker-library/python/blob/f1fcb08066ab2a5cddd2de42570e6e7d737d0488/3.15/alpine3.25/Dockerfile)
+-	[`3.15.3-alpine3.25`, `3.15-alpine3.25`, `3-alpine3.25`, `alpine3.25`, `3.15.3-alpine`, `3.15-alpine`, `3-alpine`, `alpine`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.15/alpine3.25/Dockerfile)
 
--	[`3.15.3-alpine3.24`, `3.15-alpine3.24`, `3-alpine3.24`, `alpine3.24`](https://github.com/docker-library/python/blob/f1fcb08066ab2a5cddd2de42570e6e7d737d0488/3.15/alpine3.24/Dockerfile)
+-	[`3.15.3-alpine3.24`, `3.15-alpine3.24`, `3-alpine3.24`, `alpine3.24`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.15/alpine3.24/Dockerfile)
 
 -	[`3.15.3-windowsservercore-ltsc2025`, `3.15-windowsservercore-ltsc2025`, `3-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/f1fcb08066ab2a5cddd2de42570e6e7d737d0488/3.15/windows/windowsservercore-ltsc2025/Dockerfile)
 
@@ -64,9 +64,9 @@ WARNING:
 
 -	[`3.14.11-slim-bookworm`, `3.14-slim-bookworm`](https://github.com/docker-library/python/blob/9992a90f27bad0eb30bbcacb184aecd202fcb699/3.14/slim-bookworm/Dockerfile)
 
--	[`3.14.11-alpine3.25`, `3.14-alpine3.25`, `3.14.11-alpine`, `3.14-alpine`](https://github.com/docker-library/python/blob/9992a90f27bad0eb30bbcacb184aecd202fcb699/3.14/alpine3.25/Dockerfile)
+-	[`3.14.11-alpine3.25`, `3.14-alpine3.25`, `3.14.11-alpine`, `3.14-alpine`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.14/alpine3.25/Dockerfile)
 
--	[`3.14.11-alpine3.24`, `3.14-alpine3.24`](https://github.com/docker-library/python/blob/9992a90f27bad0eb30bbcacb184aecd202fcb699/3.14/alpine3.24/Dockerfile)
+-	[`3.14.11-alpine3.24`, `3.14-alpine3.24`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.14/alpine3.24/Dockerfile)
 
 -	[`3.14.11-windowsservercore-ltsc2025`, `3.14-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/9992a90f27bad0eb30bbcacb184aecd202fcb699/3.14/windows/windowsservercore-ltsc2025/Dockerfile)
 

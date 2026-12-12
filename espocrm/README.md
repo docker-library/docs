@@ -24,11 +24,17 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`apache`, `apache-trixie`, `10.1.5-apache`, `10.1.5-apache-trixie`, `10.1-apache`, `10.1-apache-trixie`, `10-apache`, `10-apache-trixie`, `latest`, `10.1.5`, `10.1`, `10`](https://github.com/espocrm/espocrm-docker/blob/324af961f2a190e9f0d9d9a1513447c33965f718/latest/apache/Dockerfile)
+-	[`10.0.13-apache`, `10.0.13-apache-trixie`, `10.0-apache`, `10.0-apache-trixie`, `10.0.13`, `10.0`](https://github.com/espocrm/espocrm-docker/blob/0a44785a0d26361ac3903813a4f582696a5fee04/10.0/apache/Dockerfile)
 
--	[`fpm`, `fpm-trixie`, `10.1.5-fpm`, `10.1.5-fpm-trixie`, `10.1-fpm`, `10.1-fpm-trixie`, `10-fpm`, `10-fpm-trixie`](https://github.com/espocrm/espocrm-docker/blob/324af961f2a190e9f0d9d9a1513447c33965f718/latest/fpm/Dockerfile)
+-	[`10.0.13-fpm`, `10.0.13-fpm-trixie`, `10.0-fpm`, `10.0-fpm-trixie`](https://github.com/espocrm/espocrm-docker/blob/0a44785a0d26361ac3903813a4f582696a5fee04/10.0/fpm/Dockerfile)
 
--	[`fpm-alpine`, `fpm-alpine3.23`, `10.1.5-fpm-alpine`, `10.1.5-fpm-alpine3.23`, `10.1-fpm-alpine`, `10.1-fpm-alpine3.23`, `10-fpm-alpine`, `10-fpm-alpine3.23`](https://github.com/espocrm/espocrm-docker/blob/324af961f2a190e9f0d9d9a1513447c33965f718/latest/fpm-alpine/Dockerfile)
+-	[`10.0.13-fpm-alpine`, `10.0.13-fpm-alpine3.25`, `10.0-fpm-alpine`, `10.0-fpm-alpine3.25`](https://github.com/espocrm/espocrm-docker/blob/1b2a598315f1b06e5193c99560042375c0ceeb51/10.0/fpm-alpine/Dockerfile)
+
+-	[`10.1.6-apache`, `10.1.6-apache-trixie`, `10.1-apache`, `10.1-apache-trixie`, `10-apache`, `10-apache-trixie`, `apache`, `apache-trixie`, `10.1.6`, `10.1`, `10`, `latest`](https://github.com/espocrm/espocrm-docker/blob/0a44785a0d26361ac3903813a4f582696a5fee04/10.1/apache/Dockerfile)
+
+-	[`10.1.6-fpm`, `10.1.6-fpm-trixie`, `10.1-fpm`, `10.1-fpm-trixie`, `10-fpm`, `10-fpm-trixie`, `fpm`, `fpm-trixie`](https://github.com/espocrm/espocrm-docker/blob/0a44785a0d26361ac3903813a4f582696a5fee04/10.1/fpm/Dockerfile)
+
+-	[`10.1.6-fpm-alpine`, `10.1.6-fpm-alpine3.25`, `10.1-fpm-alpine`, `10.1-fpm-alpine3.25`, `10-fpm-alpine`, `10-fpm-alpine3.25`, `fpm-alpine`, `fpm-alpine3.25`](https://github.com/espocrm/espocrm-docker/blob/1b2a598315f1b06e5193c99560042375c0ceeb51/10.1/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
