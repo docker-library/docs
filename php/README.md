@@ -14,6 +14,8 @@ WARNING:
 
 -->
 
+**Note:** this is the "per-architecture" repository for the `riscv64` builds of [the `php` official image](https://hub.docker.com/_/php) -- for more information, see ["Architectures other than amd64?" in the official images documentation](https://github.com/docker-library/official-images#architectures-other-than-amd64) and ["An image's source changed in Git, now what?" in the official images FAQ](https://github.com/docker-library/faq#an-images-source-changed-in-git-now-what).
+
 # Quick reference
 
 -	**Maintained by**:  
@@ -31,14 +33,6 @@ WARNING:
 -	[`8.6.1RC1-fpm-trixie`, `8.6-rc-fpm-trixie`, `8.6.1RC1-fpm`, `8.6-rc-fpm`](https://github.com/docker-library/php/blob/1b4c600ff772dbfcfac63e8dfa297aa6d4456a14/8.6-rc/trixie/fpm/Dockerfile)
 
 -	[`8.6.1RC1-nts-trixie`, `8.6-rc-nts-trixie`, `8.6.1RC1-nts`, `8.6-rc-nts`](https://github.com/docker-library/php/blob/1b4c600ff772dbfcfac63e8dfa297aa6d4456a14/8.6-rc/trixie/nts/Dockerfile)
-
--	[`8.6.1RC1-cli-bookworm`, `8.6-rc-cli-bookworm`, `8.6.1RC1-zts-bookworm`, `8.6-rc-zts-bookworm`, `8.6.1RC1-bookworm`, `8.6-rc-bookworm`](https://github.com/docker-library/php/blob/1b4c600ff772dbfcfac63e8dfa297aa6d4456a14/8.6-rc/bookworm/cli/Dockerfile)
-
--	[`8.6.1RC1-apache-bookworm`, `8.6-rc-apache-bookworm`](https://github.com/docker-library/php/blob/1b4c600ff772dbfcfac63e8dfa297aa6d4456a14/8.6-rc/bookworm/apache/Dockerfile)
-
--	[`8.6.1RC1-fpm-bookworm`, `8.6-rc-fpm-bookworm`](https://github.com/docker-library/php/blob/1b4c600ff772dbfcfac63e8dfa297aa6d4456a14/8.6-rc/bookworm/fpm/Dockerfile)
-
--	[`8.6.1RC1-nts-bookworm`, `8.6-rc-nts-bookworm`](https://github.com/docker-library/php/blob/1b4c600ff772dbfcfac63e8dfa297aa6d4456a14/8.6-rc/bookworm/nts/Dockerfile)
 
 -	[`8.6.1RC1-cli-alpine3.25`, `8.6-rc-cli-alpine3.25`, `8.6.1RC1-zts-alpine3.25`, `8.6-rc-zts-alpine3.25`, `8.6.1RC1-alpine3.25`, `8.6-rc-alpine3.25`, `8.6.1RC1-cli-alpine`, `8.6-rc-cli-alpine`, `8.6.1RC1-zts-alpine`, `8.6-rc-zts-alpine`, `8.6.1RC1-alpine`, `8.6-rc-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.6-rc/alpine3.25/cli/Dockerfile)
 
@@ -60,14 +54,6 @@ WARNING:
 
 -	[`8.6.0-nts-trixie`, `8.6-nts-trixie`, `8-nts-trixie`, `nts-trixie`, `8.6.0-nts`, `8.6-nts`, `8-nts`, `nts`](https://github.com/docker-library/php/blob/b818334584b5da533ccae4c0886724d1d6a2417e/8.6/trixie/nts/Dockerfile)
 
--	[`8.6.0-cli-bookworm`, `8.6-cli-bookworm`, `8-cli-bookworm`, `cli-bookworm`, `8.6.0-zts-bookworm`, `8.6-zts-bookworm`, `8-zts-bookworm`, `zts-bookworm`, `8.6.0-bookworm`, `8.6-bookworm`, `8-bookworm`, `bookworm`](https://github.com/docker-library/php/blob/3b25f4162a9bd144d3f447d03cb8fe16c0d2c9cc/8.6/bookworm/cli/Dockerfile)
-
--	[`8.6.0-apache-bookworm`, `8.6-apache-bookworm`, `8-apache-bookworm`, `apache-bookworm`](https://github.com/docker-library/php/blob/3b25f4162a9bd144d3f447d03cb8fe16c0d2c9cc/8.6/bookworm/apache/Dockerfile)
-
--	[`8.6.0-fpm-bookworm`, `8.6-fpm-bookworm`, `8-fpm-bookworm`, `fpm-bookworm`](https://github.com/docker-library/php/blob/3b25f4162a9bd144d3f447d03cb8fe16c0d2c9cc/8.6/bookworm/fpm/Dockerfile)
-
--	[`8.6.0-nts-bookworm`, `8.6-nts-bookworm`, `8-nts-bookworm`, `nts-bookworm`](https://github.com/docker-library/php/blob/b818334584b5da533ccae4c0886724d1d6a2417e/8.6/bookworm/nts/Dockerfile)
-
 -	[`8.6.0-cli-alpine3.25`, `8.6-cli-alpine3.25`, `8-cli-alpine3.25`, `cli-alpine3.25`, `8.6.0-zts-alpine3.25`, `8.6-zts-alpine3.25`, `8-zts-alpine3.25`, `zts-alpine3.25`, `8.6.0-alpine3.25`, `8.6-alpine3.25`, `8-alpine3.25`, `alpine3.25`, `8.6.0-cli-alpine`, `8.6-cli-alpine`, `8-cli-alpine`, `cli-alpine`, `8.6.0-zts-alpine`, `8.6-zts-alpine`, `8-zts-alpine`, `zts-alpine`, `8.6.0-alpine`, `8.6-alpine`, `8-alpine`, `alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.6/alpine3.25/cli/Dockerfile)
 
 -	[`8.6.0-fpm-alpine3.25`, `8.6-fpm-alpine3.25`, `8-fpm-alpine3.25`, `fpm-alpine3.25`, `8.6.0-fpm-alpine`, `8.6-fpm-alpine`, `8-fpm-alpine`, `fpm-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.6/alpine3.25/fpm/Dockerfile)
@@ -87,14 +73,6 @@ WARNING:
 -	[`8.5.14RC1-fpm-trixie`, `8.5-rc-fpm-trixie`, `8.5.14RC1-fpm`, `8.5-rc-fpm`](https://github.com/docker-library/php/blob/ce288274d6354180217e00f3576167051d70ea9a/8.5-rc/trixie/fpm/Dockerfile)
 
 -	[`8.5.14RC1-zts-trixie`, `8.5-rc-zts-trixie`, `8.5.14RC1-zts`, `8.5-rc-zts`](https://github.com/docker-library/php/blob/ce288274d6354180217e00f3576167051d70ea9a/8.5-rc/trixie/zts/Dockerfile)
-
--	[`8.5.14RC1-cli-bookworm`, `8.5-rc-cli-bookworm`, `8.5.14RC1-bookworm`, `8.5-rc-bookworm`](https://github.com/docker-library/php/blob/ce288274d6354180217e00f3576167051d70ea9a/8.5-rc/bookworm/cli/Dockerfile)
-
--	[`8.5.14RC1-apache-bookworm`, `8.5-rc-apache-bookworm`](https://github.com/docker-library/php/blob/ce288274d6354180217e00f3576167051d70ea9a/8.5-rc/bookworm/apache/Dockerfile)
-
--	[`8.5.14RC1-fpm-bookworm`, `8.5-rc-fpm-bookworm`](https://github.com/docker-library/php/blob/ce288274d6354180217e00f3576167051d70ea9a/8.5-rc/bookworm/fpm/Dockerfile)
-
--	[`8.5.14RC1-zts-bookworm`, `8.5-rc-zts-bookworm`](https://github.com/docker-library/php/blob/ce288274d6354180217e00f3576167051d70ea9a/8.5-rc/bookworm/zts/Dockerfile)
 
 -	[`8.5.14RC1-cli-alpine3.25`, `8.5-rc-cli-alpine3.25`, `8.5.14RC1-alpine3.25`, `8.5-rc-alpine3.25`, `8.5.14RC1-cli-alpine`, `8.5-rc-cli-alpine`, `8.5.14RC1-alpine`, `8.5-rc-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.5-rc/alpine3.25/cli/Dockerfile)
 
@@ -116,14 +94,6 @@ WARNING:
 
 -	[`8.5.13-zts-trixie`, `8.5-zts-trixie`, `8.5.13-zts`, `8.5-zts`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.5/trixie/zts/Dockerfile)
 
--	[`8.5.13-cli-bookworm`, `8.5-cli-bookworm`, `8.5.13-bookworm`, `8.5-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.5/bookworm/cli/Dockerfile)
-
--	[`8.5.13-apache-bookworm`, `8.5-apache-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.5/bookworm/apache/Dockerfile)
-
--	[`8.5.13-fpm-bookworm`, `8.5-fpm-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.5/bookworm/fpm/Dockerfile)
-
--	[`8.5.13-zts-bookworm`, `8.5-zts-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.5/bookworm/zts/Dockerfile)
-
 -	[`8.5.13-cli-alpine3.25`, `8.5-cli-alpine3.25`, `8.5.13-alpine3.25`, `8.5-alpine3.25`, `8.5.13-cli-alpine`, `8.5-cli-alpine`, `8.5.13-alpine`, `8.5-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.5/alpine3.25/cli/Dockerfile)
 
 -	[`8.5.13-fpm-alpine3.25`, `8.5-fpm-alpine3.25`, `8.5.13-fpm-alpine`, `8.5-fpm-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.5/alpine3.25/fpm/Dockerfile)
@@ -143,14 +113,6 @@ WARNING:
 -	[`8.4.29RC1-fpm-trixie`, `8.4-rc-fpm-trixie`, `8.4.29RC1-fpm`, `8.4-rc-fpm`](https://github.com/docker-library/php/blob/f1a635288ec035d32140930b4a83672aa1f620d9/8.4-rc/trixie/fpm/Dockerfile)
 
 -	[`8.4.29RC1-zts-trixie`, `8.4-rc-zts-trixie`, `8.4.29RC1-zts`, `8.4-rc-zts`](https://github.com/docker-library/php/blob/f1a635288ec035d32140930b4a83672aa1f620d9/8.4-rc/trixie/zts/Dockerfile)
-
--	[`8.4.29RC1-cli-bookworm`, `8.4-rc-cli-bookworm`, `8.4.29RC1-bookworm`, `8.4-rc-bookworm`](https://github.com/docker-library/php/blob/f1a635288ec035d32140930b4a83672aa1f620d9/8.4-rc/bookworm/cli/Dockerfile)
-
--	[`8.4.29RC1-apache-bookworm`, `8.4-rc-apache-bookworm`](https://github.com/docker-library/php/blob/f1a635288ec035d32140930b4a83672aa1f620d9/8.4-rc/bookworm/apache/Dockerfile)
-
--	[`8.4.29RC1-fpm-bookworm`, `8.4-rc-fpm-bookworm`](https://github.com/docker-library/php/blob/f1a635288ec035d32140930b4a83672aa1f620d9/8.4-rc/bookworm/fpm/Dockerfile)
-
--	[`8.4.29RC1-zts-bookworm`, `8.4-rc-zts-bookworm`](https://github.com/docker-library/php/blob/f1a635288ec035d32140930b4a83672aa1f620d9/8.4-rc/bookworm/zts/Dockerfile)
 
 -	[`8.4.29RC1-cli-alpine3.25`, `8.4-rc-cli-alpine3.25`, `8.4.29RC1-alpine3.25`, `8.4-rc-alpine3.25`, `8.4.29RC1-cli-alpine`, `8.4-rc-cli-alpine`, `8.4.29RC1-alpine`, `8.4-rc-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.4-rc/alpine3.25/cli/Dockerfile)
 
@@ -172,14 +134,6 @@ WARNING:
 
 -	[`8.4.28-zts-trixie`, `8.4-zts-trixie`, `8.4.28-zts`, `8.4-zts`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.4/trixie/zts/Dockerfile)
 
--	[`8.4.28-cli-bookworm`, `8.4-cli-bookworm`, `8.4.28-bookworm`, `8.4-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.4/bookworm/cli/Dockerfile)
-
--	[`8.4.28-apache-bookworm`, `8.4-apache-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.4/bookworm/apache/Dockerfile)
-
--	[`8.4.28-fpm-bookworm`, `8.4-fpm-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.4/bookworm/fpm/Dockerfile)
-
--	[`8.4.28-zts-bookworm`, `8.4-zts-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.4/bookworm/zts/Dockerfile)
-
 -	[`8.4.28-cli-alpine3.25`, `8.4-cli-alpine3.25`, `8.4.28-alpine3.25`, `8.4-alpine3.25`, `8.4.28-cli-alpine`, `8.4-cli-alpine`, `8.4.28-alpine`, `8.4-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.4/alpine3.25/cli/Dockerfile)
 
 -	[`8.4.28-fpm-alpine3.25`, `8.4-fpm-alpine3.25`, `8.4.28-fpm-alpine`, `8.4-fpm-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.4/alpine3.25/fpm/Dockerfile)
@@ -200,14 +154,6 @@ WARNING:
 
 -	[`8.3.37-zts-trixie`, `8.3-zts-trixie`, `8.3.37-zts`, `8.3-zts`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.3/trixie/zts/Dockerfile)
 
--	[`8.3.37-cli-bookworm`, `8.3-cli-bookworm`, `8.3.37-bookworm`, `8.3-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.3/bookworm/cli/Dockerfile)
-
--	[`8.3.37-apache-bookworm`, `8.3-apache-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.3/bookworm/apache/Dockerfile)
-
--	[`8.3.37-fpm-bookworm`, `8.3-fpm-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.3/bookworm/fpm/Dockerfile)
-
--	[`8.3.37-zts-bookworm`, `8.3-zts-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.3/bookworm/zts/Dockerfile)
-
 -	[`8.3.37-cli-alpine3.25`, `8.3-cli-alpine3.25`, `8.3.37-alpine3.25`, `8.3-alpine3.25`, `8.3.37-cli-alpine`, `8.3-cli-alpine`, `8.3.37-alpine`, `8.3-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.3/alpine3.25/cli/Dockerfile)
 
 -	[`8.3.37-fpm-alpine3.25`, `8.3-fpm-alpine3.25`, `8.3.37-fpm-alpine`, `8.3-fpm-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.3/alpine3.25/fpm/Dockerfile)
@@ -227,14 +173,6 @@ WARNING:
 -	[`8.2.36-fpm-trixie`, `8.2-fpm-trixie`, `8.2.36-fpm`, `8.2-fpm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.2/trixie/fpm/Dockerfile)
 
 -	[`8.2.36-zts-trixie`, `8.2-zts-trixie`, `8.2.36-zts`, `8.2-zts`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.2/trixie/zts/Dockerfile)
-
--	[`8.2.36-cli-bookworm`, `8.2-cli-bookworm`, `8.2.36-bookworm`, `8.2-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.2/bookworm/cli/Dockerfile)
-
--	[`8.2.36-apache-bookworm`, `8.2-apache-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.2/bookworm/apache/Dockerfile)
-
--	[`8.2.36-fpm-bookworm`, `8.2-fpm-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.2/bookworm/fpm/Dockerfile)
-
--	[`8.2.36-zts-bookworm`, `8.2-zts-bookworm`](https://github.com/docker-library/php/blob/8f7cce49542f60a52d87a852a46a734cc1de78fc/8.2/bookworm/zts/Dockerfile)
 
 -	[`8.2.36-cli-alpine3.25`, `8.2-cli-alpine3.25`, `8.2.36-alpine3.25`, `8.2-alpine3.25`, `8.2.36-cli-alpine`, `8.2-cli-alpine`, `8.2.36-alpine`, `8.2-alpine`](https://github.com/docker-library/php/blob/e7bf9ac737877ee3ed4d9b1289b8bfcb09d1770a/8.2/alpine3.25/cli/Dockerfile)
 
@@ -280,7 +218,7 @@ PHP is a server-side scripting language designed for web development, but which 
 ### Create a `Dockerfile` in your PHP project
 
 ```dockerfile
-FROM php:8.2-cli
+FROM riscv64/php:8.2-cli
 COPY . /usr/src/myapp
 WORKDIR /usr/src/myapp
 CMD [ "php", "./your-script.php" ]
@@ -298,7 +236,7 @@ $ docker run -it --rm --name my-running-app my-php-app
 For many simple, single file projects, you may find it inconvenient to write a complete `Dockerfile`. In such cases, you can run a PHP script by using the PHP Docker image directly:
 
 ```console
-$ docker run -it --rm --name my-running-script -v "$PWD":/usr/src/myapp -w /usr/src/myapp php:8.2-cli php your-script.php
+$ docker run -it --rm --name my-running-script -v "$PWD":/usr/src/myapp -w /usr/src/myapp riscv64/php:8.2-cli php your-script.php
 ```
 
 ## How to install more PHP extensions
@@ -310,7 +248,7 @@ We provide the helper scripts `docker-php-ext-configure`, `docker-php-ext-instal
 In order to keep the images smaller, PHP's source is kept in a compressed tar file. To facilitate linking of PHP's source with any extension, we also provide the helper script `docker-php-source` to easily extract the tar or delete the extracted source. Note: if you do use `docker-php-source` to extract the source, be sure to delete it in the same layer of the docker image.
 
 ```Dockerfile
-FROM php:8.2-cli
+FROM riscv64/php:8.2-cli
 RUN docker-php-source extract \
 	# do important things \
 	&& docker-php-source delete
@@ -321,7 +259,7 @@ RUN docker-php-source extract \
 For example, if you want to have a PHP-FPM image with the `gd` extension, you can inherit the base image that you like, and write your own `Dockerfile` like this:
 
 ```dockerfile
-FROM php:8.2-fpm
+FROM riscv64/php:8.2-fpm
 RUN apt-get update && apt-get install -y \
 		libfreetype-dev \
 		libjpeg62-turbo-dev \
@@ -345,14 +283,14 @@ Some extensions are compiled by default. This depends on the PHP version you are
 Some extensions are not provided with the PHP source, but are instead available through [PECL](https://pecl.php.net/). To install a PECL extension, use `pecl install` to download and compile it, then use `docker-php-ext-enable` to enable it:
 
 ```dockerfile
-FROM php:8.2-cli
+FROM riscv64/php:8.2-cli
 RUN pecl install redis-5.3.7 \
 	&& pecl install xdebug-3.2.1 \
 	&& docker-php-ext-enable redis xdebug
 ```
 
 ```dockerfile
-FROM php:8.2-cli
+FROM riscv64/php:8.2-cli
 RUN apt-get update && apt-get install -y libmemcached-dev libssl-dev zlib1g-dev \
 	&& pecl install memcached-3.2.0 \
 	&& docker-php-ext-enable memcached
@@ -367,7 +305,7 @@ Unlike PHP core extensions, PECL extensions should be installed in series to fai
 Some extensions are not provided via either Core or PECL; these can be installed too, although the process is less automated:
 
 ```dockerfile
-FROM php:8.2-cli
+FROM riscv64/php:8.2-cli
 RUN curl -fsSL '[url-to-custom-php-module]' -o module-name.tar.gz \
 	&& mkdir -p module-name \
 	&& sha256sum -c "[shasum-value]  module-name.tar.gz" \
@@ -387,7 +325,7 @@ RUN curl -fsSL '[url-to-custom-php-module]' -o module-name.tar.gz \
 The `docker-php-ext-*` scripts *can* accept an arbitrary path, but it must be absolute (to disambiguate from built-in extension names), so the above example could also be written as the following:
 
 ```dockerfile
-FROM php:8.2-cli
+FROM riscv64/php:8.2-cli
 RUN curl -fsSL '[url-to-custom-php-module]' -o module-name.tar.gz \
 	&& mkdir -p /tmp/module-name \
 	&& sha256sum -c "[shasum-value]  module-name.tar.gz" \
@@ -430,7 +368,7 @@ The default config can be customized by copying configuration files into the `$P
 ### Example
 
 ```dockerfile
-FROM php:8.2-fpm-alpine
+FROM riscv64/php:8.2-fpm-alpine
 
 # Use the default production configuration
 RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
@@ -440,26 +378,26 @@ In many production environments, it is also recommended to (build and) enable th
 
 # Image Variants
 
-The `php` images come in many flavors, each designed for a specific use case.
+The `riscv64/php` images come in many flavors, each designed for a specific use case.
 
-Some of these tags may have names like bookworm or trixie in them. These are the suite code names for releases of [Debian](https://wiki.debian.org/DebianReleases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Debian.
+Some of these tags may have names like trixie in them. These are the suite code names for releases of [Debian](https://wiki.debian.org/DebianReleases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Debian.
 
-## `php:<version>-cli`
+## `riscv64/php:<version>-cli`
 
 This variant contains the [PHP CLI](https://secure.php.net/manual/en/features.commandline.php) tool with default mods. If you need a web server, this is probably not the image you are looking for. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as a base from which to build other images.
 
 It also is the only variant which contains the (not recommended) `php-cgi` binary, which is likely necessary for some things like [PPM](https://github.com/php-pm/php-pm).
 
-Note that *all* variants of `php` contain the PHP CLI (`/usr/local/bin/php`).
+Note that *all* variants of `riscv64/php` contain the PHP CLI (`/usr/local/bin/php`).
 
-## `php:<version>-apache`
+## `riscv64/php:<version>-apache`
 
 This image contains Debian's Apache httpd in conjunction with PHP (as `mod_php`) and uses `mpm_prefork` by default.
 
 ### Apache with a `Dockerfile`
 
 ```dockerfile
-FROM php:7.2-apache
+FROM riscv64/php:7.2-apache
 COPY src/ /var/www/html/
 ```
 
@@ -475,7 +413,7 @@ We recommend that you add a `php.ini` configuration file; see the "Configuration
 ### Apache without a `Dockerfile`
 
 ```console
-$ docker run -d -p 80:80 --name my-apache-php-app -v "$PWD":/var/www/html php:7.2-apache
+$ docker run -d -p 80:80 --name my-apache-php-app -v "$PWD":/var/www/html riscv64/php:7.2-apache
 ```
 
 ### Changing `DocumentRoot` (or other Apache configuration)
@@ -483,7 +421,7 @@ $ docker run -d -p 80:80 --name my-apache-php-app -v "$PWD":/var/www/html php:7.
 Some applications may wish to change the default `DocumentRoot` in Apache (away from `/var/www/html`). The following demonstrates one way to do so using an environment variable (which can then be modified at container runtime as well):
 
 ```dockerfile
-FROM php:7.1-apache
+FROM riscv64/php:7.1-apache
 
 ENV APACHE_DOCUMENT_ROOT /path/to/new/root
 
@@ -493,7 +431,7 @@ RUN sed -ri -e 's!/var/www/!${APACHE_DOCUMENT_ROOT}!g' /etc/apache2/apache2.conf
 
 A similar technique could be employed for other Apache configuration options.
 
-## `php:<version>-fpm`
+## `riscv64/php:<version>-fpm`
 
 This variant contains [PHP's FastCGI Process Manager (FPM)](https://www.php.net/fpm), which is the recommended FastCGI implementation for PHP.
 
@@ -532,7 +470,7 @@ Some other potentially helpful resources:
 -	[Stack Overflow discussion](https://stackoverflow.com/q/29905953/433558)
 -	[Apache httpd Wiki example](https://wiki.apache.org/httpd/PHPFPMWordpress)
 
-## `php:<version>-alpine`
+## `riscv64/php:<version>-alpine`
 
 This image is based on the popular [Alpine Linux project](https://alpinelinux.org), available in [the `alpine` official image](https://hub.docker.com/_/alpine). Alpine Linux is much smaller than most distribution base images (~5MB), and thus leads to much slimmer images in general.
 

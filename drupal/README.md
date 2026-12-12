@@ -14,6 +14,8 @@ WARNING:
 
 -->
 
+**Note:** this is the "per-architecture" repository for the `riscv64` builds of [the `drupal` official image](https://hub.docker.com/_/drupal) -- for more information, see ["Architectures other than amd64?" in the official images documentation](https://github.com/docker-library/official-images#architectures-other-than-amd64) and ["An image's source changed in Git, now what?" in the official images FAQ](https://github.com/docker-library/faq#an-images-source-changed-in-git-now-what).
+
 # Quick reference
 
 -	**Maintained by**:  
@@ -28,10 +30,6 @@ WARNING:
 
 -	[`12.0.0-php8.5-fpm-trixie`, `12.0-php8.5-fpm-trixie`, `12-php8.5-fpm-trixie`, `php8.5-fpm-trixie`, `12.0.0-php8.5-fpm`, `12.0-php8.5-fpm`, `12-php8.5-fpm`, `php8.5-fpm`, `12.0.0-fpm-trixie`, `12.0-fpm-trixie`, `12-fpm-trixie`, `fpm-trixie`, `12.0.0-fpm`, `12.0-fpm`, `12-fpm`, `fpm`](https://github.com/docker-library/drupal/blob/4f4578f4ad9f4186dba4950b911c8642e4986a40/12.0/php8.5/fpm-trixie/Dockerfile)
 
--	[`12.0.0-php8.5-apache-bookworm`, `12.0-php8.5-apache-bookworm`, `12-php8.5-apache-bookworm`, `php8.5-apache-bookworm`, `12.0.0-apache-bookworm`, `12.0-apache-bookworm`, `12-apache-bookworm`, `apache-bookworm`](https://github.com/docker-library/drupal/blob/4f4578f4ad9f4186dba4950b911c8642e4986a40/12.0/php8.5/apache-bookworm/Dockerfile)
-
--	[`12.0.0-php8.5-fpm-bookworm`, `12.0-php8.5-fpm-bookworm`, `12-php8.5-fpm-bookworm`, `php8.5-fpm-bookworm`, `12.0.0-fpm-bookworm`, `12.0-fpm-bookworm`, `12-fpm-bookworm`, `fpm-bookworm`](https://github.com/docker-library/drupal/blob/4f4578f4ad9f4186dba4950b911c8642e4986a40/12.0/php8.5/fpm-bookworm/Dockerfile)
-
 -	[`12.0.0-php8.5-fpm-alpine3.25`, `12.0-php8.5-fpm-alpine3.25`, `12-php8.5-fpm-alpine3.25`, `php8.5-fpm-alpine3.25`, `12.0.0-php8.5-fpm-alpine`, `12.0-php8.5-fpm-alpine`, `12-php8.5-fpm-alpine`, `php8.5-fpm-alpine`, `12.0.0-fpm-alpine3.25`, `12.0-fpm-alpine3.25`, `12-fpm-alpine3.25`, `fpm-alpine3.25`, `12.0.0-fpm-alpine`, `12.0-fpm-alpine`, `12-fpm-alpine`, `fpm-alpine`](https://github.com/docker-library/drupal/blob/4f4578f4ad9f4186dba4950b911c8642e4986a40/12.0/php8.5/fpm-alpine3.25/Dockerfile)
 
 -	[`12.0.0-php8.5-fpm-alpine3.24`, `12.0-php8.5-fpm-alpine3.24`, `12-php8.5-fpm-alpine3.24`, `php8.5-fpm-alpine3.24`, `12.0.0-fpm-alpine3.24`, `12.0-fpm-alpine3.24`, `12-fpm-alpine3.24`, `fpm-alpine3.24`](https://github.com/docker-library/drupal/blob/4f4578f4ad9f4186dba4950b911c8642e4986a40/12.0/php8.5/fpm-alpine3.24/Dockerfile)
@@ -39,10 +37,6 @@ WARNING:
 -	[`11.5.0-php8.5-apache-trixie`, `11.5-php8.5-apache-trixie`, `11-php8.5-apache-trixie`, `11.5.0-php8.5-apache`, `11.5-php8.5-apache`, `11-php8.5-apache`, `11.5.0-php8.5`, `11.5-php8.5`, `11-php8.5`, `11.5.0-apache-trixie`, `11.5-apache-trixie`, `11-apache-trixie`, `11.5.0-apache`, `11.5-apache`, `11-apache`, `11.5.0`, `11.5`, `11`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.5/apache-trixie/Dockerfile)
 
 -	[`11.5.0-php8.5-fpm-trixie`, `11.5-php8.5-fpm-trixie`, `11-php8.5-fpm-trixie`, `11.5.0-php8.5-fpm`, `11.5-php8.5-fpm`, `11-php8.5-fpm`, `11.5.0-fpm-trixie`, `11.5-fpm-trixie`, `11-fpm-trixie`, `11.5.0-fpm`, `11.5-fpm`, `11-fpm`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.5/fpm-trixie/Dockerfile)
-
--	[`11.5.0-php8.5-apache-bookworm`, `11.5-php8.5-apache-bookworm`, `11-php8.5-apache-bookworm`, `11.5.0-apache-bookworm`, `11.5-apache-bookworm`, `11-apache-bookworm`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.5/apache-bookworm/Dockerfile)
-
--	[`11.5.0-php8.5-fpm-bookworm`, `11.5-php8.5-fpm-bookworm`, `11-php8.5-fpm-bookworm`, `11.5.0-fpm-bookworm`, `11.5-fpm-bookworm`, `11-fpm-bookworm`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.5/fpm-bookworm/Dockerfile)
 
 -	[`11.5.0-php8.5-fpm-alpine3.25`, `11.5-php8.5-fpm-alpine3.25`, `11-php8.5-fpm-alpine3.25`, `11.5.0-php8.5-fpm-alpine`, `11.5-php8.5-fpm-alpine`, `11-php8.5-fpm-alpine`, `11.5.0-fpm-alpine3.25`, `11.5-fpm-alpine3.25`, `11-fpm-alpine3.25`, `11.5.0-fpm-alpine`, `11.5-fpm-alpine`, `11-fpm-alpine`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.5/fpm-alpine3.25/Dockerfile)
 
@@ -52,10 +46,6 @@ WARNING:
 
 -	[`11.5.0-php8.4-fpm-trixie`, `11.5-php8.4-fpm-trixie`, `11-php8.4-fpm-trixie`, `11.5.0-php8.4-fpm`, `11.5-php8.4-fpm`, `11-php8.4-fpm`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.4/fpm-trixie/Dockerfile)
 
--	[`11.5.0-php8.4-apache-bookworm`, `11.5-php8.4-apache-bookworm`, `11-php8.4-apache-bookworm`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.4/apache-bookworm/Dockerfile)
-
--	[`11.5.0-php8.4-fpm-bookworm`, `11.5-php8.4-fpm-bookworm`, `11-php8.4-fpm-bookworm`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.4/fpm-bookworm/Dockerfile)
-
 -	[`11.5.0-php8.4-fpm-alpine3.25`, `11.5-php8.4-fpm-alpine3.25`, `11-php8.4-fpm-alpine3.25`, `11.5.0-php8.4-fpm-alpine`, `11.5-php8.4-fpm-alpine`, `11-php8.4-fpm-alpine`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.4/fpm-alpine3.25/Dockerfile)
 
 -	[`11.5.0-php8.4-fpm-alpine3.24`, `11.5-php8.4-fpm-alpine3.24`, `11-php8.4-fpm-alpine3.24`](https://github.com/docker-library/drupal/blob/8ade27810cdc491ccb33472944fe9dab91e938e6/11.5/php8.4/fpm-alpine3.24/Dockerfile)
@@ -64,10 +54,6 @@ WARNING:
 
 -	[`11.4.14-php8.5-fpm-trixie`, `11.4-php8.5-fpm-trixie`, `11.4.14-php8.5-fpm`, `11.4-php8.5-fpm`, `11.4.14-fpm-trixie`, `11.4-fpm-trixie`, `11.4.14-fpm`, `11.4-fpm`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.5/fpm-trixie/Dockerfile)
 
--	[`11.4.14-php8.5-apache-bookworm`, `11.4-php8.5-apache-bookworm`, `11.4.14-apache-bookworm`, `11.4-apache-bookworm`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.5/apache-bookworm/Dockerfile)
-
--	[`11.4.14-php8.5-fpm-bookworm`, `11.4-php8.5-fpm-bookworm`, `11.4.14-fpm-bookworm`, `11.4-fpm-bookworm`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.5/fpm-bookworm/Dockerfile)
-
 -	[`11.4.14-php8.5-fpm-alpine3.25`, `11.4-php8.5-fpm-alpine3.25`, `11.4.14-php8.5-fpm-alpine`, `11.4-php8.5-fpm-alpine`, `11.4.14-fpm-alpine3.25`, `11.4-fpm-alpine3.25`, `11.4.14-fpm-alpine`, `11.4-fpm-alpine`](https://github.com/docker-library/drupal/blob/78003b75a670a380efc11b08e20637a408391184/11.4/php8.5/fpm-alpine3.25/Dockerfile)
 
 -	[`11.4.14-php8.5-fpm-alpine3.24`, `11.4-php8.5-fpm-alpine3.24`, `11.4.14-fpm-alpine3.24`, `11.4-fpm-alpine3.24`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.5/fpm-alpine3.24/Dockerfile)
@@ -75,10 +61,6 @@ WARNING:
 -	[`11.4.14-php8.4-apache-trixie`, `11.4-php8.4-apache-trixie`, `11.4.14-php8.4-apache`, `11.4-php8.4-apache`, `11.4.14-php8.4`, `11.4-php8.4`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.4/apache-trixie/Dockerfile)
 
 -	[`11.4.14-php8.4-fpm-trixie`, `11.4-php8.4-fpm-trixie`, `11.4.14-php8.4-fpm`, `11.4-php8.4-fpm`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.4/fpm-trixie/Dockerfile)
-
--	[`11.4.14-php8.4-apache-bookworm`, `11.4-php8.4-apache-bookworm`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.4/apache-bookworm/Dockerfile)
-
--	[`11.4.14-php8.4-fpm-bookworm`, `11.4-php8.4-fpm-bookworm`](https://github.com/docker-library/drupal/blob/e09cd240b1b786c529651b18070b159731e82a57/11.4/php8.4/fpm-bookworm/Dockerfile)
 
 -	[`11.4.14-php8.4-fpm-alpine3.25`, `11.4-php8.4-fpm-alpine3.25`, `11.4.14-php8.4-fpm-alpine`, `11.4-php8.4-fpm-alpine`](https://github.com/docker-library/drupal/blob/78003b75a670a380efc11b08e20637a408391184/11.4/php8.4/fpm-alpine3.25/Dockerfile)
 
@@ -116,13 +98,13 @@ Drupal is a free and open-source content-management framework written in PHP and
 The basic pattern for starting a `drupal` instance is:
 
 ```console
-$ docker run --name some-drupal -d drupal
+$ docker run --name some-drupal -d riscv64/drupal
 ```
 
 If you'd like to be able to access the instance from the host without the container's IP, standard port mappings can be used:
 
 ```console
-$ docker run --name some-drupal -p 8080:80 -d drupal
+$ docker run --name some-drupal -p 8080:80 -d riscv64/drupal
 ```
 
 Then, access it via `http://localhost:8080` or `http://host-ip:8080` in a browser.
@@ -176,7 +158,7 @@ There is consensus that `/var/www/html/modules`, `/var/www/html/profiles`, and `
 If using bind-mounts, one way to accomplish pre-seeding your local `sites` directory would be something like the following:
 
 ```console
-$ docker run --rm drupal tar -cC /var/www/html/sites . | tar -xC /path/on/host/sites
+$ docker run --rm riscv64/drupal tar -cC /var/www/html/sites . | tar -xC /path/on/host/sites
 ```
 
 This can then be bind-mounted into a new container:
@@ -187,20 +169,20 @@ $ docker run --name some-drupal --network some-network -d \
 	-v /path/on/host/profiles:/var/www/html/profiles \
 	-v /path/on/host/sites:/var/www/html/sites \
 	-v /path/on/host/themes:/var/www/html/themes \
-	drupal
+	riscv64/drupal
 ```
 
 Another solution using Docker Volumes:
 
 ```console
 $ docker volume create drupal-sites
-$ docker run --rm -v drupal-sites:/temporary/sites drupal cp -aRT /var/www/html/sites /temporary/sites
+$ docker run --rm -v drupal-sites:/temporary/sites riscv64/drupal cp -aRT /var/www/html/sites /temporary/sites
 $ docker run --name some-drupal --network some-network -d \
 	-v drupal-modules:/var/www/html/modules \
 	-v drupal-profiles:/var/www/html/profiles \
 	-v drupal-sites:/var/www/html/sites \
 	-v drupal-themes:/var/www/html/themes \
-	drupal
+	riscv64/drupal
 ```
 
 ## ... via [`docker compose`](https://github.com/docker/compose)
@@ -260,15 +242,15 @@ See [the "Running as an arbitrary user" section of the `php` image documentation
 
 # Image Variants
 
-The `drupal` images come in many flavors, each designed for a specific use case.
+The `riscv64/drupal` images come in many flavors, each designed for a specific use case.
 
-## `drupal:<version>`
+## `riscv64/drupal:<version>`
 
 This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
 
-Some of these tags may have names like bookworm or trixie in them. These are the suite code names for releases of [Debian](https://wiki.debian.org/DebianReleases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Debian.
+Some of these tags may have names like trixie in them. These are the suite code names for releases of [Debian](https://wiki.debian.org/DebianReleases) and indicate which release the image is based on. If your image needs to install any additional packages beyond what comes with the image, you'll likely want to specify one of these explicitly to minimize breakage when there are new releases of Debian.
 
-## `drupal:<version>-fpm`
+## `riscv64/drupal:<version>-fpm`
 
 This variant contains [PHP's FastCGI Process Manager (FPM)](https://www.php.net/fpm), which is the recommended FastCGI implementation for PHP.
 

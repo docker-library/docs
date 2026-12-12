@@ -14,6 +14,8 @@ WARNING:
 
 -->
 
+**Note:** this is the "per-architecture" repository for the `riscv64` builds of [the `flink` official image](https://hub.docker.com/_/flink) -- for more information, see ["Architectures other than amd64?" in the official images documentation](https://github.com/docker-library/official-images#architectures-other-than-amd64) and ["An image's source changed in Git, now what?" in the official images FAQ](https://github.com/docker-library/faq#an-images-source-changed-in-git-now-what).
+
 # Quick reference
 
 -	**Maintained by**:  
@@ -24,29 +26,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2.3.1-scala_2.12-java21`, `2.3-scala_2.12-java21`, `scala_2.12-java21`, `2.3.1-java21`, `2.3-java21`, `java21`](https://github.com/apache/flink-docker/blob/f7b2ef9408d07cdaaaf29e4a35f44e25e13de9f9/2.3/scala_2.12-java21-ubuntu/Dockerfile)
-
--	[`2.3.1-scala_2.12-java17`, `2.3-scala_2.12-java17`, `scala_2.12-java17`, `2.3.1-scala_2.12`, `2.3-scala_2.12`, `scala_2.12`, `2.3.1-java17`, `2.3-java17`, `java17`, `2.3.1`, `2.3`, `latest`](https://github.com/apache/flink-docker/blob/f7b2ef9408d07cdaaaf29e4a35f44e25e13de9f9/2.3/scala_2.12-java17-ubuntu/Dockerfile)
-
--	[`2.3.1-scala_2.12-java11`, `2.3-scala_2.12-java11`, `scala_2.12-java11`, `2.3.1-java11`, `2.3-java11`, `java11`](https://github.com/apache/flink-docker/blob/f7b2ef9408d07cdaaaf29e4a35f44e25e13de9f9/2.3/scala_2.12-java11-ubuntu/Dockerfile)
-
--	[`2.2.2-scala_2.12-java21`, `2.2-scala_2.12-java21`, `2.2.2-java21`, `2.2-java21`](https://github.com/apache/flink-docker/blob/99ff00a612ecbcb58f77682d745b24d7a443cec7/2.2/scala_2.12-java21-ubuntu/Dockerfile)
-
--	[`2.2.2-scala_2.12-java17`, `2.2-scala_2.12-java17`, `2.2.2-scala_2.12`, `2.2-scala_2.12`, `2.2.2-java17`, `2.2-java17`, `2.2.2`, `2.2`](https://github.com/apache/flink-docker/blob/99ff00a612ecbcb58f77682d745b24d7a443cec7/2.2/scala_2.12-java17-ubuntu/Dockerfile)
-
--	[`2.2.2-scala_2.12-java11`, `2.2-scala_2.12-java11`, `2.2.2-java11`, `2.2-java11`](https://github.com/apache/flink-docker/blob/99ff00a612ecbcb58f77682d745b24d7a443cec7/2.2/scala_2.12-java11-ubuntu/Dockerfile)
-
--	[`2.1.3-scala_2.12-java21`, `2.1-scala_2.12-java21`, `2.1.3-java21`, `2.1-java21`](https://github.com/apache/flink-docker/blob/dbd988b2995eed725b148961b237a9a2642e6cc9/2.1/scala_2.12-java21-ubuntu/Dockerfile)
-
--	[`2.1.3-scala_2.12-java17`, `2.1-scala_2.12-java17`, `2.1.3-scala_2.12`, `2.1-scala_2.12`, `2.1.3-java17`, `2.1-java17`, `2.1.3`, `2.1`](https://github.com/apache/flink-docker/blob/dbd988b2995eed725b148961b237a9a2642e6cc9/2.1/scala_2.12-java17-ubuntu/Dockerfile)
-
--	[`2.1.3-scala_2.12-java11`, `2.1-scala_2.12-java11`, `2.1.3-java11`, `2.1-java11`](https://github.com/apache/flink-docker/blob/dbd988b2995eed725b148961b237a9a2642e6cc9/2.1/scala_2.12-java11-ubuntu/Dockerfile)
-
--	[`1.20.6-scala_2.12-java8`, `1.20-scala_2.12-java8`, `1.20.6-java8`, `1.20-java8`](https://github.com/apache/flink-docker/blob/9c980c63643002a201fd3f204a3679f945690ec6/1.20/scala_2.12-java8-ubuntu/Dockerfile)
-
--	[`1.20.6-scala_2.12-java17`, `1.20-scala_2.12-java17`, `1.20.6-java17`, `1.20-java17`](https://github.com/apache/flink-docker/blob/9c980c63643002a201fd3f204a3679f945690ec6/1.20/scala_2.12-java17-ubuntu/Dockerfile)
-
--	[`1.20.6-scala_2.12-java11`, `1.20-scala_2.12-java11`, `1.20.6-scala_2.12`, `1.20-scala_2.12`, `1.20.6-java11`, `1.20-java11`, `1.20.6`, `1.20`](https://github.com/apache/flink-docker/blob/9c980c63643002a201fd3f204a3679f945690ec6/1.20/scala_2.12-java11-ubuntu/Dockerfile)
+**WARNING:** THIS IMAGE *IS NOT SUPPORTED* ON THE `riscv64` ARCHITECTURE
 
 # Quick reference (cont.)
 
