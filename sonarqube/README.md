@@ -40,13 +40,13 @@ WARNING:
 
 -	[`2026.5.7-datacenter-search`, `2026.5-datacenter-search`, `2026.5-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/6b03a65a7b41dc496439e90803b0bb6afa54121c/commercial-editions/datacenter/search/Dockerfile)
 
--	[`2026.1.9-developer`, `2026.1-developer`, `2026-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/developer/Dockerfile)
+-	[`2026.1.10-developer`, `2026.1-developer`, `2026-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/a8a2f79216506144b3b644834d54668a0bd037bf/commercial-editions/developer/Dockerfile)
 
--	[`2026.1.9-enterprise`, `2026.1-enterprise`, `2026-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/enterprise/Dockerfile)
+-	[`2026.1.10-enterprise`, `2026.1-enterprise`, `2026-lta-enterprise`](https://github.com/SonarSource/docker-sonarqube/blob/a8a2f79216506144b3b644834d54668a0bd037bf/commercial-editions/enterprise/Dockerfile)
 
--	[`2026.1.9-datacenter-app`, `2026.1-datacenter-app`, `2026-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/datacenter/app/Dockerfile)
+-	[`2026.1.10-datacenter-app`, `2026.1-datacenter-app`, `2026-lta-datacenter-app`](https://github.com/SonarSource/docker-sonarqube/blob/a8a2f79216506144b3b644834d54668a0bd037bf/commercial-editions/datacenter/app/Dockerfile)
 
--	[`2026.1.9-datacenter-search`, `2026.1-datacenter-search`, `2026-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/74e38c75d9dc596a1f426eaba9b68e83ceed2e2a/commercial-editions/datacenter/search/Dockerfile)
+-	[`2026.1.10-datacenter-search`, `2026.1-datacenter-search`, `2026-lta-datacenter-search`](https://github.com/SonarSource/docker-sonarqube/blob/a8a2f79216506144b3b644834d54668a0bd037bf/commercial-editions/datacenter/search/Dockerfile)
 
 -	[`2025.4.12-developer`, `2025.4-developer`, `2025.4-lta-developer`](https://github.com/SonarSource/docker-sonarqube/blob/fd7aadca9a77867ff9a4e2195ff67d3b9f2a946b/commercial-editions/developer/Dockerfile)
 

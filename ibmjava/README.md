@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8-jre`, `jre`, `8`, `latest`](https://github.com/ibmruntimes/ci.docker/blob/9fda4f032076b03c5de273198eab5cc28d7872cb/ibmjava/8/jre/ubuntu/Dockerfile)
+-	[`8-jre`, `jre`, `8`, `latest`](https://github.com/ibmruntimes/ci.docker/blob/0f4446a1d0274804faa2bdb359623758f8701ee0/ibmjava/8/jre/ubuntu/Dockerfile)
 
--	[`8-sfj`, `sfj`](https://github.com/ibmruntimes/ci.docker/blob/9fda4f032076b03c5de273198eab5cc28d7872cb/ibmjava/8/sfj/ubuntu/Dockerfile)
+-	[`8-sfj`, `sfj`](https://github.com/ibmruntimes/ci.docker/blob/0f4446a1d0274804faa2bdb359623758f8701ee0/ibmjava/8/sfj/ubuntu/Dockerfile)
 
--	[`8-sdk`, `sdk`](https://github.com/ibmruntimes/ci.docker/blob/9fda4f032076b03c5de273198eab5cc28d7872cb/ibmjava/8/sdk/ubuntu/Dockerfile)
+-	[`8-sdk`, `sdk`](https://github.com/ibmruntimes/ci.docker/blob/0f4446a1d0274804faa2bdb359623758f8701ee0/ibmjava/8/sdk/ubuntu/Dockerfile)
 
 # Quick reference (cont.)
 

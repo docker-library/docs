@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.5.2`, `6.5`, `latest`](https://github.com/crate/docker-crate/blob/ad986e5902d482b77a9ed6832c6e7b58cc12d680/Dockerfile)
+-	[`6.5.3`, `6.5`, `latest`](https://github.com/crate/docker-crate/blob/dfeeaf06ed77c9ed90709ec3732bb66d11b41775/Dockerfile)
 
 -	[`6.4.8`, `6.4`](https://github.com/crate/docker-crate/blob/3fc7f579635de721ed4c93e53a9cd0acf2b800ca/Dockerfile)
 
