@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`fresh`, `latest`, `9.1.0-2`, `9.1.0`, `9.1`, `9`](https://github.com/varnish/docker-varnish/blob/c92a4a8c429093f26b6370e3e417e9bf5709426f/fresh/debian/Dockerfile)
+-	[`fresh`, `latest`, `9.1.1-1`, `9.1.1`, `9.1`, `9`](https://github.com/varnish/docker-varnish/blob/adb6fb54c2e03bea12e91be84bc693f624cef376/fresh/debian/Dockerfile)
 
 -	[`old`, `9.0.4-5`, `9.0.4`, `9.0`](https://github.com/varnish/docker-varnish/blob/bbf9c9fc658b1c61da64e1bfe82a50b20d4e66b5/old/debian/Dockerfile)
 
--	[`stable`](https://github.com/varnish/docker-varnish/blob/cef3cc6aef8841c9d104f8f9d94320933ec93146/stable/debian/Dockerfile)
+-	[`stable`](https://github.com/varnish/docker-varnish/blob/adb6fb54c2e03bea12e91be84bc693f624cef376/stable/debian/Dockerfile)
 
 # Quick reference (cont.)
 
