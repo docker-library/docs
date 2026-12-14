@@ -1,10 +1,19 @@
 services:
   mistserver:
-    image: ddvtech/mistserver_alpine_minimal
+    image: mistserver
     container_name: mistserver
     volumes:
-      - /PATH/TO/CONFIG/config.json:/config.json
-      - /PATH/TO/VIDEOFOLDER:/video
-    shm_size: 2gb
+      # create the config file first: touch /PATH/TO/CONFIG.JSON
+      - type: bind
+        source: /PATH/TO/CONFIG.JSON
+        target: /config.json
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /PATH/TO/VIDEOFOLDER
+        target: /video
+        bind:
+          create_host_path: false
+    shm_size: 4gb
     network_mode: host
     restart: always

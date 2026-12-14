@@ -2,7 +2,7 @@
 
 MistServer is an open source multimedia multi-standard streaming server, more information can be found at [mistserver.org](https://mistserver.org/).  
 Documentation can be found [here](https://docs.mistserver.org/), for a more in-depth guide on Docker visit our [Docker installation guide](https://docs.mistserver.org/mistserver/installation/docker/).  
-This repository is a from scratch repository containing only the MistServer binaries and their dependencies, allowing it to be a very small image.
+This image is based on Alpine and contains only the MistServer binaries and their runtime dependencies, keeping it small.
 
 %%LOGO%%
 
@@ -19,7 +19,7 @@ $ docker run \
   --mount type=bind,source=/FOLDER/WITH/VIDEOFILES,destination=/video \
   --shm-size=4g \
   --network=host \
-  ddvtech/mistserver
+  %%IMAGE%%
 ```
 
 ### Parameters
@@ -42,18 +42,19 @@ $ docker run \
 
 We recommend port publishing when using Docker images with Windows and Mac, `--network=host` is not available on these systems. MistServer's default ports are:
 
-| Port | Protocol | Description                                        |
-|------|----------|----------------------------------------------------|
-| 4242 | TCP      | MistServer interface (recommended to keep private) |
-| 8080 | TCP      | HTTP                                               |
-| 1935 | TCP      | RTMP                                               |
-| 5554 | TCP      | RTSP over TCP                                      |
-| 4200 | TCP      | DTSC transport between MistServer instances        |
-| 8889 | UDP      | Haivision SRT default port for MistServer          |
+| Port  | Protocol | Description                                        |
+|-------|----------|----------------------------------------------------|
+| 4242  | TCP      | MistServer interface (recommended to keep private) |
+| 8080  | TCP      | HTTP                                               |
+| 1935  | TCP      | RTMP                                               |
+| 5554  | TCP      | RTSP over TCP                                      |
+| 4200  | TCP      | DTSC transport between MistServer instances        |
+| 8889  | UDP      | Haivision SRT default port for MistServer          |
+| 18203 | UDP      | WebRTC                                             |
 
 Should you wish to add or change ports do so accordingly. For example 443 for HTTPS.  
-Note that for these platforms the ephemeral range will be unavailable for use, which means protocols that rely on this such as WebRTC or RTSP over UDP will be unavailable.
+Note that for these platforms the ephemeral range will be unavailable for use, which means protocols that rely on this such as RTSP over UDP will be unavailable.
 
 ### Usage
 
-By default the MistServer portal can be accessed at [localhost:4242](http://localhost:4242)⁠.
+By default the MistServer portal can be accessed at [localhost:4242](http://localhost:4242).
