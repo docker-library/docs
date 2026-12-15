@@ -24,9 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2.4.0`, `2.4`, `2`, `latest`](https://github.com/nim-lang/docker-images/blob/af310b49a97b13145fbc0aa0875d23788f88e4ee/dockerfiles/2.4.0/Dockerfile)
+-	[`2.4.4`, `2.4`, `2`, `latest`](https://github.com/nim-lang/docker-images/blob/d1f3b9fe98acf49a58bd15467845356aa0f8c41d/dockerfiles/2.4.4/Dockerfile)
 
--	[`2.2.14`, `2.2`](https://github.com/nim-lang/docker-images/blob/af310b49a97b13145fbc0aa0875d23788f88e4ee/dockerfiles/2.2.14/Dockerfile)
+-	[`2.4.2`](https://github.com/nim-lang/docker-images/blob/d1f3b9fe98acf49a58bd15467845356aa0f8c41d/dockerfiles/2.4.2/Dockerfile)
+
+-	[`2.2.14`, `2.2`](https://github.com/nim-lang/docker-images/blob/d1f3b9fe98acf49a58bd15467845356aa0f8c41d/dockerfiles/2.2.14/Dockerfile)
 
 # Quick reference (cont.)
 

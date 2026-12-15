@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.14.3-sdk`, `3.14-sdk`, `3-sdk`, `stable-sdk`, `sdk`, `3.14.3`, `3.14`, `3`, `stable`, `latest`](https://github.com/dart-lang/dart-docker/blob/eebdd6157e8428df5a23f8c0f6f0ad88333b5ce1/stable/trixie/Dockerfile)
+-	[`3.14.4-sdk`, `3.14-sdk`, `3-sdk`, `stable-sdk`, `sdk`, `3.14.4`, `3.14`, `3`, `stable`, `latest`](https://github.com/dart-lang/dart-docker/blob/9ecb2a36c263481dba2dd079f122d2e0e909234a/stable/trixie/Dockerfile)
 
--	[`3.15.0-118.1.beta-sdk`, `beta-sdk`, `3.15.0-118.1.beta`, `beta`](https://github.com/dart-lang/dart-docker/blob/eebdd6157e8428df5a23f8c0f6f0ad88333b5ce1/beta/trixie/Dockerfile)
+-	[`3.15.0-235.1.beta-sdk`, `beta-sdk`, `3.15.0-235.1.beta`, `beta`](https://github.com/dart-lang/dart-docker/blob/9ecb2a36c263481dba2dd079f122d2e0e909234a/beta/trixie/Dockerfile)
 
 # Quick reference (cont.)
 

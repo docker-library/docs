@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2.11.3`, `2.11`, `2`, `latest`](https://github.com/composer/docker/blob/02e6f05ae4effb867a27ea968f667c613f610249/latest/Dockerfile)
+-	[`2.11.4`, `2.11`, `2`, `latest`](https://github.com/composer/docker/blob/285fa6561ab41fad654fc6cb85da490bfdd9c828/latest/Dockerfile)
 
--	[`2.2.33`, `2.2`](https://github.com/composer/docker/blob/9cef0c3853edf48b4ec63494766bd591c0333273/2.2/Dockerfile)
+-	[`2.2.34`, `2.2`](https://github.com/composer/docker/blob/256d48121301001c52a7f7e05315eb8d0cd3f18e/2.2/Dockerfile)
 
 # Quick reference (cont.)
 
