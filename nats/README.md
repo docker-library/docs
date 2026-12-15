@@ -28,49 +28,49 @@ WARNING:
 
 ## Simple Tags
 
--	[`2.15.3-alpine3.22`, `2.15-alpine3.22`, `2-alpine3.22`, `alpine3.22`, `2.15.3-alpine`, `2.15-alpine`, `2-alpine`, `alpine`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/alpine3.22/Dockerfile)
+-	[`2.15.4-alpine3.25`, `2.15-alpine3.25`, `2-alpine3.25`, `alpine3.25`, `2.15.4-alpine`, `2.15-alpine`, `2-alpine`, `alpine`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/alpine3.25/Dockerfile)
 
--	[`2.15.3-scratch`, `2.15-scratch`, `2-scratch`, `scratch`, `2.15.3-linux`, `2.15-linux`, `2-linux`, `linux`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/scratch/Dockerfile)
+-	[`2.15.4-scratch`, `2.15-scratch`, `2-scratch`, `scratch`, `2.15.4-linux`, `2.15-linux`, `2-linux`, `linux`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/scratch/Dockerfile)
 
--	[`2.15.3-windowsservercore-ltsc2022`, `2.15-windowsservercore-ltsc2022`, `2-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/windowsservercore-ltsc2022/Dockerfile)
+-	[`2.15.4-windowsservercore-ltsc2022`, `2.15-windowsservercore-ltsc2022`, `2-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/windowsservercore-ltsc2022/Dockerfile)
 
--	[`2.15.3-nanoserver-ltsc2022`, `2.15-nanoserver-ltsc2022`, `2-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/nanoserver-ltsc2022/Dockerfile)
+-	[`2.15.4-nanoserver-ltsc2022`, `2.15-nanoserver-ltsc2022`, `2-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/nanoserver-ltsc2022/Dockerfile)
 
--	[`2.14.10-alpine3.22`, `2.14-alpine3.22`, `2.14.10-alpine`, `2.14-alpine`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/alpine3.22/Dockerfile)
+-	[`2.14.11-alpine3.25`, `2.14-alpine3.25`, `2.14.11-alpine`, `2.14-alpine`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/alpine3.25/Dockerfile)
 
--	[`2.14.10-scratch`, `2.14-scratch`, `2.14.10-linux`, `2.14-linux`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/scratch/Dockerfile)
+-	[`2.14.11-scratch`, `2.14-scratch`, `2.14.11-linux`, `2.14-linux`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/scratch/Dockerfile)
 
--	[`2.14.10-windowsservercore-ltsc2022`, `2.14-windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/windowsservercore-ltsc2022/Dockerfile)
+-	[`2.14.11-windowsservercore-ltsc2022`, `2.14-windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/windowsservercore-ltsc2022/Dockerfile)
 
--	[`2.14.10-nanoserver-ltsc2022`, `2.14-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/nanoserver-ltsc2022/Dockerfile)
+-	[`2.14.11-nanoserver-ltsc2022`, `2.14-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/nanoserver-ltsc2022/Dockerfile)
 
 ## Shared Tags
 
--	`2.15.3`, `2.15`, `2`, `latest`:
+-	`2.15.4`, `2.15`, `2`, `latest`:
 
-	-	[`2.15.3-scratch`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/scratch/Dockerfile)
-	-	[`2.15.3-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/nanoserver-ltsc2022/Dockerfile)
+	-	[`2.15.4-scratch`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/scratch/Dockerfile)
+	-	[`2.15.4-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/nanoserver-ltsc2022/Dockerfile)
 
--	`2.15.3-windowsservercore`, `2.15-windowsservercore`, `2-windowsservercore`, `windowsservercore`:
+-	`2.15.4-windowsservercore`, `2.15-windowsservercore`, `2-windowsservercore`, `windowsservercore`:
 
-	-	[`2.15.3-windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/windowsservercore-ltsc2022/Dockerfile)
+	-	[`2.15.4-windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/windowsservercore-ltsc2022/Dockerfile)
 
--	`2.15.3-nanoserver`, `2.15-nanoserver`, `2-nanoserver`, `nanoserver`:
+-	`2.15.4-nanoserver`, `2.15-nanoserver`, `2-nanoserver`, `nanoserver`:
 
-	-	[`2.15.3-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.15.x/nanoserver-ltsc2022/Dockerfile)
+	-	[`2.15.4-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.15.x/nanoserver-ltsc2022/Dockerfile)
 
--	`2.14.10`, `2.14`:
+-	`2.14.11`, `2.14`:
 
-	-	[`2.14.10-scratch`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/scratch/Dockerfile)
-	-	[`2.14.10-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/nanoserver-ltsc2022/Dockerfile)
+	-	[`2.14.11-scratch`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/scratch/Dockerfile)
+	-	[`2.14.11-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/nanoserver-ltsc2022/Dockerfile)
 
--	`2.14.10-windowsservercore`, `2.14-windowsservercore`:
+-	`2.14.11-windowsservercore`, `2.14-windowsservercore`:
 
-	-	[`2.14.10-windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/windowsservercore-ltsc2022/Dockerfile)
+	-	[`2.14.11-windowsservercore-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/windowsservercore-ltsc2022/Dockerfile)
 
--	`2.14.10-nanoserver`, `2.14-nanoserver`:
+-	`2.14.11-nanoserver`, `2.14-nanoserver`:
 
-	-	[`2.14.10-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/28d8df6d32abe43a6116bf9e40bbc3cf37ee9f56/2.14.x/nanoserver-ltsc2022/Dockerfile)
+	-	[`2.14.11-nanoserver-ltsc2022`](https://github.com/nats-io/nats-docker/blob/105a96932117708975b5359170ad8ce50630d92b/2.14.x/nanoserver-ltsc2022/Dockerfile)
 
 # Quick reference (cont.)
 

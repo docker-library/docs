@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`18`, `18.10`, `18.10.0`, `18-mysql-tomcat`, `18.10-mysql-tomcat`, `18.10.0-mysql-tomcat`, `mysql-tomcat`, `stable-mysql-tomcat`, `stable-mysql`, `stable`, `latest`](https://github.com/xwiki/xwiki-docker/blob/6bbc8de7dc4e3effc2dffcaa6a8eb8faf7189bcc/18/mysql-tomcat/Dockerfile)
+-	[`18`, `18.10`, `18.10.1`, `18-mysql-tomcat`, `18.10-mysql-tomcat`, `18.10.1-mysql-tomcat`, `mysql-tomcat`, `stable-mysql-tomcat`, `stable-mysql`, `stable`, `latest`](https://github.com/xwiki/xwiki-docker/blob/faf486121dff869ab60b740f969e205f3ecb046f/18/mysql-tomcat/Dockerfile)
 
--	[`18-postgres-tomcat`, `18.10-postgres-tomcat`, `18.10.0-postgres-tomcat`, `postgres-tomcat`, `stable-postgres-tomcat`, `stable-postgres`](https://github.com/xwiki/xwiki-docker/blob/6bbc8de7dc4e3effc2dffcaa6a8eb8faf7189bcc/18/postgres-tomcat/Dockerfile)
+-	[`18-postgres-tomcat`, `18.10-postgres-tomcat`, `18.10.1-postgres-tomcat`, `postgres-tomcat`, `stable-postgres-tomcat`, `stable-postgres`](https://github.com/xwiki/xwiki-docker/blob/faf486121dff869ab60b740f969e205f3ecb046f/18/postgres-tomcat/Dockerfile)
 
--	[`18-mariadb-tomcat`, `18.10-mariadb-tomcat`, `18.10.0-mariadb-tomcat`, `mariadb-tomcat`, `stable-mariadb-tomcat`, `stable-mariadb`](https://github.com/xwiki/xwiki-docker/blob/6bbc8de7dc4e3effc2dffcaa6a8eb8faf7189bcc/18/mariadb-tomcat/Dockerfile)
+-	[`18-mariadb-tomcat`, `18.10-mariadb-tomcat`, `18.10.1-mariadb-tomcat`, `mariadb-tomcat`, `stable-mariadb-tomcat`, `stable-mariadb`](https://github.com/xwiki/xwiki-docker/blob/faf486121dff869ab60b740f969e205f3ecb046f/18/mariadb-tomcat/Dockerfile)
 
 -	[`18.4`, `18.4.9`, `18.4-mysql-tomcat`, `18.4.9-mysql-tomcat`](https://github.com/xwiki/xwiki-docker/blob/bc6db0558117886ec4c1364273598d08a1009437/18.4/mysql-tomcat/Dockerfile)
 

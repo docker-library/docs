@@ -26,7 +26,7 @@ WARNING:
 
 -	[`fresh`, `latest`, `9.1.1-1`, `9.1.1`, `9.1`, `9`](https://github.com/varnish/docker-varnish/blob/adb6fb54c2e03bea12e91be84bc693f624cef376/fresh/debian/Dockerfile)
 
--	[`old`, `9.0.4-5`, `9.0.4`, `9.0`](https://github.com/varnish/docker-varnish/blob/bbf9c9fc658b1c61da64e1bfe82a50b20d4e66b5/old/debian/Dockerfile)
+-	[`old`, `9.0.5-2`, `9.0.5`, `9.0`](https://github.com/varnish/docker-varnish/blob/7ce4a3d95e2aad5020ed71466d2c0a62af5e4e14/old/debian/Dockerfile)
 
 -	[`stable`](https://github.com/varnish/docker-varnish/blob/adb6fb54c2e03bea12e91be84bc693f624cef376/stable/debian/Dockerfile)
 
