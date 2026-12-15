@@ -24,39 +24,39 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.4.3`, `6.4`, `6.4.3-resolute`, `6.4-resolute`, `resolute`, `latest`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/ubuntu/26.04/Dockerfile)
+-	[`6.4.4`, `6.4`, `6.4.4-resolute`, `6.4-resolute`, `resolute`, `latest`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/ubuntu/26.04/Dockerfile)
 
--	[`6.4.3-slim`, `6.4-slim`, `6.4.3-resolute-slim`, `6.4-resolute-slim`, `resolute-slim`, `slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/ubuntu/26.04/slim/Dockerfile)
+-	[`6.4.4-slim`, `6.4-slim`, `6.4.4-resolute-slim`, `6.4-resolute-slim`, `resolute-slim`, `slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/ubuntu/26.04/slim/Dockerfile)
 
--	[`6.4.3-noble`, `6.4-noble`, `noble`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/ubuntu/24.04/Dockerfile)
+-	[`6.4.4-noble`, `6.4-noble`, `noble`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/ubuntu/24.04/Dockerfile)
 
--	[`6.4.3-noble-slim`, `6.4-noble-slim`, `noble-slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/ubuntu/24.04/slim/Dockerfile)
+-	[`6.4.4-noble-slim`, `6.4-noble-slim`, `noble-slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/ubuntu/24.04/slim/Dockerfile)
 
--	[`6.4.3-jammy`, `6.4-jammy`, `jammy`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/ubuntu/22.04/Dockerfile)
+-	[`6.4.4-jammy`, `6.4-jammy`, `jammy`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/ubuntu/22.04/Dockerfile)
 
--	[`6.4.3-jammy-slim`, `6.4-jammy-slim`, `jammy-slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/ubuntu/22.04/slim/Dockerfile)
+-	[`6.4.4-jammy-slim`, `6.4-jammy-slim`, `jammy-slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/ubuntu/22.04/slim/Dockerfile)
 
--	[`6.4.3-bookworm`, `6.4-bookworm`, `bookworm`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/debian/12/Dockerfile)
+-	[`6.4.4-bookworm`, `6.4-bookworm`, `bookworm`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/debian/12/Dockerfile)
 
--	[`6.4.3-bookworm-slim`, `6.4-bookworm-slim`, `bookworm-slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/debian/12/slim/Dockerfile)
+-	[`6.4.4-bookworm-slim`, `6.4-bookworm-slim`, `bookworm-slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/debian/12/slim/Dockerfile)
 
--	[`6.4.3-trixie`, `6.4-trixie`, `trixie`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/debian/13/Dockerfile)
+-	[`6.4.4-trixie`, `6.4-trixie`, `trixie`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/debian/13/Dockerfile)
 
--	[`6.4.3-trixie-slim`, `6.4-trixie-slim`, `trixie-slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/debian/13/slim/Dockerfile)
+-	[`6.4.4-trixie-slim`, `6.4-trixie-slim`, `trixie-slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/debian/13/slim/Dockerfile)
 
--	[`6.4.3-amazonlinux2023`, `6.4-amazonlinux2023`, `amazonlinux2023`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/amazonlinux/2023/Dockerfile)
+-	[`6.4.4-amazonlinux2023`, `6.4-amazonlinux2023`, `amazonlinux2023`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/amazonlinux/2023/Dockerfile)
 
--	[`6.4.3-amazonlinux2023-slim`, `6.4-amazonlinux2023-slim`, `amazonlinux2023-slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/amazonlinux/2023/slim/Dockerfile)
+-	[`6.4.4-amazonlinux2023-slim`, `6.4-amazonlinux2023-slim`, `amazonlinux2023-slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/amazonlinux/2023/slim/Dockerfile)
 
--	[`6.4.3-rhel-ubi9`, `6.4-rhel-ubi9`, `rhel-ubi9`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/rhel-ubi/9/Dockerfile)
+-	[`6.4.4-rhel-ubi9`, `6.4-rhel-ubi9`, `rhel-ubi9`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/rhel-ubi/9/Dockerfile)
 
--	[`6.4.3-rhel-ubi9-slim`, `6.4-rhel-ubi9-slim`, `rhel-ubi9-slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/rhel-ubi/9/slim/Dockerfile)
+-	[`6.4.4-rhel-ubi9-slim`, `6.4-rhel-ubi9-slim`, `rhel-ubi9-slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/rhel-ubi/9/slim/Dockerfile)
 
--	[`6.4.3-rhel-ubi10`, `6.4-rhel-ubi10`, `rhel-ubi10`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/rhel-ubi/10/Dockerfile)
+-	[`6.4.4-rhel-ubi10`, `6.4-rhel-ubi10`, `rhel-ubi10`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/rhel-ubi/10/Dockerfile)
 
--	[`6.4.3-rhel-ubi10-slim`, `6.4-rhel-ubi10-slim`, `rhel-ubi10-slim`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/rhel-ubi/10/slim/Dockerfile)
+-	[`6.4.4-rhel-ubi10-slim`, `6.4-rhel-ubi10-slim`, `rhel-ubi10-slim`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/rhel-ubi/10/slim/Dockerfile)
 
--	[`6.4.3-windowsservercore-ltsc2022`, `6.4-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/swiftlang/swift-docker/blob/6c2d114fa4236b67fe50c858ae55d1a775f8224c/6.4/windows/LTSC2022/Dockerfile)
+-	[`6.4.4-windowsservercore-ltsc2022`, `6.4-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/swiftlang/swift-docker/blob/0a868d6d7fe17a6d7b4fcd64c1f2425fee3edc98/6.4/windows/LTSC2022/Dockerfile)
 
 -	[`6.3.3`, `6.3`, `6.3.3-noble`, `6.3-noble`](https://github.com/swiftlang/swift-docker/blob/8d5f628fceb89091841e9408c5eeeac66f658eee/6.3/ubuntu/24.04/Dockerfile)
 
