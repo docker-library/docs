@@ -28,17 +28,17 @@ WARNING:
 
 ## Simple Tags
 
--	[`3.16.0a2-trixie`, `3.16-rc-trixie`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/trixie/Dockerfile)
+-	[`3.16.0a3-trixie`, `3.16-rc-trixie`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/trixie/Dockerfile)
 
--	[`3.16.0a2-slim-trixie`, `3.16-rc-slim-trixie`, `3.16.0a2-slim`, `3.16-rc-slim`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/slim-trixie/Dockerfile)
+-	[`3.16.0a3-slim-trixie`, `3.16-rc-slim-trixie`, `3.16.0a3-slim`, `3.16-rc-slim`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/slim-trixie/Dockerfile)
 
--	[`3.16.0a2-alpine3.25`, `3.16-rc-alpine3.25`, `3.16.0a2-alpine`, `3.16-rc-alpine`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.16-rc/alpine3.25/Dockerfile)
+-	[`3.16.0a3-alpine3.25`, `3.16-rc-alpine3.25`, `3.16.0a3-alpine`, `3.16-rc-alpine`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/alpine3.25/Dockerfile)
 
--	[`3.16.0a2-alpine3.24`, `3.16-rc-alpine3.24`](https://github.com/docker-library/python/blob/8c2d69694c44f5522c628d99860024731450c800/3.16-rc/alpine3.24/Dockerfile)
+-	[`3.16.0a3-alpine3.24`, `3.16-rc-alpine3.24`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/alpine3.24/Dockerfile)
 
--	[`3.16.0a2-windowsservercore-ltsc2025`, `3.16-rc-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/windows/windowsservercore-ltsc2025/Dockerfile)
+-	[`3.16.0a3-windowsservercore-ltsc2025`, `3.16-rc-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/windows/windowsservercore-ltsc2025/Dockerfile)
 
--	[`3.16.0a2-windowsservercore-ltsc2022`, `3.16-rc-windowsservercore-ltsc2022`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/windows/windowsservercore-ltsc2022/Dockerfile)
+-	[`3.16.0a3-windowsservercore-ltsc2022`, `3.16-rc-windowsservercore-ltsc2022`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/windows/windowsservercore-ltsc2022/Dockerfile)
 
 -	[`3.15.3-trixie`, `3.15-trixie`, `3-trixie`, `trixie`](https://github.com/docker-library/python/blob/f1fcb08066ab2a5cddd2de42570e6e7d737d0488/3.15/trixie/Dockerfile)
 
@@ -110,16 +110,16 @@ WARNING:
 
 ## Shared Tags
 
--	`3.16.0a2`, `3.16-rc`:
+-	`3.16.0a3`, `3.16-rc`:
 
-	-	[`3.16.0a2-trixie`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/trixie/Dockerfile)
-	-	[`3.16.0a2-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`3.16.0a2-windowsservercore-ltsc2022`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`3.16.0a3-trixie`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/trixie/Dockerfile)
+	-	[`3.16.0a3-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`3.16.0a3-windowsservercore-ltsc2022`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/windows/windowsservercore-ltsc2022/Dockerfile)
 
--	`3.16.0a2-windowsservercore`, `3.16-rc-windowsservercore`:
+-	`3.16.0a3-windowsservercore`, `3.16-rc-windowsservercore`:
 
-	-	[`3.16.0a2-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/windows/windowsservercore-ltsc2025/Dockerfile)
-	-	[`3.16.0a2-windowsservercore-ltsc2022`](https://github.com/docker-library/python/blob/3a144d79062aa1f59d2e4e99fc96aec3b5871e72/3.16-rc/windows/windowsservercore-ltsc2022/Dockerfile)
+	-	[`3.16.0a3-windowsservercore-ltsc2025`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`3.16.0a3-windowsservercore-ltsc2022`](https://github.com/docker-library/python/blob/89e9db243d3a124a6948af087471e49f91535589/3.16-rc/windows/windowsservercore-ltsc2022/Dockerfile)
 
 -	`3.15.3`, `3.15`, `3`, `latest`:
 
