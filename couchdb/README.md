@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`latest`, `3.5.3`, `3.5`, `3`](https://github.com/apache/couchdb-docker/blob/a61e7b8f4bbe5f0aa4bf1e2a53514989792b463c/3.5.3/Dockerfile)
+-	[`latest`, `3.5.4`, `3.5`, `3`](https://github.com/apache/couchdb-docker/blob/8288ec57e52bc5e8773db12f125fff4a279b9557/3.5.4/Dockerfile)
 
--	[`3.5.3-nouveau`, `3.5-nouveau`, `3-nouveau`](https://github.com/apache/couchdb-docker/blob/a61e7b8f4bbe5f0aa4bf1e2a53514989792b463c/3.5.3-nouveau/Dockerfile)
+-	[`3.5.4-nouveau`, `3.5-nouveau`, `3-nouveau`](https://github.com/apache/couchdb-docker/blob/8288ec57e52bc5e8773db12f125fff4a279b9557/3.5.4-nouveau/Dockerfile)
 
 # Quick reference (cont.)
 

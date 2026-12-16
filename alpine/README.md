@@ -26,7 +26,7 @@ WARNING:
 
 -	[`20261128`, `edge`](https://github.com/alpinelinux/docker-alpine/blob/e3235d97e31a55c7d7f83536f2522f4badbce1a7/x86_64/Dockerfile)
 
--	[`3.25.0`, `3.25`, `3`, `latest`](https://github.com/alpinelinux/docker-alpine/blob/a44d922fb68c01218a7bf6367a8b32b7099acfa9/x86_64/Dockerfile)
+-	[`3.25.1`, `3.25`, `3`, `latest`](https://github.com/alpinelinux/docker-alpine/blob/147b9428e1d7883705f06daa898840309583b54e/x86_64/Dockerfile)
 
 -	[`3.24.4`, `3.24`](https://github.com/alpinelinux/docker-alpine/blob/0c9af76133a2dd9a31dedf3600e423087b29a879/x86_64/Dockerfile)
 
