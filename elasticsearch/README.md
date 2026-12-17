@@ -28,7 +28,7 @@ WARNING:
 
 -	[`9.4.10`](https://github.com/elastic/dockerfiles/blob/e4976750e5ec36dba7766f18bbc4075e09a42e35/elasticsearch/Dockerfile)
 
--	[`9.5.7`](https://github.com/elastic/dockerfiles/blob/b9742ef0ae5f20c1db11a085dddbbc8c0dfce48a/elasticsearch/Dockerfile)
+-	[`9.5.8`](https://github.com/elastic/dockerfiles/blob/76b389b8c089011e526597797b50bc1e3ab86259/elasticsearch/Dockerfile)
 
 # Quick reference (cont.)
 

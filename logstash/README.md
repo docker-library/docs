@@ -28,7 +28,7 @@ WARNING:
 
 -	[`9.4.10`](https://github.com/elastic/dockerfiles/blob/e4976750e5ec36dba7766f18bbc4075e09a42e35/logstash/Dockerfile)
 
--	[`9.5.7`](https://github.com/elastic/dockerfiles/blob/b9742ef0ae5f20c1db11a085dddbbc8c0dfce48a/logstash/Dockerfile)
+-	[`9.5.8`](https://github.com/elastic/dockerfiles/blob/271bce7b82f3e43a50c08dcb75318ff7616c4536/logstash/Dockerfile)
 
 # Quick reference (cont.)
 

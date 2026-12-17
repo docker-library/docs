@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.0.0-apache`, `6.0-apache`, `6-apache`, `apache`, `6.0.0`, `6.0`, `6`, `latest`](https://github.com/matomo-org/docker/blob/633baa9c26d3d0a0929b9317856f935ed23fa723/apache/Dockerfile)
+-	[`6.0.1-apache`, `6.0-apache`, `6-apache`, `apache`, `6.0.1`, `6.0`, `6`, `latest`](https://github.com/matomo-org/docker/blob/79c4bef2140a088ed4445f9eafe7d32a5ae8581f/apache/Dockerfile)
 
--	[`6.0.0-fpm`, `6.0-fpm`, `6-fpm`, `fpm`](https://github.com/matomo-org/docker/blob/633baa9c26d3d0a0929b9317856f935ed23fa723/fpm/Dockerfile)
+-	[`6.0.1-fpm`, `6.0-fpm`, `6-fpm`, `fpm`](https://github.com/matomo-org/docker/blob/79c4bef2140a088ed4445f9eafe7d32a5ae8581f/fpm/Dockerfile)
 
--	[`6.0.0-fpm-alpine`, `6.0-fpm-alpine`, `6-fpm-alpine`, `fpm-alpine`](https://github.com/matomo-org/docker/blob/633baa9c26d3d0a0929b9317856f935ed23fa723/fpm-alpine/Dockerfile)
+-	[`6.0.1-fpm-alpine`, `6.0-fpm-alpine`, `6-fpm-alpine`, `fpm-alpine`](https://github.com/matomo-org/docker/blob/79c4bef2140a088ed4445f9eafe7d32a5ae8581f/fpm-alpine/Dockerfile)
 
 # Quick reference (cont.)
 
