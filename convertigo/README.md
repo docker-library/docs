@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.4.8`, `8.4`, `latest`](https://github.com/convertigo/convertigo/blob/71c99d2c6d2dcf7f622875f08e348cf3c7b19208/docker/default/Dockerfile)
+-	[`8.4.9`, `8.4`, `latest`](https://github.com/convertigo/convertigo/blob/b2ac3e79bdf8f5c80fd7ff04e048668222acfe3e/docker/default/Dockerfile)
 
 # Quick reference (cont.)
 

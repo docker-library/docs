@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.12`, `3.12.14`, `latest`](https://github.com/arangodb/arangodb-docker/blob/a8181d007b69baf39dac47de6cfe7b5be73bc81d/alpine/3.12.14/Dockerfile)
+-	[`3.12`, `3.12.15`, `latest`](https://github.com/arangodb/arangodb-docker/blob/b638b2b5f5f529d39d05cbc01bce27faa5eaccb9/alpine/3.12.15/Dockerfile)
 
 # Quick reference (cont.)
 

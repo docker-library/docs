@@ -40,9 +40,9 @@ WARNING:
 
 -	[`3.3.19-alpine`, `3.3-alpine`, `3.3.19-alpine3.25`, `3.3-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.3/alpine/Dockerfile)
 
--	[`3.2.28`, `3.2`, `3.2.28-trixie`, `3.2-trixie`](https://github.com/docker-library/haproxy/blob/54cce9a609ba59851e3e4ed79ab4516267ea1f0a/3.2/Dockerfile)
+-	[`3.2.29`, `3.2`, `3.2.29-trixie`, `3.2-trixie`](https://github.com/docker-library/haproxy/blob/c23681d043c11e23f288977920f9cc99f8a24121/3.2/Dockerfile)
 
--	[`3.2.28-alpine`, `3.2-alpine`, `3.2.28-alpine3.25`, `3.2-alpine3.25`](https://github.com/docker-library/haproxy/blob/83d9010d84ce2a3e35f741449f7722ea83a7f4a3/3.2/alpine/Dockerfile)
+-	[`3.2.29-alpine`, `3.2-alpine`, `3.2.29-alpine3.25`, `3.2-alpine3.25`](https://github.com/docker-library/haproxy/blob/c23681d043c11e23f288977920f9cc99f8a24121/3.2/alpine/Dockerfile)
 
 -	[`3.0.32`, `3.0`, `3.0.32-trixie`, `3.0-trixie`](https://github.com/docker-library/haproxy/blob/70940c527cbe7f5e3cdd148f7ae6812a76a8ad75/3.0/Dockerfile)
 

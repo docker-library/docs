@@ -24,35 +24,35 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`v3.8.2-windowsservercore-ltsc2025`, `3.8.2-windowsservercore-ltsc2025`, `v3.8-windowsservercore-ltsc2025`, `3.8-windowsservercore-ltsc2025`, `salers-windowsservercore-ltsc2025`, `v3-windowsservercore-ltsc2025`, `3-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/85a5089a60bfcda3e6cc2abd38f76347bd442cec/v3.8/windows/servercore-ltsc2025/Dockerfile)
+-	[`v3.8.3-windowsservercore-ltsc2025`, `3.8.3-windowsservercore-ltsc2025`, `v3.8-windowsservercore-ltsc2025`, `3.8-windowsservercore-ltsc2025`, `salers-windowsservercore-ltsc2025`, `v3-windowsservercore-ltsc2025`, `3-windowsservercore-ltsc2025`, `windowsservercore-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/373235c1ac2e854199b91e89d49c6f2319800365/v3.8/windows/servercore-ltsc2025/Dockerfile)
 
--	[`v3.8.2-windowsservercore-ltsc2022`, `3.8.2-windowsservercore-ltsc2022`, `v3.8-windowsservercore-ltsc2022`, `3.8-windowsservercore-ltsc2022`, `salers-windowsservercore-ltsc2022`, `v3-windowsservercore-ltsc2022`, `3-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/85a5089a60bfcda3e6cc2abd38f76347bd442cec/v3.8/windows/servercore-ltsc2022/Dockerfile)
+-	[`v3.8.3-windowsservercore-ltsc2022`, `3.8.3-windowsservercore-ltsc2022`, `v3.8-windowsservercore-ltsc2022`, `3.8-windowsservercore-ltsc2022`, `salers-windowsservercore-ltsc2022`, `v3-windowsservercore-ltsc2022`, `3-windowsservercore-ltsc2022`, `windowsservercore-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/373235c1ac2e854199b91e89d49c6f2319800365/v3.8/windows/servercore-ltsc2022/Dockerfile)
 
--	[`v3.8.2-nanoserver-ltsc2025`, `3.8.2-nanoserver-ltsc2025`, `v3.8-nanoserver-ltsc2025`, `3.8-nanoserver-ltsc2025`, `salers-nanoserver-ltsc2025`, `v3-nanoserver-ltsc2025`, `3-nanoserver-ltsc2025`, `nanoserver-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/85a5089a60bfcda3e6cc2abd38f76347bd442cec/v3.8/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`v3.8.3-nanoserver-ltsc2025`, `3.8.3-nanoserver-ltsc2025`, `v3.8-nanoserver-ltsc2025`, `3.8-nanoserver-ltsc2025`, `salers-nanoserver-ltsc2025`, `v3-nanoserver-ltsc2025`, `3-nanoserver-ltsc2025`, `nanoserver-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/373235c1ac2e854199b91e89d49c6f2319800365/v3.8/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`v3.8.2-nanoserver-ltsc2022`, `3.8.2-nanoserver-ltsc2022`, `v3.8-nanoserver-ltsc2022`, `3.8-nanoserver-ltsc2022`, `salers-nanoserver-ltsc2022`, `v3-nanoserver-ltsc2022`, `3-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/85a5089a60bfcda3e6cc2abd38f76347bd442cec/v3.8/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`v3.8.3-nanoserver-ltsc2022`, `3.8.3-nanoserver-ltsc2022`, `v3.8-nanoserver-ltsc2022`, `3.8-nanoserver-ltsc2022`, `salers-nanoserver-ltsc2022`, `v3-nanoserver-ltsc2022`, `3-nanoserver-ltsc2022`, `nanoserver-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/373235c1ac2e854199b91e89d49c6f2319800365/v3.8/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`v3.8.2`, `3.8.2`, `v3.8`, `3.8`, `salers`, `v3`, `3`, `latest`](https://github.com/traefik/traefik-library-image/blob/85a5089a60bfcda3e6cc2abd38f76347bd442cec/v3.8/alpine/Dockerfile)
+-	[`v3.8.3`, `3.8.3`, `v3.8`, `3.8`, `salers`, `v3`, `3`, `latest`](https://github.com/traefik/traefik-library-image/blob/373235c1ac2e854199b91e89d49c6f2319800365/v3.8/alpine/Dockerfile)
 
--	[`v3.7.22-windowsservercore-ltsc2025`, `3.7.22-windowsservercore-ltsc2025`, `v3.7-windowsservercore-ltsc2025`, `3.7-windowsservercore-ltsc2025`, `langres-windowsservercore-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/7981562a262949fa8a9c92dedaad622af7eea6df/v3.7/windows/servercore-ltsc2025/Dockerfile)
+-	[`v3.7.23-windowsservercore-ltsc2025`, `3.7.23-windowsservercore-ltsc2025`, `v3.7-windowsservercore-ltsc2025`, `3.7-windowsservercore-ltsc2025`, `langres-windowsservercore-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/fdec4c97be7223a6b5253fcc56b2710ad87cf504/v3.7/windows/servercore-ltsc2025/Dockerfile)
 
--	[`v3.7.22-windowsservercore-ltsc2022`, `3.7.22-windowsservercore-ltsc2022`, `v3.7-windowsservercore-ltsc2022`, `3.7-windowsservercore-ltsc2022`, `langres-windowsservercore-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/7981562a262949fa8a9c92dedaad622af7eea6df/v3.7/windows/servercore-ltsc2022/Dockerfile)
+-	[`v3.7.23-windowsservercore-ltsc2022`, `3.7.23-windowsservercore-ltsc2022`, `v3.7-windowsservercore-ltsc2022`, `3.7-windowsservercore-ltsc2022`, `langres-windowsservercore-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/fdec4c97be7223a6b5253fcc56b2710ad87cf504/v3.7/windows/servercore-ltsc2022/Dockerfile)
 
--	[`v3.7.22-nanoserver-ltsc2025`, `3.7.22-nanoserver-ltsc2025`, `v3.7-nanoserver-ltsc2025`, `3.7-nanoserver-ltsc2025`, `langres-nanoserver-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/7981562a262949fa8a9c92dedaad622af7eea6df/v3.7/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`v3.7.23-nanoserver-ltsc2025`, `3.7.23-nanoserver-ltsc2025`, `v3.7-nanoserver-ltsc2025`, `3.7-nanoserver-ltsc2025`, `langres-nanoserver-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/fdec4c97be7223a6b5253fcc56b2710ad87cf504/v3.7/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`v3.7.22-nanoserver-ltsc2022`, `3.7.22-nanoserver-ltsc2022`, `v3.7-nanoserver-ltsc2022`, `3.7-nanoserver-ltsc2022`, `langres-nanoserver-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/7981562a262949fa8a9c92dedaad622af7eea6df/v3.7/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`v3.7.23-nanoserver-ltsc2022`, `3.7.23-nanoserver-ltsc2022`, `v3.7-nanoserver-ltsc2022`, `3.7-nanoserver-ltsc2022`, `langres-nanoserver-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/fdec4c97be7223a6b5253fcc56b2710ad87cf504/v3.7/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`v3.7.22`, `3.7.22`, `v3.7`, `3.7`, `langres`](https://github.com/traefik/traefik-library-image/blob/7981562a262949fa8a9c92dedaad622af7eea6df/v3.7/alpine/Dockerfile)
+-	[`v3.7.23`, `3.7.23`, `v3.7`, `3.7`, `langres`](https://github.com/traefik/traefik-library-image/blob/fdec4c97be7223a6b5253fcc56b2710ad87cf504/v3.7/alpine/Dockerfile)
 
--	[`v2.11.66-windowsservercore-ltsc2025`, `2.11.66-windowsservercore-ltsc2025`, `v2.11-windowsservercore-ltsc2025`, `2.11-windowsservercore-ltsc2025`, `mimolette-windowsservercore-ltsc2025`, `v2-windowsservercore-ltsc2025`, `2-windowsservercore-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/db991f5cf0d5506d467c641d139c62f419b9780b/v2.11/windows/servercore-ltsc2025/Dockerfile)
+-	[`v2.11.67-windowsservercore-ltsc2025`, `2.11.67-windowsservercore-ltsc2025`, `v2.11-windowsservercore-ltsc2025`, `2.11-windowsservercore-ltsc2025`, `mimolette-windowsservercore-ltsc2025`, `v2-windowsservercore-ltsc2025`, `2-windowsservercore-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/2b167d19cfb8f16c1d22d97623d132cd165040c8/v2.11/windows/servercore-ltsc2025/Dockerfile)
 
--	[`v2.11.66-windowsservercore-ltsc2022`, `2.11.66-windowsservercore-ltsc2022`, `v2.11-windowsservercore-ltsc2022`, `2.11-windowsservercore-ltsc2022`, `mimolette-windowsservercore-ltsc2022`, `v2-windowsservercore-ltsc2022`, `2-windowsservercore-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/db991f5cf0d5506d467c641d139c62f419b9780b/v2.11/windows/servercore-ltsc2022/Dockerfile)
+-	[`v2.11.67-windowsservercore-ltsc2022`, `2.11.67-windowsservercore-ltsc2022`, `v2.11-windowsservercore-ltsc2022`, `2.11-windowsservercore-ltsc2022`, `mimolette-windowsservercore-ltsc2022`, `v2-windowsservercore-ltsc2022`, `2-windowsservercore-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/2b167d19cfb8f16c1d22d97623d132cd165040c8/v2.11/windows/servercore-ltsc2022/Dockerfile)
 
--	[`v2.11.66-nanoserver-ltsc2025`, `2.11.66-nanoserver-ltsc2025`, `v2.11-nanoserver-ltsc2025`, `2.11-nanoserver-ltsc2025`, `mimolette-nanoserver-ltsc2025`, `v2-nanoserver-ltsc2025`, `2-nanoserver-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/db991f5cf0d5506d467c641d139c62f419b9780b/v2.11/windows/nanoserver-ltsc2025/Dockerfile)
+-	[`v2.11.67-nanoserver-ltsc2025`, `2.11.67-nanoserver-ltsc2025`, `v2.11-nanoserver-ltsc2025`, `2.11-nanoserver-ltsc2025`, `mimolette-nanoserver-ltsc2025`, `v2-nanoserver-ltsc2025`, `2-nanoserver-ltsc2025`](https://github.com/traefik/traefik-library-image/blob/2b167d19cfb8f16c1d22d97623d132cd165040c8/v2.11/windows/nanoserver-ltsc2025/Dockerfile)
 
--	[`v2.11.66-nanoserver-ltsc2022`, `2.11.66-nanoserver-ltsc2022`, `v2.11-nanoserver-ltsc2022`, `2.11-nanoserver-ltsc2022`, `mimolette-nanoserver-ltsc2022`, `v2-nanoserver-ltsc2022`, `2-nanoserver-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/db991f5cf0d5506d467c641d139c62f419b9780b/v2.11/windows/nanoserver-ltsc2022/Dockerfile)
+-	[`v2.11.67-nanoserver-ltsc2022`, `2.11.67-nanoserver-ltsc2022`, `v2.11-nanoserver-ltsc2022`, `2.11-nanoserver-ltsc2022`, `mimolette-nanoserver-ltsc2022`, `v2-nanoserver-ltsc2022`, `2-nanoserver-ltsc2022`](https://github.com/traefik/traefik-library-image/blob/2b167d19cfb8f16c1d22d97623d132cd165040c8/v2.11/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`v2.11.66`, `2.11.66`, `v2.11`, `2.11`, `mimolette`, `v2`, `2`](https://github.com/traefik/traefik-library-image/blob/db991f5cf0d5506d467c641d139c62f419b9780b/v2.11/alpine/Dockerfile)
+-	[`v2.11.67`, `2.11.67`, `v2.11`, `2.11`, `mimolette`, `v2`, `2`](https://github.com/traefik/traefik-library-image/blob/2b167d19cfb8f16c1d22d97623d132cd165040c8/v2.11/alpine/Dockerfile)
 
 # Quick reference (cont.)
 

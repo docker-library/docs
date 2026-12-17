@@ -28,6 +28,22 @@ WARNING:
 
 ## Simple Tags
 
+-	[`1.28rc1-trixie`, `1.28-rc-trixie`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/trixie/Dockerfile)
+
+-	[`1.28rc1-bookworm`, `1.28-rc-bookworm`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/bookworm/Dockerfile)
+
+-	[`1.28rc1-alpine3.25`, `1.28-rc-alpine3.25`, `1.28rc1-alpine`, `1.28-rc-alpine`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/alpine3.25/Dockerfile)
+
+-	[`1.28rc1-alpine3.24`, `1.28-rc-alpine3.24`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/alpine3.24/Dockerfile)
+
+-	[`1.28rc1-windowsservercore-ltsc2025`, `1.28-rc-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/windowsservercore-ltsc2025/Dockerfile)
+
+-	[`1.28rc1-windowsservercore-ltsc2022`, `1.28-rc-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/windowsservercore-ltsc2022/Dockerfile)
+
+-	[`1.28rc1-nanoserver-ltsc2025`, `1.28-rc-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/nanoserver-ltsc2025/Dockerfile)
+
+-	[`1.28rc1-nanoserver-ltsc2022`, `1.28-rc-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/nanoserver-ltsc2022/Dockerfile)
+
 -	[`1.27.5-trixie`, `1.27-trixie`, `1-trixie`, `trixie`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/trixie/Dockerfile)
 
 -	[`1.27.5-bookworm`, `1.27-bookworm`, `1-bookworm`, `bookworm`](https://github.com/docker-library/golang/blob/6a281cfd65917e30ce60ab1398cf98e1e661c124/1.27/bookworm/Dockerfile)
@@ -69,6 +85,22 @@ WARNING:
 -	[`tip-20261212-alpine3.24`, `tip-alpine3.24`](https://github.com/docker-library/golang/blob/d083a218e881288d9f17afc99c6a48b445212c92/tip/alpine3.24/Dockerfile)
 
 ## Shared Tags
+
+-	`1.28rc1`, `1.28-rc`:
+
+	-	[`1.28rc1-trixie`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/trixie/Dockerfile)
+	-	[`1.28rc1-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`1.28rc1-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/windowsservercore-ltsc2022/Dockerfile)
+
+-	`1.28rc1-windowsservercore`, `1.28-rc-windowsservercore`:
+
+	-	[`1.28rc1-windowsservercore-ltsc2025`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/windowsservercore-ltsc2025/Dockerfile)
+	-	[`1.28rc1-windowsservercore-ltsc2022`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/windowsservercore-ltsc2022/Dockerfile)
+
+-	`1.28rc1-nanoserver`, `1.28-rc-nanoserver`:
+
+	-	[`1.28rc1-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/nanoserver-ltsc2025/Dockerfile)
+	-	[`1.28rc1-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/940903f21312875ba1ba0f2dc3a7d5a2c27fac32/1.28-rc/windows/nanoserver-ltsc2022/Dockerfile)
 
 -	`1.27.5`, `1.27`, `1`, `latest`:
 

@@ -26,9 +26,9 @@ WARNING:
 
 -	[`8.19.26`](https://github.com/elastic/dockerfiles/blob/22204e26db12bcbff1e065802ebee56596c4e5a9/kibana/Dockerfile)
 
--	[`9.4.10`](https://github.com/elastic/dockerfiles/blob/e4976750e5ec36dba7766f18bbc4075e09a42e35/kibana/Dockerfile)
-
 -	[`9.5.8`](https://github.com/elastic/dockerfiles/blob/271bce7b82f3e43a50c08dcb75318ff7616c4536/kibana/Dockerfile)
+
+-	[`9.6.0`](https://github.com/elastic/dockerfiles/blob/d4f36f6f680728df7b29b71962436aaf421b8d5f/kibana/Dockerfile)
 
 # Quick reference (cont.)
 
