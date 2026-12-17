@@ -72,6 +72,12 @@ The `-v /my/own/datadir:/usr/src/redmine/files` part of the command mounts the `
 
 If you'd like to be able to access the instance from the host without the container's IP, standard port mappings can be used. Just add `-p 3000:3000` to the `docker run` arguments and then access either `http://localhost:3000` or `http://host-ip:3000` in a browser.
 
+## Plugins with native extensions
+
+On startup, the entrypoint runs `bundle check` and, if needed, `bundle install`. If a plugin needs a gem that must be compiled from source, Redmine can fail to start because the image lacks the necessary build tools. `REDMINE_PLUGINS_MIGRATE` controls database migrations, not gem installation.
+
+Use your current `%%IMAGE%%` tag as the base for a custom image. Install the build tools (for example, `build-essential` on Debian or `build-base` on Alpine) and any development headers the gem requires, then install the gem during the image build. If you remove the build dependencies afterwards, keep the shared libraries the extension needs at runtime.
+
 ## Environment Variables
 
 When you start the `%%REPO%%` image, you can adjust the configuration of the instance by passing one or more environment variables on the `docker run` command line.
