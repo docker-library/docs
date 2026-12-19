@@ -24,53 +24,53 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`bookworm`, `bookworm-20261123`, `12.15`, `12`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/bookworm/oci/index.json)
+-	[`bookworm`, `bookworm-20261218`, `12.15`, `12`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/bookworm/oci/index.json)
 
--	[`bookworm-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/bookworm/backports/Dockerfile)
+-	[`bookworm-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/bookworm/backports/Dockerfile)
 
--	[`bookworm-slim`, `bookworm-20261123-slim`, `12.15-slim`, `12-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/bookworm/slim/oci/index.json)
+-	[`bookworm-slim`, `bookworm-20261218-slim`, `12.15-slim`, `12-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/bookworm/slim/oci/index.json)
 
--	[`experimental`, `experimental-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/experimental/Dockerfile)
+-	[`experimental`, `experimental-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/experimental/Dockerfile)
 
--	[`forky`, `forky-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/forky/oci/index.json)
+-	[`forky`, `forky-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/forky/oci/index.json)
 
--	[`forky-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/forky/backports/Dockerfile)
+-	[`forky-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/forky/backports/Dockerfile)
 
--	[`forky-slim`, `forky-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/forky/slim/oci/index.json)
+-	[`forky-slim`, `forky-20261218-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/forky/slim/oci/index.json)
 
--	[`oldstable`, `oldstable-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/oldstable/oci/index.json)
+-	[`oldstable`, `oldstable-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/oldstable/oci/index.json)
 
--	[`oldstable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/oldstable/backports/Dockerfile)
+-	[`oldstable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/oldstable/backports/Dockerfile)
 
--	[`oldstable-slim`, `oldstable-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/oldstable/slim/oci/index.json)
+-	[`oldstable-slim`, `oldstable-20261218-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/oldstable/slim/oci/index.json)
 
--	[`rc-buggy`, `rc-buggy-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/rc-buggy/Dockerfile)
+-	[`rc-buggy`, `rc-buggy-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/rc-buggy/Dockerfile)
 
--	[`sid`, `sid-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/sid/oci/index.json)
+-	[`sid`, `sid-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/sid/oci/index.json)
 
--	[`sid-slim`, `sid-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/sid/slim/oci/index.json)
+-	[`sid-slim`, `sid-20261218-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/sid/slim/oci/index.json)
 
--	[`stable`, `stable-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/stable/oci/index.json)
+-	[`stable`, `stable-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/stable/oci/index.json)
 
--	[`stable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/stable/backports/Dockerfile)
+-	[`stable-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/stable/backports/Dockerfile)
 
--	[`stable-slim`, `stable-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/stable/slim/oci/index.json)
+-	[`stable-slim`, `stable-20261218-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/stable/slim/oci/index.json)
 
--	[`testing`, `testing-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/testing/oci/index.json)
+-	[`testing`, `testing-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/testing/oci/index.json)
 
--	[`testing-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/testing/backports/Dockerfile)
+-	[`testing-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/testing/backports/Dockerfile)
 
--	[`testing-slim`, `testing-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/testing/slim/oci/index.json)
+-	[`testing-slim`, `testing-20261218-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/testing/slim/oci/index.json)
 
--	[`trixie`, `trixie-20261123`, `13.8`, `13`, `latest`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/trixie/oci/index.json)
+-	[`trixie`, `trixie-20261218`, `13.8`, `13`, `latest`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/trixie/oci/index.json)
 
--	[`trixie-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/trixie/backports/Dockerfile)
+-	[`trixie-backports`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/trixie/backports/Dockerfile)
 
--	[`trixie-slim`, `trixie-20261123-slim`, `13.8-slim`, `13-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/trixie/slim/oci/index.json)
+-	[`trixie-slim`, `trixie-20261218-slim`, `13.8-slim`, `13-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/trixie/slim/oci/index.json)
 
--	[`unstable`, `unstable-20261123`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/unstable/oci/index.json)
+-	[`unstable`, `unstable-20261218`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/unstable/oci/index.json)
 
--	[`unstable-slim`, `unstable-20261123-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/865e49bb5782df1fa4b4c4d8d474e3583b67bfda/unstable/slim/oci/index.json)
+-	[`unstable-slim`, `unstable-20261218-slim`](https://github.com/debuerreotype/docker-debian-artifacts/blob/487d9833dca11a746bb161bf9c7d7277a17c41b3/unstable/slim/oci/index.json)
 
 # Quick reference (cont.)
 
