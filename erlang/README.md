@@ -24,17 +24,17 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`29.2.0.0`, `29.2.0`, `29.2`, `29`, `latest`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/29/Dockerfile)
+-	[`29.2.1.0`, `29.2.1`, `29.2`, `29`, `latest`](https://github.com/erlang/docker-erlang-otp/blob/8a2769c0a58e9ad131d676784d2757f91d243984/29/Dockerfile)
 
--	[`29.2.0.0-slim`, `29.2.0-slim`, `29.2-slim`, `29-slim`, `slim`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/29/slim/Dockerfile)
+-	[`29.2.1.0-slim`, `29.2.1-slim`, `29.2-slim`, `29-slim`, `slim`](https://github.com/erlang/docker-erlang-otp/blob/8a2769c0a58e9ad131d676784d2757f91d243984/29/slim/Dockerfile)
 
--	[`29.2.0.0-alpine`, `29.2.0-alpine`, `29.2-alpine`, `29-alpine`, `alpine`](https://github.com/erlang/docker-erlang-otp/blob/a18f4e2041cffaeedc2270873647f87373e7460f/29/alpine/Dockerfile)
+-	[`29.2.1.0-alpine`, `29.2.1-alpine`, `29.2-alpine`, `29-alpine`, `alpine`](https://github.com/erlang/docker-erlang-otp/blob/8a2769c0a58e9ad131d676784d2757f91d243984/29/alpine/Dockerfile)
 
--	[`28.5.0.10`, `28.5.0`, `28.5`, `28`](https://github.com/erlang/docker-erlang-otp/blob/29b8b9025e44d6dcb3cead4ebb1d86a69e373bf3/28/Dockerfile)
+-	[`28.5.0.11`, `28.5.0`, `28.5`, `28`](https://github.com/erlang/docker-erlang-otp/blob/8a2769c0a58e9ad131d676784d2757f91d243984/28/Dockerfile)
 
--	[`28.5.0.10-slim`, `28.5.0-slim`, `28.5-slim`, `28-slim`](https://github.com/erlang/docker-erlang-otp/blob/29b8b9025e44d6dcb3cead4ebb1d86a69e373bf3/28/slim/Dockerfile)
+-	[`28.5.0.11-slim`, `28.5.0-slim`, `28.5-slim`, `28-slim`](https://github.com/erlang/docker-erlang-otp/blob/8a2769c0a58e9ad131d676784d2757f91d243984/28/slim/Dockerfile)
 
--	[`28.5.0.10-alpine`, `28.5.0-alpine`, `28.5-alpine`, `28-alpine`](https://github.com/erlang/docker-erlang-otp/blob/a18f4e2041cffaeedc2270873647f87373e7460f/28/alpine/Dockerfile)
+-	[`28.5.0.11-alpine`, `28.5.0-alpine`, `28.5-alpine`, `28-alpine`](https://github.com/erlang/docker-erlang-otp/blob/8a2769c0a58e9ad131d676784d2757f91d243984/28/alpine/Dockerfile)
 
 -	[`27.3.4.21`, `27.3.4`, `27.3`, `27`](https://github.com/erlang/docker-erlang-otp/blob/1705a6a384b10c1c26aa2c41fe58a103bba64e70/27/Dockerfile)
 

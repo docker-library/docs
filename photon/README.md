@@ -26,7 +26,7 @@ WARNING:
 
 -	[`5.0`, `5.0-20261022`, `latest`](https://github.com/vmware/photon-docker-image/blob/89b5a8247abd8dee50a411cfb319909500945357/docker/Dockerfile)
 
--	[`4.0`, `4.0-20261213`](https://github.com/vmware/photon-docker-image/blob/6be20959e906649827f5c718d5dd566295d232ae/docker/Dockerfile)
+-	[`4.0`, `4.0-20261220`](https://github.com/vmware/photon-docker-image/blob/581435b6ad771d754b361bd82997fc175f737d98/docker/Dockerfile)
 
 -	[`3.0`, `3.0-20250316`](https://github.com/vmware/photon-docker-image/blob/f848d5df815c0afe76b42a608d49df0e87af51c2/docker/Dockerfile)
 
