@@ -24,17 +24,17 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`27.0.0-alpha.0.4.0-alpine3.24`](https://github.com/nodejs/docker-node/blob/e823c16ffcba56a3f9c8600f565803722f9283a1/27/alpine3.24/Dockerfile)
+-	[`27.0.0-alpha.0.5.0-alpine3.24`](https://github.com/nodejs/docker-node/blob/bfa129e664ab93596babf2896975b562c64f682e/27/alpine3.24/Dockerfile)
 
--	[`27.0.0-alpha.0.4.0-alpine3.25`](https://github.com/nodejs/docker-node/blob/e823c16ffcba56a3f9c8600f565803722f9283a1/27/alpine3.25/Dockerfile)
+-	[`27.0.0-alpha.0.5.0-alpine3.25`](https://github.com/nodejs/docker-node/blob/bfa129e664ab93596babf2896975b562c64f682e/27/alpine3.25/Dockerfile)
 
--	[`27.0.0-alpha.0.4.0-bookworm`](https://github.com/nodejs/docker-node/blob/e823c16ffcba56a3f9c8600f565803722f9283a1/27/bookworm/Dockerfile)
+-	[`27.0.0-alpha.0.5.0-bookworm`](https://github.com/nodejs/docker-node/blob/bfa129e664ab93596babf2896975b562c64f682e/27/bookworm/Dockerfile)
 
--	[`27.0.0-alpha.0.4.0-bookworm-slim`](https://github.com/nodejs/docker-node/blob/e823c16ffcba56a3f9c8600f565803722f9283a1/27/bookworm-slim/Dockerfile)
+-	[`27.0.0-alpha.0.5.0-bookworm-slim`](https://github.com/nodejs/docker-node/blob/bfa129e664ab93596babf2896975b562c64f682e/27/bookworm-slim/Dockerfile)
 
--	[`27.0.0-alpha.0.4.0-trixie`](https://github.com/nodejs/docker-node/blob/e823c16ffcba56a3f9c8600f565803722f9283a1/27/trixie/Dockerfile)
+-	[`27.0.0-alpha.0.5.0-trixie`](https://github.com/nodejs/docker-node/blob/bfa129e664ab93596babf2896975b562c64f682e/27/trixie/Dockerfile)
 
--	[`27.0.0-alpha.0.4.0-trixie-slim`](https://github.com/nodejs/docker-node/blob/e823c16ffcba56a3f9c8600f565803722f9283a1/27/trixie-slim/Dockerfile)
+-	[`27.0.0-alpha.0.5.0-trixie-slim`](https://github.com/nodejs/docker-node/blob/bfa129e664ab93596babf2896975b562c64f682e/27/trixie-slim/Dockerfile)
 
 -	[`26-alpine3.24`, `26.15-alpine3.24`, `26.15.1-alpine3.24`, `alpine3.24`, `current-alpine3.24`, `lithium-alpine3.24`, `lts-alpine3.24`](https://github.com/nodejs/docker-node/blob/e823c16ffcba56a3f9c8600f565803722f9283a1/26/alpine3.24/Dockerfile)
 
