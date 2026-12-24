@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.4.9`, `6.4`, `latest`](https://github.com/Silverpeas/docker-silverpeas-prod/blob/64a46b9b683ab9df2387c7305d08447867373203/Dockerfile)
+-	[`6.4.10`, `6.4`, `latest`](https://github.com/Silverpeas/docker-silverpeas-prod/blob/b69d4775a0abd16c88b6e8f40eaebd1ee7c9fc0b/Dockerfile)
 
 -	[`6.3.6`, `6.3`](https://github.com/Silverpeas/docker-silverpeas-prod/blob/fb25885d1cd43172693b3acf79e9fac056a9db34/Dockerfile)
 
