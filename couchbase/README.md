@@ -24,7 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.0.4`, `enterprise`, `enterprise-8.0.4`, `latest`](https://github.com/couchbase/docker/blob/9a53f4a7ac9bfa2013d87f0dc556ac0f759690a3/enterprise/couchbase-server/8.0.4/Dockerfile)
+-	[`8.0.5`, `enterprise`, `enterprise-8.0.5`, `latest`](https://github.com/couchbase/docker/blob/fe8c013dbd7b66dcf365943908f82f618fdbf314/enterprise/couchbase-server/8.0.5/Dockerfile)
+
+-	[`8.0.4`, `enterprise-8.0.4`](https://github.com/couchbase/docker/blob/9a53f4a7ac9bfa2013d87f0dc556ac0f759690a3/enterprise/couchbase-server/8.0.4/Dockerfile)
 
 -	[`8.0.3`, `enterprise-8.0.3`](https://github.com/couchbase/docker/blob/ae41ba51eb0e4a6e520b1bcc9894e245cda10c91/enterprise/couchbase-server/8.0.3/Dockerfile)
 
@@ -57,6 +59,8 @@ WARNING:
 -	[`7.6.2`, `enterprise-7.6.2`](https://github.com/couchbase/docker/blob/fe936161b5fd6aa255c18e212dcf19a2d849d1ec/enterprise/couchbase-server/7.6.2/Dockerfile)
 
 -	[`community-7.6.2`](https://github.com/couchbase/docker/blob/fe936161b5fd6aa255c18e212dcf19a2d849d1ec/community/couchbase-server/7.6.2/Dockerfile)
+
+-	[`7.6.14`, `enterprise-7.6.14`](https://github.com/couchbase/docker/blob/9253e4c90c500265d19867be0f96710f8f67251f/enterprise/couchbase-server/7.6.14/Dockerfile)
 
 -	[`7.6.13`, `enterprise-7.6.13`](https://github.com/couchbase/docker/blob/2e836a916a76887ce88402226f29b738720fbe36/enterprise/couchbase-server/7.6.13/Dockerfile)
 

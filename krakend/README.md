@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`3.0.7`, `3.0`, `3`, `latest`](https://github.com/krakend/docker-library/blob/58c6555076a8ed300dbface20a45670bb4b98bca/3.0.7/Dockerfile)
+-	[`3.0.8`, `3.0`, `3`, `latest`](https://github.com/krakend/docker-library/blob/31d2f85792b59ea6076446d74000b1f95afe6ef6/3.0.8/Dockerfile)
 
 # Quick reference (cont.)
 

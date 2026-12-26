@@ -24,19 +24,19 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`9.1.0`, `9.1`, `latest`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/9.1/Dockerfile)
+-	[`9.1.2`, `9.1`, `latest`](https://github.com/RocketChat/Docker.Official.Image/blob/e45aa100e1a66329c44de15f3061f0f6255e2d4a/9.1/Dockerfile)
 
--	[`9.0.1`, `9.0`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/9.0/Dockerfile)
+-	[`9.0.2`, `9.0`](https://github.com/RocketChat/Docker.Official.Image/blob/e45aa100e1a66329c44de15f3061f0f6255e2d4a/9.0/Dockerfile)
 
--	[`8.9.2`, `8.9`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.9/Dockerfile)
+-	[`8.9.3`, `8.9`](https://github.com/RocketChat/Docker.Official.Image/blob/e45aa100e1a66329c44de15f3061f0f6255e2d4a/8.9/Dockerfile)
 
--	[`8.8.3`, `8.8`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.8/Dockerfile)
+-	[`8.8.4`, `8.8`](https://github.com/RocketChat/Docker.Official.Image/blob/e45aa100e1a66329c44de15f3061f0f6255e2d4a/8.8/Dockerfile)
 
--	[`8.7.3`, `8.7`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.7/Dockerfile)
+-	[`8.7.4`, `8.7`](https://github.com/RocketChat/Docker.Official.Image/blob/e45aa100e1a66329c44de15f3061f0f6255e2d4a/8.7/Dockerfile)
 
--	[`8.6.5`, `8.6`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.6/Dockerfile)
+-	[`8.6.6`, `8.6`](https://github.com/RocketChat/Docker.Official.Image/blob/e45aa100e1a66329c44de15f3061f0f6255e2d4a/8.6/Dockerfile)
 
--	[`8.5.6`, `8.5`](https://github.com/RocketChat/Docker.Official.Image/blob/4c890299df24e96f301a4bb2ffbd0a536e575194/8.5/Dockerfile)
+-	[`8.5.7`, `8.5`](https://github.com/RocketChat/Docker.Official.Image/blob/e45aa100e1a66329c44de15f3061f0f6255e2d4a/8.5/Dockerfile)
 
 # Quick reference (cont.)
 

@@ -44,6 +44,18 @@ WARNING:
 
 -	[`7.4.9-jdk25-base`, `7.4-jdk25-base`, `7.4.9-jdk25-temurin-base`, `7.4-jdk25-temurin-base`, `7-jdk25-base`, `7-jdk25-temurin-base`, `7.4.9-base`, `7.4-base`, `7-base`, `base`](https://github.com/Lightstreamer/Docker/blob/f30e047971532b8eaa274f169b239b05c3dc09af/7.4/jdk25-base/Dockerfile)
 
+-	[`8.0.0-alpha1-jdk17`, `8.0.0-alpha1-jdk17-temurin`](https://github.com/Lightstreamer/Docker/blob/759da3e4321d090a97a4c56939d5540f6331ebae/8.0/jdk17/Dockerfile)
+
+-	[`8.0.0-alpha1-jdk17-base`, `8.0.0-alpha1-jdk17-temurin-base`](https://github.com/Lightstreamer/Docker/blob/759da3e4321d090a97a4c56939d5540f6331ebae/8.0/jdk17-base/Dockerfile)
+
+-	[`8.0.0-alpha1-jdk21`, `8.0.0-alpha1-jdk21-temurin`](https://github.com/Lightstreamer/Docker/blob/759da3e4321d090a97a4c56939d5540f6331ebae/8.0/jdk21/Dockerfile)
+
+-	[`8.0.0-alpha1-jdk21-base`, `8.0.0-alpha1-jdk21-temurin-base`](https://github.com/Lightstreamer/Docker/blob/759da3e4321d090a97a4c56939d5540f6331ebae/8.0/jdk21-base/Dockerfile)
+
+-	[`8.0.0-alpha1-jdk25`, `8.0.0-alpha1-jdk25-temurin`, `8.0.0-alpha1`](https://github.com/Lightstreamer/Docker/blob/759da3e4321d090a97a4c56939d5540f6331ebae/8.0/jdk25/Dockerfile)
+
+-	[`8.0.0-alpha1-jdk25-base`, `8.0.0-alpha1-jdk25-temurin-base`, `8.0.0-alpha1-base`](https://github.com/Lightstreamer/Docker/blob/759da3e4321d090a97a4c56939d5540f6331ebae/8.0/jdk25-base/Dockerfile)
+
 # Quick reference (cont.)
 
 -	**Where to file issues**:  

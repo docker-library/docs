@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`6.3.2`, `6`, `latest`, `6.3.2-standalone`, `6-standalone`, `standalone`](https://github.com/TimWolla/docker-adminer/blob/272d10ed1d066e82e38ad642ffc4191f87363186/6/Dockerfile)
+-	[`6.3.4`, `6`, `latest`, `6.3.4-standalone`, `6-standalone`, `standalone`](https://github.com/TimWolla/docker-adminer/blob/950dac9afc6c251fae6f2f3e7657f3e10a180f5f/6/Dockerfile)
 
--	[`6.3.2-fastcgi`, `6-fastcgi`, `fastcgi`](https://github.com/TimWolla/docker-adminer/blob/272d10ed1d066e82e38ad642ffc4191f87363186/6/fastcgi/Dockerfile)
+-	[`6.3.4-fastcgi`, `6-fastcgi`, `fastcgi`](https://github.com/TimWolla/docker-adminer/blob/950dac9afc6c251fae6f2f3e7657f3e10a180f5f/6/fastcgi/Dockerfile)
 
 -	[`5.5.1`, `5`, `5.5.1-standalone`, `5-standalone`](https://github.com/TimWolla/docker-adminer/blob/5f14885ec2f8ad8b2a5b94b42017cced5cae3e45/5/Dockerfile)
 

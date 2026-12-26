@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`2026.2-u5`, `2026.2`, `11.1.5`, `11.1`, `latest`](https://github.com/bonitasoft/bonita-distrib/blob/4993b46b5b699ab82b34f49c9cec6374b6126e99/docker/Dockerfile)
+-	[`2026.2-u6`, `2026.2`, `11.1.6`, `11.1`, `latest`](https://github.com/bonitasoft/bonita-distrib/blob/046ecb2037e83de30d3d33a8c4ad48c402c2025e/docker/Dockerfile)
 
 # Quick reference (cont.)
 
@@ -279,7 +279,7 @@ This optional environment variable is used to enable/disable the [Java Security 
 
 The logger can be configured by mounting a volume on folder `/opt/bonita/conf/logs` containing the configuration files.
 
-the volume must contain the 2 files [log4j2-loggers.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.5/tomcat-resources/tomcat-distrib-for-bonita/src/main/resources/tomcat/server/conf/log4j2-loggers.xml) and [log4j2-appenders.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.5/docker/files/log4j2/log4j2-appenders.xml)
+the volume must contain the 2 files [log4j2-loggers.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.6/tomcat-resources/tomcat-distrib-for-bonita/src/main/resources/tomcat/server/conf/log4j2-loggers.xml) and [log4j2-appenders.xml](https://raw.githubusercontent.com/bonitasoft/bonita-distrib/11.1.6/docker/files/log4j2/log4j2-appenders.xml)
 
 Any change made to one of this 2 files is automatically hot-reloaded and taken into account immediately.
 
@@ -373,7 +373,7 @@ For updating from a version before 7.10.0, please refer to the [documentation](h
 -	Launch the new container pointing towards the copy of the database.
 
 	```console
-	$ docker run --name=bonita --link mydbpostgres:postgres -e "DB_NAME=newbonitadb" -e "DB_USER=newbonitauser" -e "DB_PASS=newbonitapass" -d -p 8081:8080 bonita:2026.2-u5
+	$ docker run --name=bonita --link mydbpostgres:postgres -e "DB_NAME=newbonitadb" -e "DB_USER=newbonitauser" -e "DB_PASS=newbonitapass" -d -p 8081:8080 bonita:2026.2-u6
 	```
 
 For more details regarding Bonita update and for version before 7.10.0, see the [documentation](https://documentation.ofelia.com/bonita/latest/version-update/update-overview).

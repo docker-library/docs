@@ -26,15 +26,15 @@ WARNING:
 
 -	[`4.1.2-apache`, `4.1-apache`, `4-apache`, `apache`, `4.1.2`, `4.1`, `4`, `latest`](https://github.com/monicahq/docker/blob/7ffc74385e243e2dac4d7013a3240c0ae1229f05/4/apache/Dockerfile)
 
--	[`4.1.2-fpm`, `4.1-fpm`, `4-fpm`, `fpm`](https://github.com/monicahq/docker/blob/7ffc74385e243e2dac4d7013a3240c0ae1229f05/4/fpm/Dockerfile)
-
 -	[`4.1.2-fpm-alpine`, `4.1-fpm-alpine`, `4-fpm-alpine`, `fpm-alpine`](https://github.com/monicahq/docker/blob/7ffc74385e243e2dac4d7013a3240c0ae1229f05/4/fpm-alpine/Dockerfile)
 
--	[`6.0.0-preview.2-apache-trixie`, `6.0.0-preview.2-apache`, `6.0.0-apache-trixie`, `6.0.0-apache`, `6.0-apache-trixie`, `6.0-apache`, `6-apache-trixie`, `6-apache`](https://github.com/monicahq/docker/blob/aaaeb90e204caac2faeb46b595fc6e96eba03b24/6/apache/Dockerfile)
+-	[`4.1.2-fpm`, `4.1-fpm`, `4-fpm`, `fpm`](https://github.com/monicahq/docker/blob/7ffc74385e243e2dac4d7013a3240c0ae1229f05/4/fpm/Dockerfile)
 
--	[`6.0.0-preview.2-fpm-trixie`, `6.0.0-preview.2-fpm`, `6.0.0-fpm-trixie`, `6.0.0-fpm`, `6.0-fpm-trixie`, `6.0-fpm`, `6-fpm-trixie`, `6-fpm`](https://github.com/monicahq/docker/blob/aaaeb90e204caac2faeb46b595fc6e96eba03b24/6/fpm/Dockerfile)
+-	[`6.0.0-preview.3-apache-trixie`, `6.0.0-preview.3-apache`, `6.0.0-apache-trixie`, `6.0.0-apache`, `6.0-apache-trixie`, `6.0-apache`, `6-apache-trixie`, `6-apache`](https://github.com/monicahq/docker/blob/4a70b006e4f217464ca85272892c5aab4720a7dd/6/apache/Dockerfile)
 
--	[`6.0.0-preview.2-fpm-alpine3.25`, `6.0.0-preview.2-fpm-alpine`, `6.0.0-fpm-alpine3.25`, `6.0.0-fpm-alpine`, `6.0-fpm-alpine3.25`, `6.0-fpm-alpine`, `6-fpm-alpine3.25`, `6-fpm-alpine`](https://github.com/monicahq/docker/blob/aaaeb90e204caac2faeb46b595fc6e96eba03b24/6/fpm-alpine/Dockerfile)
+-	[`6.0.0-preview.3-fpm-alpine3.25`, `6.0.0-preview.3-fpm-alpine`, `6.0.0-fpm-alpine3.25`, `6.0.0-fpm-alpine`, `6.0-fpm-alpine3.25`, `6.0-fpm-alpine`, `6-fpm-alpine3.25`, `6-fpm-alpine`](https://github.com/monicahq/docker/blob/4a70b006e4f217464ca85272892c5aab4720a7dd/6/fpm-alpine/Dockerfile)
+
+-	[`6.0.0-preview.3-fpm-trixie`, `6.0.0-preview.3-fpm`, `6.0.0-fpm-trixie`, `6.0.0-fpm`, `6.0-fpm-trixie`, `6.0-fpm`, `6-fpm-trixie`, `6-fpm`](https://github.com/monicahq/docker/blob/4a70b006e4f217464ca85272892c5aab4720a7dd/6/fpm/Dockerfile)
 
 # Quick reference (cont.)
 

@@ -24,9 +24,9 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.19.26`](https://github.com/elastic/dockerfiles/blob/22204e26db12bcbff1e065802ebee56596c4e5a9/logstash/Dockerfile)
+-	[`8.19.27`](https://github.com/elastic/dockerfiles/blob/6704cf9e6bf3ab08101be5324a13a0f6f206d62b/logstash/Dockerfile)
 
--	[`9.5.8`](https://github.com/elastic/dockerfiles/blob/271bce7b82f3e43a50c08dcb75318ff7616c4536/logstash/Dockerfile)
+-	[`9.5.9`](https://github.com/elastic/dockerfiles/blob/1c60eebad97de02c8caee2adf52f11437cc7bdca/logstash/Dockerfile)
 
 -	[`9.6.0`](https://github.com/elastic/dockerfiles/blob/d4f36f6f680728df7b29b71962436aaf421b8d5f/logstash/Dockerfile)
 
