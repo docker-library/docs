@@ -24,11 +24,11 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`4.4.2`, `4.4`, `4`, `latest`](https://github.com/docker-library/rabbitmq/blob/ebf69541c5249b3be3f86cb68623513ca8bd995b/4.4/ubuntu/Dockerfile)
+-	[`4.4.2`, `4.4`, `4`, `latest`](https://github.com/docker-library/rabbitmq/blob/7a790d0354c8249ceaafed917583733844b26bc0/4.4/ubuntu/Dockerfile)
 
 -	[`4.4.2-management`, `4.4-management`, `4-management`, `management`](https://github.com/docker-library/rabbitmq/blob/4ad287295317ea1d9a577396fa28466a1bbf3430/4.4/ubuntu/management/Dockerfile)
 
--	[`4.4.2-alpine`, `4.4-alpine`, `4-alpine`, `alpine`](https://github.com/docker-library/rabbitmq/blob/ebf69541c5249b3be3f86cb68623513ca8bd995b/4.4/alpine/Dockerfile)
+-	[`4.4.2-alpine`, `4.4-alpine`, `4-alpine`, `alpine`](https://github.com/docker-library/rabbitmq/blob/7a790d0354c8249ceaafed917583733844b26bc0/4.4/alpine/Dockerfile)
 
 -	[`4.4.2-management-alpine`, `4.4-management-alpine`, `4-management-alpine`, `management-alpine`](https://github.com/docker-library/rabbitmq/blob/4ad287295317ea1d9a577396fa28466a1bbf3430/4.4/alpine/management/Dockerfile)
 

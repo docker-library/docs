@@ -76,13 +76,13 @@ WARNING:
 
 -	[`1.26.12-nanoserver-ltsc2022`, `1.26-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/nanoserver-ltsc2022/Dockerfile)
 
--	[`tip-20261212-trixie`, `tip-trixie`](https://github.com/docker-library/golang/blob/d083a218e881288d9f17afc99c6a48b445212c92/tip/trixie/Dockerfile)
+-	[`tip-20261225-trixie`, `tip-trixie`](https://github.com/docker-library/golang/blob/ea55a254ca386df9c9fb48f395ae3ae6888d1c87/tip/trixie/Dockerfile)
 
--	[`tip-20261212-bookworm`, `tip-bookworm`](https://github.com/docker-library/golang/blob/d083a218e881288d9f17afc99c6a48b445212c92/tip/bookworm/Dockerfile)
+-	[`tip-20261225-bookworm`, `tip-bookworm`](https://github.com/docker-library/golang/blob/ea55a254ca386df9c9fb48f395ae3ae6888d1c87/tip/bookworm/Dockerfile)
 
--	[`tip-20261212-alpine3.25`, `tip-alpine3.25`, `tip-20261212-alpine`, `tip-alpine`](https://github.com/docker-library/golang/blob/d083a218e881288d9f17afc99c6a48b445212c92/tip/alpine3.25/Dockerfile)
+-	[`tip-20261225-alpine3.25`, `tip-alpine3.25`, `tip-20261225-alpine`, `tip-alpine`](https://github.com/docker-library/golang/blob/ea55a254ca386df9c9fb48f395ae3ae6888d1c87/tip/alpine3.25/Dockerfile)
 
--	[`tip-20261212-alpine3.24`, `tip-alpine3.24`](https://github.com/docker-library/golang/blob/d083a218e881288d9f17afc99c6a48b445212c92/tip/alpine3.24/Dockerfile)
+-	[`tip-20261225-alpine3.24`, `tip-alpine3.24`](https://github.com/docker-library/golang/blob/ea55a254ca386df9c9fb48f395ae3ae6888d1c87/tip/alpine3.24/Dockerfile)
 
 ## Shared Tags
 
@@ -134,9 +134,9 @@ WARNING:
 	-	[`1.26.12-nanoserver-ltsc2025`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/nanoserver-ltsc2025/Dockerfile)
 	-	[`1.26.12-nanoserver-ltsc2022`](https://github.com/docker-library/golang/blob/48a094b4d0fdcaec4e1333870d450c60f09773bb/1.26/windows/nanoserver-ltsc2022/Dockerfile)
 
--	`tip-20261212`, `tip`:
+-	`tip-20261225`, `tip`:
 
-	-	[`tip-20261212-trixie`](https://github.com/docker-library/golang/blob/d083a218e881288d9f17afc99c6a48b445212c92/tip/trixie/Dockerfile)
+	-	[`tip-20261225-trixie`](https://github.com/docker-library/golang/blob/ea55a254ca386df9c9fb48f395ae3ae6888d1c87/tip/trixie/Dockerfile)
 
 # Quick reference (cont.)
 
