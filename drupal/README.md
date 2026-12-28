@@ -84,30 +84,6 @@ WARNING:
 
 -	[`11.4.15-php8.4-fpm-alpine3.24`, `11.4-php8.4-fpm-alpine3.24`](https://github.com/docker-library/drupal/blob/366e09b063d9e1f9a3337868562d84402374c622/11.4/php8.4/fpm-alpine3.24/Dockerfile)
 
--	[`10.6.24-php8.4-apache-trixie`, `10.6-php8.4-apache-trixie`, `10-php8.4-apache-trixie`, `10.6.24-php8.4-apache`, `10.6-php8.4-apache`, `10-php8.4-apache`, `10.6.24-php8.4`, `10.6-php8.4`, `10-php8.4`, `10.6.24-apache-trixie`, `10.6-apache-trixie`, `10-apache-trixie`, `10.6.24-apache`, `10.6-apache`, `10-apache`, `10.6.24`, `10.6`, `10`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.4/apache-trixie/Dockerfile)
-
--	[`10.6.24-php8.4-fpm-trixie`, `10.6-php8.4-fpm-trixie`, `10-php8.4-fpm-trixie`, `10.6.24-php8.4-fpm`, `10.6-php8.4-fpm`, `10-php8.4-fpm`, `10.6.24-fpm-trixie`, `10.6-fpm-trixie`, `10-fpm-trixie`, `10.6.24-fpm`, `10.6-fpm`, `10-fpm`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.4/fpm-trixie/Dockerfile)
-
--	[`10.6.24-php8.4-apache-bookworm`, `10.6-php8.4-apache-bookworm`, `10-php8.4-apache-bookworm`, `10.6.24-apache-bookworm`, `10.6-apache-bookworm`, `10-apache-bookworm`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.4/apache-bookworm/Dockerfile)
-
--	[`10.6.24-php8.4-fpm-bookworm`, `10.6-php8.4-fpm-bookworm`, `10-php8.4-fpm-bookworm`, `10.6.24-fpm-bookworm`, `10.6-fpm-bookworm`, `10-fpm-bookworm`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.4/fpm-bookworm/Dockerfile)
-
--	[`10.6.24-php8.4-fpm-alpine3.25`, `10.6-php8.4-fpm-alpine3.25`, `10-php8.4-fpm-alpine3.25`, `10.6.24-php8.4-fpm-alpine`, `10.6-php8.4-fpm-alpine`, `10-php8.4-fpm-alpine`, `10.6.24-fpm-alpine3.25`, `10.6-fpm-alpine3.25`, `10-fpm-alpine3.25`, `10.6.24-fpm-alpine`, `10.6-fpm-alpine`, `10-fpm-alpine`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.4/fpm-alpine3.25/Dockerfile)
-
--	[`10.6.24-php8.4-fpm-alpine3.24`, `10.6-php8.4-fpm-alpine3.24`, `10-php8.4-fpm-alpine3.24`, `10.6.24-fpm-alpine3.24`, `10.6-fpm-alpine3.24`, `10-fpm-alpine3.24`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.4/fpm-alpine3.24/Dockerfile)
-
--	[`10.6.24-php8.3-apache-trixie`, `10.6-php8.3-apache-trixie`, `10-php8.3-apache-trixie`, `10.6.24-php8.3-apache`, `10.6-php8.3-apache`, `10-php8.3-apache`, `10.6.24-php8.3`, `10.6-php8.3`, `10-php8.3`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.3/apache-trixie/Dockerfile)
-
--	[`10.6.24-php8.3-fpm-trixie`, `10.6-php8.3-fpm-trixie`, `10-php8.3-fpm-trixie`, `10.6.24-php8.3-fpm`, `10.6-php8.3-fpm`, `10-php8.3-fpm`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.3/fpm-trixie/Dockerfile)
-
--	[`10.6.24-php8.3-apache-bookworm`, `10.6-php8.3-apache-bookworm`, `10-php8.3-apache-bookworm`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.3/apache-bookworm/Dockerfile)
-
--	[`10.6.24-php8.3-fpm-bookworm`, `10.6-php8.3-fpm-bookworm`, `10-php8.3-fpm-bookworm`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.3/fpm-bookworm/Dockerfile)
-
--	[`10.6.24-php8.3-fpm-alpine3.25`, `10.6-php8.3-fpm-alpine3.25`, `10-php8.3-fpm-alpine3.25`, `10.6.24-php8.3-fpm-alpine`, `10.6-php8.3-fpm-alpine`, `10-php8.3-fpm-alpine`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.3/fpm-alpine3.25/Dockerfile)
-
--	[`10.6.24-php8.3-fpm-alpine3.24`, `10.6-php8.3-fpm-alpine3.24`, `10-php8.3-fpm-alpine3.24`](https://github.com/docker-library/drupal/blob/adef6934a9c5695ed658cbed4caa6b9b96c3a394/10.6/php8.3/fpm-alpine3.24/Dockerfile)
-
 # Quick reference (cont.)
 
 -	**Where to file issues**:  

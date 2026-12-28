@@ -24,7 +24,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`devel-20261211`, `devel`, `devel-20261211-alpine3.25`, `devel-alpine3.25`](https://github.com/tianon/docker-bash/blob/d5e5a8f10fe0cf5a7a9ada73f1941b5a8dd6b2f9/devel/Dockerfile)
+-	[`devel-20261221`, `devel`, `devel-20261221-alpine3.25`, `devel-alpine3.25`](https://github.com/tianon/docker-bash/blob/c6c7160ecf67ea42fbe9b28bd1af501b81cc0f8c/devel/Dockerfile)
 
 -	[`5.3.20`, `5.3`, `5`, `latest`, `5.3.20-alpine3.25`, `5.3-alpine3.25`, `5-alpine3.25`, `alpine3.25`](https://github.com/tianon/docker-bash/blob/75d2f311769db440fb27216d2f779825c46c4e87/5.3/Dockerfile)
 
