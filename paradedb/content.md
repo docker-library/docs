@@ -47,24 +47,24 @@ When you're ready to deploy, get started on [ParadeDB Cloud](https://www.paraded
 
 [ParadeDB](https://paradedb.com) upgrades Postgres with a custom index for fast full-text and vector search, BM25 scoring, filters, facets, aggregations, and joins. Built as a Postgres extension, it keeps your application data and search engine in one database with standard SQL and ACID transactions.
 
-- [x] [Full-Text Search](https://www.paradedb.com/docs/concepts/full-text/overview)
-	- [x] [BM25 Scoring](https://www.paradedb.com/docs/reference/full-text/score)
-	- [x] [Top K](https://www.paradedb.com/docs/reference/filtering-and-sorting/top-k)
-	- [x] [Highlighting](https://www.paradedb.com/docs/reference/full-text/highlight)
-	- [x] [Tokenizers & Token Filters](https://www.paradedb.com/docs/reference/tokenizers/overview)
-- [x] [Vector Search](https://www.paradedb.com/docs/concepts/vector/overview)
-	- [x] [Filtered Vector Search](https://www.paradedb.com/docs/reference/vector/querying#filtered-nearest-neighbors)
-	- [x] [Distance Metrics](https://www.paradedb.com/docs/reference/vector/querying#distance-operators)
-	- [x] [Recall Tuning](https://www.paradedb.com/docs/reference/vector/tuning)
-	- [x] [Quantization](https://www.paradedb.com/docs/reference/indexing/field-types/vector#param-quantization)
-	- [x] [pgvector Compatibility](https://www.paradedb.com/docs/reference/indexing/field-types/vector#compatibility-with-pgvector-types)
-- [x] [Hybrid Search](https://www.paradedb.com/docs/reference/hybrid/overview)
-- [x] [Filtering](https://www.paradedb.com/docs/reference/filtering-and-sorting/filtering/overview)
-- [x] [Aggregates](https://www.paradedb.com/docs/reference/aggregates/overview)
-	- [x] [Columnar Storage](https://www.paradedb.com/docs/reference/indexing/columnar)
-	- [x] [Bucket & Metrics](https://www.paradedb.com/docs/reference/aggregates/overview)
-	- [x] [Facets](https://www.paradedb.com/docs/reference/aggregates/facets)
-- [x] [JOINs](https://www.paradedb.com/docs/reference/joins/overview)
+-	[x] [Full-Text Search](https://www.paradedb.com/docs/concepts/full-text/overview)
+	-	[x] [BM25 Scoring](https://www.paradedb.com/docs/reference/full-text/score)
+	-	[x] [Top K](https://www.paradedb.com/docs/reference/filtering-and-sorting/top-k)
+	-	[x] [Highlighting](https://www.paradedb.com/docs/reference/full-text/highlight)
+	-	[x] [Tokenizers & Token Filters](https://www.paradedb.com/docs/reference/tokenizers/overview)
+-	[x] [Vector Search](https://www.paradedb.com/docs/concepts/vector/overview)
+	-	[x] [Filtered Vector Search](https://www.paradedb.com/docs/reference/vector/querying#filtered-nearest-neighbors)
+	-	[x] [Distance Metrics](https://www.paradedb.com/docs/reference/vector/querying#distance-operators)
+	-	[x] [Recall Tuning](https://www.paradedb.com/docs/reference/vector/tuning)
+	-	[x] [Quantization](https://www.paradedb.com/docs/reference/indexing/field-types/vector#param-quantization)
+	-	[x] [pgvector Compatibility](https://www.paradedb.com/docs/reference/indexing/field-types/vector#compatibility-with-pgvector-types)
+-	[x] [Hybrid Search](https://www.paradedb.com/docs/reference/hybrid/overview)
+-	[x] [Filtering](https://www.paradedb.com/docs/reference/filtering-and-sorting/filtering/overview)
+-	[x] [Aggregates](https://www.paradedb.com/docs/reference/aggregates/overview)
+	-	[x] [Columnar Storage](https://www.paradedb.com/docs/reference/indexing/columnar)
+	-	[x] [Bucket & Metrics](https://www.paradedb.com/docs/reference/aggregates/overview)
+	-	[x] [Facets](https://www.paradedb.com/docs/reference/aggregates/facets)
+-	[x] [JOINs](https://www.paradedb.com/docs/reference/joins/overview)
 
 Star and watch the [ParadeDB repository](https://github.com/paradedb/paradedb) to follow along. See our [current projects](https://github.com/paradedb/paradedb/projects?query=is%3Aopen) and [long-term roadmap](https://www.paradedb.com/docs/project/roadmap).
 
@@ -72,9 +72,9 @@ Star and watch the [ParadeDB repository](https://github.com/paradedb/paradedb) t
 
 ParadeDB integrates battle-tested Rust libraries for search and analytics inside Postgres, contributing upstream whenever possible. Our primary dependencies are:
 
-- [pgrx](https://github.com/pgcentralfoundation/pgrx) — bridges Postgres and Rust
-- [Tantivy](https://github.com/quickwit-oss/tantivy) — powers full-text and vector search
-- [Apache DataFusion](https://github.com/apache/datafusion) — handles OLAP processing
+-	[pgrx](https://github.com/pgcentralfoundation/pgrx) — bridges Postgres and Rust
+-	[Tantivy](https://github.com/quickwit-oss/tantivy) — powers full-text and vector search
+-	[Apache DataFusion](https://github.com/apache/datafusion) — handles OLAP processing
 
 For a deeper dive, see our [architecture docs](https://www.paradedb.com/docs/concepts/architecture) or [CMU Database Group talk](https://db.cs.cmu.edu/events/building-blocks-paradedb-philippe-noel/).
 
@@ -84,33 +84,33 @@ ParadeDB integrates with the tools you already use, with more on the way.
 
 ### ORMs & Frameworks
 
-- [Drizzle](https://github.com/paradedb/drizzle-paradedb)
-- [Django](https://github.com/paradedb/django-paradedb)
-- [SQLAlchemy](https://github.com/paradedb/sqlalchemy-paradedb)
-- [Rails](https://github.com/paradedb/rails-paradedb)
-- [EF Core](https://github.com/paradedb/efcore-paradedb)
-- More coming (Prisma, and others)
+-	[Drizzle](https://github.com/paradedb/drizzle-paradedb)
+-	[Django](https://github.com/paradedb/django-paradedb)
+-	[SQLAlchemy](https://github.com/paradedb/sqlalchemy-paradedb)
+-	[Rails](https://github.com/paradedb/rails-paradedb)
+-	[EF Core](https://github.com/paradedb/efcore-paradedb)
+-	More coming (Prisma, and others)
 
 ### AI Agents
 
-- [Agent Skills](https://github.com/paradedb/agent-skills)
-- [MCP Integration](https://www.paradedb.com/docs/start/ai-agents)
-- [Cursor Plugin](https://cursor.com/marketplace/parade-db)
+-	[Agent Skills](https://github.com/paradedb/agent-skills)
+-	[MCP Integration](https://www.paradedb.com/docs/start/ai-agents)
+-	[Cursor Plugin](https://cursor.com/marketplace/parade-db)
 
 ### PaaS Providers
 
-- [Railway](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/railway)
-- [Render](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/render)
-- [Fly.io](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/fly)
-- [Dokku](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/dokku)
-- [DigitalOcean](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/digitalocean)
+-	[Railway](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/railway)
+-	[Render](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/render)
+-	[Fly.io](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/fly)
+-	[Dokku](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/dokku)
+-	[DigitalOcean](https://www.paradedb.com/docs/operate/deploy/cloud-platforms/digitalocean)
 
 ## Community & Support
 
-- [Slack](https://paradedb.com/slack) — ask questions, share what you're building
-- [GitHub Discussions](https://github.com/paradedb/paradedb/discussions) — longer-form Q&A
-- [GitHub Issues](https://github.com/paradedb/paradedb/issues/new/choose) — bug reports and feature requests
-- [Email](mailto:sales@paradedb.com) — enterprise support and commercial licensing
+-	[Slack](https://paradedb.com/slack) — ask questions, share what you're building
+-	[GitHub Discussions](https://github.com/paradedb/paradedb/discussions) — longer-form Q&A
+-	[GitHub Issues](https://github.com/paradedb/paradedb/issues/new/choose) — bug reports and feature requests
+-	[Email](mailto:sales@paradedb.com) — enterprise support and commercial licensing
 
 ## Contributing
 
