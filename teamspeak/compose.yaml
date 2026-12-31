@@ -4,17 +4,15 @@ services:
     restart: always
     ports:
       - 9987:9987/udp
-      - 10011:10011
       - 30033:30033
     environment:
-      TS3SERVER_DB_PLUGIN: ts3db_mariadb
-      TS3SERVER_DB_SQLCREATEPATH: create_mariadb
-      TS3SERVER_DB_HOST: db
-      TS3SERVER_DB_USER: root
-      TS3SERVER_DB_PASSWORD: example
-      TS3SERVER_DB_NAME: teamspeak
-      TS3SERVER_DB_WAITUNTILREADY: 30
-      TS3SERVER_LICENSE: accept
+      TSSERVER_DATABASE_PLUGIN: mariadb
+      TSSERVER_DATABASE_HOST: db
+      TSSERVER_DATABASE_USERNAME: root
+      TSSERVER_DATABASE_PASSWORD: example
+      TSSERVER_DATABASE_NAME: teamspeak
+      TSSERVER_DATABASE_TIMEOUT: 30
+      TSSERVER_LICENSE_ACCEPTED: accept
   db:
     image: mariadb
     restart: always
