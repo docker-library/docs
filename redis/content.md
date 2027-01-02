@@ -30,11 +30,15 @@ $ docker run --name some-redis -d %%IMAGE%%
 
 ## Start with persistent storage
 
+Redis takes snapshots by default. To keep them when you replace the container, mount a [named volume](https://docs.docker.com/engine/storage/volumes/) at `/data`:
+
 ```console
-$ docker run --name some-redis -d %%IMAGE%% redis-server --save 60 1 --loglevel warning
+$ docker run --name some-redis -v redis-data:/data -d %%IMAGE%% redis-server --save 60 1 --loglevel warning
 ```
 
-There are several different persistence strategies to choose from. This one will save a snapshot of the DB every 60 seconds if at least 1 write operation was performed (it will also lead to more logs, so the `loglevel` option may be desirable). If persistence is enabled, data is stored in the `VOLUME /data`, which can be used with `--volumes-from some-volume-container` or `-v /docker/host/dir:/data` (see [docs.docker volumes](https://docs.docker.com/engine/tutorials/dockervolumes/)).
+Docker creates the `redis-data` volume if it doesn't exist. Mount the same volume at `/data` in the replacement container so Redis can load the last saved snapshot.
+
+The `--save 60 1` option changes the snapshot schedule: Redis saves a snapshot after at least 60 seconds if at least one key has changed. It does not create a Docker volume.
 
 For more about Redis persistence, see [the official Redis documentation](https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/).
 
@@ -60,7 +64,7 @@ $ docker run -it --network some-network --rm %%IMAGE%% redis-cli -h some-redis
 
 ## Additionally, if you want to use your own redis.conf ...
 
-You can create your own Dockerfile that adds a redis.conf from the context into /data/, like so.
+You can copy `redis.conf` from the build context to `/usr/local/etc/redis/redis.conf` in your own Dockerfile:
 
 ```dockerfile
 FROM %%IMAGE%%
