@@ -14,6 +14,8 @@ WARNING:
 
 -->
 
+**Note:** this is the "per-architecture" repository for the `arm32v5` builds of [the `kibana` official image](https://hub.docker.com/_/kibana) -- for more information, see ["Architectures other than amd64?" in the official images documentation](https://github.com/docker-library/official-images#architectures-other-than-amd64) and ["An image's source changed in Git, now what?" in the official images FAQ](https://github.com/docker-library/faq#an-images-source-changed-in-git-now-what).
+
 # Quick reference
 
 -	**Maintained by**:  
@@ -24,11 +26,7 @@ WARNING:
 
 # Supported tags and respective `Dockerfile` links
 
--	[`8.19.27`](https://github.com/elastic/dockerfiles/blob/6704cf9e6bf3ab08101be5324a13a0f6f206d62b/kibana/Dockerfile)
-
--	[`9.5.9`](https://github.com/elastic/dockerfiles/blob/1c60eebad97de02c8caee2adf52f11437cc7bdca/kibana/Dockerfile)
-
--	[`9.6.0`](https://github.com/elastic/dockerfiles/blob/d4f36f6f680728df7b29b71962436aaf421b8d5f/kibana/Dockerfile)
+**WARNING:** THIS IMAGE *IS NOT SUPPORTED* ON THE `arm32v5` ARCHITECTURE
 
 # Quick reference (cont.)
 
