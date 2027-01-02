@@ -11,16 +11,22 @@ TeamSpeak offers the ideal voice communication for online gaming, education and 
 To view the license agreement:
 
 ```console
-$ docker run -e TS3SERVER_LICENSE=view %%IMAGE%%
+$ docker run -e TSSERVER_LICENSE_ACCEPTED=view %%IMAGE%%
 ```
 
 To start a TeamSpeak server, accept the license agreement, and map the ports to the host:
 
 ```console
-$ docker run -p 9987:9987/udp -p 10011:10011 -p 30033:30033 -e TS3SERVER_LICENSE=accept %%IMAGE%%
+$ docker run -p 9987:9987/udp -p 30033:30033 -e TSSERVER_LICENSE_ACCEPTED=accept %%IMAGE%%
 ```
 
 Then you can connect to `localhost` in your TeamSpeak client. Please write down the server query password, and server admin privilege key that were generated. These are needed to administrate the TeamSpeak server.
+
+## Upgrading from 3.13
+
+**Back up your data and database first.** The first start of 3.15 upgrades the database, and 3.13 can't use it afterwards. Use the `3.13` tag to stay on 3.13.
+
+Keep using your existing volumes: with a new or empty volume the server starts without your data. If you use Docker Compose, keep your existing file and only change the image tag. The `TS3SERVER_*` variables of the 3.13 image still work, but should not be mixed with the variables below.
 
 ## Container shell access
 
@@ -44,63 +50,55 @@ Run `docker compose up`, wait for it to initialize completely, and visit `localh
 
 When you start the `%%REPO%%` image, you can adjust the configuration of the TeamSpeak server instance by passing one or more environment variables on the `docker run` command line.
 
-### `TS3SERVER_LICENSEPATH`
+### `TSSERVER_LICENSE_PATH`
 
 Sets the path where the TeamSpeak server is looking for the `licensekey.dat`. This variable is the path to the directory where the `licensekey.dat` is supposed to be located. Defaults to /var/ts3server/.
 
-### `TS3SERVER_DB_PLUGIN`
+### `TSSERVER_DATABASE_PLUGIN`
 
-This variable controls what kind of database the TeamSpeak server is using.
+This variable controls what kind of database the TeamSpeak server is using. Possible values are `sqlite3`, `mariadb` and `postgresql`. Defaults to `sqlite3`.
 
-### `TS3SERVER_DB_PLUGINPARAMETER`
+### `TSSERVER_DATABASE_HOST`, `TSSERVER_DATABASE_PORT`, `TSSERVER_DATABASE_USERNAME`, `TSSERVER_DATABASE_PASSWORD`, `TSSERVER_DATABASE_NAME`
 
-The content of the this variable is send as `parameter` to the db plugin.
+The connection settings for MariaDB and PostgreSQL. The port defaults to 3306, so it has to be set for PostgreSQL (usually 5432). The password can also be read from a file with `TSSERVER_DATABASE_PASSWORD_FILE`, which has to be readable by the user ID 9987.
 
-### `TS3SERVER_DB_SQLPATH`
-
-This variable controls where the TeamSpeak server looks for sql files. Defaults to /opt/ts3server/sql/.
-
-### `TS3SERVER_DB_SQLCREATEPATH`
-
-This variable is the path to the sql scripts used to initialize the database. The path is relative to `TS3SERVER_DB_SQLPATH`
-
-### `TS3SERVER_DB_CONNECTIONS`
+### `TSSERVER_DATABASE_CONNECTIONS`
 
 This variable controls how many concurrent connections to the database are being used. Must be at least 2 and at most 100. Defaults to 10.
 
-### `TS3SERVER_DB_CLIENTKEEPDAYS`
+### `TSSERVER_DATABASE_CLIENT_KEEP_DAYS`
 
 This variable is the amount of days that the TeamSpeak server will keep unused user identities. Users that have been added to a group will not be pruned, but guests will be.
 
-### `TS3SERVER_IP_WHITELIST`
+### `TSSERVER_QUERY_ALLOW_LIST`
 
-This variable controls where the whitelist is found. The file contains a list of IP addresses which are exempt from the flood protection system. Warning: Do not add any IP addresses that you don't trust, as it will allow them to flood the server.
+This variable controls where the allow list is found. The file contains a list of IP addresses which are exempt from the flood protection system. Warning: Do not add any IP addresses that you don't trust, as it will allow them to flood the server.
 
-### `TS3SERVER_IP_BLACKLIST`
+### `TSSERVER_QUERY_DENY_LIST`
 
-This variable controls where the blacklist is found. The file contains a list of IP addresses that, no matter what, can't connect to the server query interface, even after a server restart.
+This variable controls where the deny list is found. The file contains a list of IP addresses that, no matter what, can't connect to the server query interface, even after a server restart.
 
-### `TS3SERVER_LOG_PATH`
+### `TSSERVER_LOG_PATH`
 
 This variable controls the folder where the server stores its log files. Defaults to /var/ts3server/logs/.
 
-### `TS3SERVER_LOG_QUERY_COMMANDS`
+### `TSSERVER_QUERY_LOG_COMMANDS`
 
 If this variable is set to 1, every query command that is sent to the server will be logged.<br><br>**Warning:** While this can help if you are running into issues with your server, it should be noted that this can cause your log files to become extremely large. Unless you absolutely want all commands to be logged, we recommend this variable to be set to 0 most of the time.
 
-### `TS3SERVER_LOG_APPEND`
+### `TSSERVER_APPEND_LOGS`
 
 If this variable is set to 1, all new log entries are written into a single file per virtual server. We suggest setting this variable to 0 as it will make life easier when looking at the logs.
 
-### `TS3SERVER_QUERY_PROTOCOLS`
+### `TSSERVER_QUERY_RAW_ENABLED`, `TSSERVER_QUERY_SSH_ENABLED`
 
-Comma separated list of protocols that can be used to connect to the ServerQuery. Possible values are `raw` and `ssh`. If `raw` is specified a raw or "classic" ServerQuery is opened on `10011/tcp`. If `ssh` is specified an encrypted ServerQuery using SSH is opened at `10022/tcp`. Any combination of the aforementioned values can be specified in this parameter, including leaving it empty, which would disable ServerQuery altogether.
+ServerQuery is disabled by default. If `TSSERVER_QUERY_RAW_ENABLED` is set to 1, a raw or "classic" ServerQuery is opened on `10011/tcp`. If `TSSERVER_QUERY_SSH_ENABLED` is set to 1, an encrypted ServerQuery using SSH is opened at `10022/tcp`. The ports also have to be mapped to the host.
 
-### `TS3SERVER_QUERY_TIMEOUT`
+### `TSSERVER_QUERY_TIMEOUT`
 
 Number of seconds before a query connection is disconnected because of inactivity. If value is set to be zero or negative, the timeout will be disabled. The default is a timeout of 300 seconds.
 
-### `TS3SERVER_QUERY_SSH_RSA_HOST_KEY`
+### `TSSERVER_QUERY_SSH_RSA_KEY`
 
 Path to the `ssh_host_rsa_key` to be used by query. If it does not exist, it will be created when the server is starting up.
 
